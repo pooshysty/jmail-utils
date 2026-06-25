@@ -4,7 +4,7 @@ Status: open / handoff note.
 
 This note exists so a manager or a new agent session can understand the broad discoveries from the canonicalization work without reading the full stream of code edits. The main conclusion is that the heuristic work has been useful, but it should be presented as a diagnostic and evaluation layer, not as the final root-cause solution.
 
-Operational Re-OCR handoff details now live in `issues/reocr_strategy_handoff_2026_05_29.md`. Keep this file as the conceptual framing only.
+Operational Re-OCR handoff details now live in `issues/strategy/reocr_strategy_handoff_2026_05_29.md`. Keep this file as the conceptual framing only.
 
 ## Main Conclusion
 
@@ -141,14 +141,14 @@ For a new agent:
 
 ## Operational Handoff
 
-Use `issues/reocr_strategy_handoff_2026_05_29.md` for the current Re-OCR strategy, source-check rules, output schema, ranker command, evaluation gates, and next pilot package.
+Use `issues/strategy/reocr_strategy_handoff_2026_05_29.md` for the current Re-OCR strategy, source-check rules, output schema, ranker command, evaluation gates, and next pilot package.
 
 Use the surrounding issue files for specific queues and labels:
 
-- `issues/smart_reocr_pilot_candidates_2026_05_29.md`: concrete DOJ PDF candidates, controls, and explicit EML out-of-scope rows.
+- `issues/strategy/smart_reocr_pilot_candidates_2026_05_29.md`: concrete DOJ PDF candidates, controls, and explicit EML out-of-scope rows.
 - `review/manifests/reocr_pilot_candidates.jsonl`: canonical source-backed starter manifest for the DOJ PDF pilot.
-- `issues/smart_reocr_corpus_wide_ranking_gap_2026_05_29.md`: ranker scale evidence and mirror-lookup gaps.
+- `issues/strategy/smart_reocr_corpus_wide_ranking_gap_2026_05_29.md`: ranker scale evidence and mirror-lookup gaps.
 - `issues/unsplit_or_improperly_split_documents.md`: source-marker leakage vs true embedded-message splitting.
-- `issues/unsplit_review_feedback_2026_05_01.md`: browser-reviewed labels and examples.
+- `issues/strategy/unsplit_review_feedback_2026_05_01.md`: browser-reviewed labels and examples.
 - `issues/eml_parser_issues.md`: why Yahoo/Ehud rows are EML parser/body-stripping work, not PDF OCR work.
 - `issues/mixed_thread_ddos_docs.md`: mixed-provenance edge cases to ignore for general heuristics.

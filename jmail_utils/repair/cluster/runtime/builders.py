@@ -2,7 +2,7 @@
 
 This module owns cache orchestration for reusable runtime layers. It consumes
 plain heuristic functions and typed layer records; it does not decide cluster
-policy or emit final CSV artifacts.
+policy or emit final runtime artifacts.
 """
 
 from __future__ import annotations

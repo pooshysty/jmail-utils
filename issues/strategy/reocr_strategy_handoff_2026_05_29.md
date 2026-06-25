@@ -33,10 +33,10 @@ Yahoo/Ehud rows are raw EML-derived records. Their hard problems are EML parsing
 
 ## Read These First
 
-- `issues/canonicalization_strategy_intuitions_2026_05_29.md`: conceptual failure taxonomy and why heuristics are probes/guardrails, not the final fix.
-- `issues/smart_reocr_pilot_candidates_2026_05_29.md`: source-backed starter queue, controls, and explicit EML out-of-scope rows.
+- `issues/strategy/canonicalization_strategy_intuitions_2026_05_29.md`: conceptual failure taxonomy and why heuristics are probes/guardrails, not the final fix.
+- `issues/strategy/smart_reocr_pilot_candidates_2026_05_29.md`: source-backed starter queue, controls, and explicit EML out-of-scope rows.
 - `review/manifests/reocr_pilot_candidates.jsonl`: canonical source-backed starter manifest for the same queue.
-- `issues/smart_reocr_corpus_wide_ranking_gap_2026_05_29.md`: scale evidence, ranker status, mirror-lookup gaps, and corpus-tier caveats.
+- `issues/strategy/smart_reocr_corpus_wide_ranking_gap_2026_05_29.md`: scale evidence, ranker status, mirror-lookup gaps, and corpus-tier caveats.
 - `.workspace/reports/reocr_source_ready_top20k_candidates.csv`: regenerated source-ready slice of the capped top-20k ranker output for review after the small pilot seed.
 - `issues/eml_parser_issues.md`: separate Yahoo/Ehud EML workstream.
 - `issues/mixed_thread_ddos_docs.md`: mixed-provenance DDOS contamination that should not drive general heuristics.
@@ -49,7 +49,7 @@ Deterministic cleanup and audit work already produced useful guardrails:
 - Split-boundary audit remains diagnostic and can emit bounded review queues.
 - Re-OCR candidate ranking exists at `scripts/rank_reocr_candidates.py`.
 - Source-ready manifest export exists at `scripts/export_reocr_source_ready_manifest.py`.
-- Cluster-delta signal generation exists at `scripts/build_reocr_cluster_delta.py`.
+- The ranker accepts cluster-delta CSVs with `--cluster-delta-csv`; no checked-in cluster-delta generator script currently exists.
 - Filestein PDF resolver support exists at `scripts/resolve_reocr_source_pdfs.py`.
 
 The tracked pilot queue is intentionally small:

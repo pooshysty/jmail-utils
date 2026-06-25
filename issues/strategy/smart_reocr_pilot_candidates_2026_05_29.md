@@ -4,14 +4,14 @@ Status: open / handoff queue.
 
 Companion docs:
 
-- `issues/reocr_strategy_handoff_2026_05_29.md`
-- `issues/canonicalization_strategy_intuitions_2026_05_29.md`
+- `issues/strategy/reocr_strategy_handoff_2026_05_29.md`
+- `issues/strategy/canonicalization_strategy_intuitions_2026_05_29.md`
 - `review/manifests/reocr_pilot_candidates.jsonl`
-- `issues/smart_reocr_corpus_wide_ranking_gap_2026_05_29.md`
+- `issues/strategy/smart_reocr_corpus_wide_ranking_gap_2026_05_29.md`
 
 This is a starting queue for a selective DOJ/EFTA PDF re-OCR pilot. It is not a final ranked corpus-wide queue. It collects source-backed examples that already taught us something about canonicalization failure modes, so a new agent can start with concrete documents rather than rediscovering the same cases.
 
-Important: `Tier 1` and `Tier 2` here mean pilot-review tiers, not corpus-wide priority classes. A full corpus-wide queue should likely contain thousands or more documents after ranking. See `issues/smart_reocr_corpus_wide_ranking_gap_2026_05_29.md`.
+Important: `Tier 1` and `Tier 2` here mean pilot-review tiers, not corpus-wide priority classes. A full corpus-wide queue should likely contain thousands or more documents after ranking. See `issues/strategy/smart_reocr_corpus_wide_ranking_gap_2026_05_29.md`.
 
 Do not put Yahoo or Ehud Barak raw EML rows in this queue. Those belong in an EML parser/body-stripping queue.
 

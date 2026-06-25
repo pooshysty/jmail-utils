@@ -1,6 +1,6 @@
 """Contact and sender normalization helpers.
 
-This module owns email/name canonicalization and sender alias application. It consumes raw contact strings and alias maps. It does not group participants or read entity CSVs."""
+This module owns email/name canonicalization and sender alias application. It consumes raw contact strings and alias maps. It does not group participants or read entity tables."""
 
 from __future__ import annotations
 

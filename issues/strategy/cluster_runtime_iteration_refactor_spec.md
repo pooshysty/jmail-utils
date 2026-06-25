@@ -4,16 +4,16 @@ Status: open / implementation spec
 
 ## Previous Spec Disposition
 
-`issues/cluster_membership_fast_runtime_build_spec.md` was deleted because it is no longer an open plan. Its required runtime path now exists:
+`cluster_membership_fast_runtime_build_spec.md` was deleted because it is no longer an open plan. Its required runtime path now exists:
 
-- `pipeline/execution.py` calls `build_cluster_membership(...)`;
+- `jmail_utils/repair/cluster/pipeline/execution.py` calls `build_cluster_membership(...)`;
 - runtime clustering no longer materializes all related evidence before membership;
 - runtime assignment and linked-cluster artifacts no longer require `merge_cluster(...)`;
 - `related_comparison_count` and evidence rows written are separate metrics;
 - candidate pairs are counted during actual comparison;
 - ordering probes showed no membership drift against the old sorted-evidence union path.
 
-Keep `issues/cluster_membership_fast_runtime_benchmarks.md`. That file is historical evidence and performance context, not an open implementation plan.
+Keep `issues/strategy/cluster_membership_fast_runtime_benchmarks.md`. That file is historical evidence and performance context, not an open implementation plan.
 
 ## Executive Summary
 
@@ -60,7 +60,7 @@ The current pipeline still rebuilds expensive intermediate state for each snapsh
 6. enumerate candidate pairs;
 7. compute pair features and policy reasons;
 8. union related pairs;
-9. project CSV artifacts.
+9. project structured runtime and audit artifacts.
 
 That is fine for one production build. It is bad for iterative evaluation. Most strategy changes should not require re-fetching, re-sanitizing, and re-normalizing the corpus.
 
@@ -80,7 +80,7 @@ Third, historical map drift was not introduced by the streaming membership optim
 
 - May checked-in maps reproduce at `3869387`;
 - immediate pre-switch baseline `912de7f` already differs from those maps;
-- current membership output is byte-identical to `912de7f` for `linked_document_clusters.csv` and `cluster_assignments.csv`.
+- current membership output is byte-identical to `912de7f` for `linked_document_clusters.jsonl` and `cluster_assignments.jsonl`.
 
 Reasoning: the next optimization should attack recomputation and iteration latency. Optimizing only membership comparison, whether in Python or Rust, has a small ceiling unless sanitation/preparation and pair-feature replay are handled first.
 
@@ -203,7 +203,7 @@ Reasoning: broad "trust me" caches create silent parity failures. Layer-specific
 Inputs:
 
 - parquet corpus;
-- resolved mapping CSV and alias setup;
+- resolved mapping table and alias setup;
 - CLI run options;
 - selected policy name;
 - merge config.
@@ -589,20 +589,20 @@ Reasoning: policy and union are cheap enough to replay. Keeping this layer dispo
 
 Current code:
 
-- assignment writing in `pipeline/execution.py`;
+- assignment writing in `jmail_utils/repair/cluster/pipeline/execution.py`;
 - `membership_cluster_row(...)`;
-- `assignments.py` flattening to `linked_document_clusters.csv`;
+- `jmail_utils/repair/cluster/assignments.py` flattening to `linked_document_clusters.jsonl`;
 - final metrics writing.
 
 Rules:
 
 - Artifacts must be projected from membership outputs, not loaded from a final-cluster cache.
-- Parent process owns final CSV writing.
+- Parent process owns final artifact writing.
 - In worker mode, workers may return cluster records for a partition, but the parent assigns global `cluster_000000` IDs in deterministic partition order.
-- `linked_document_clusters.csv` and `cluster_assignments.csv` must remain byte-identical to current default behavior when cache is disabled and no strategy change is made.
+- `linked_document_clusters.jsonl` and `cluster_assignments.jsonl` must remain byte-identical to current default behavior when cache is disabled and no strategy change is made.
 - If parallelism changes only row production timing, output ordering must still be identical.
 
-Reasoning: artifact determinism is the user-facing parity contract. Worker scheduling must not leak into CSV order.
+Reasoning: artifact determinism is the user-facing parity contract. Worker scheduling must not leak into artifact order.
 
 ## Layer 8: Eval And Label Snapshots
 
@@ -672,7 +672,7 @@ Rules:
 
 - Worker inputs are immutable layer records and config.
 - Workers may build sanitized, prepared, candidate-pair, pair-feature, or local membership records for assigned partitions.
-- Workers must not write final CSV artifacts.
+- Workers must not write final runtime or audit artifacts.
 - Workers may write partition-local cache shards only through the cache store, using atomic paths.
 - Parent process validates cache manifests and merges shards.
 - Parent process emits final artifacts in deterministic order.
@@ -729,7 +729,7 @@ Reasoning: per-pair FFI would likely erase the win. A batch kernel behind the pa
 ```bash
 uv run jmail build linked-document-clusters \
   --file emails.parquet \
-  --mapping-csv maps/entity_group_resolved_mapping.csv \
+  --mapping-table maps/entity_group_resolved_mapping.jsonl \
   --outdir .workspace/out/cluster_run \
   --cache-mode off
 ```
@@ -744,7 +744,7 @@ Expected behavior:
 ```bash
 uv run jmail build linked-document-clusters \
   --file emails.parquet \
-  --mapping-csv maps/entity_group_resolved_mapping.csv \
+  --mapping-table maps/entity_group_resolved_mapping.jsonl \
   --outdir .workspace/out/cluster_run_next \
   --cache-dir state/cluster_cache \
   --cache-mode read-write \
@@ -759,12 +759,15 @@ Expected behavior:
 
 ### Policy/Eval Replay
 
-```bash
-uv run jmail cluster eval \
-  --cache-dir state/cluster_cache \
-  --reference .workspace/out/cluster_run_reference \
-  --out .workspace/out/cluster_eval_next \
-  --labels data/cluster_labels.jsonl
+```python
+from jmail_utils.repair.cluster.eval.snapshots import (
+    compare_membership_snapshots,
+    load_membership_snapshot,
+)
+
+reference = load_membership_snapshot(".workspace/out/cluster_run_reference/cluster_assignments.jsonl")
+candidate = load_membership_snapshot(".workspace/out/cluster_run_next/cluster_assignments.jsonl")
+diff = compare_membership_snapshots(reference, candidate)
 ```
 
 Expected behavior:
@@ -773,7 +776,7 @@ Expected behavior:
 - classify cached pair features with the selected policy;
 - produce membership, pair-decision, and label reports.
 
-If adding a new top-level `cluster eval` command is too much for the first implementation, this can begin as `scripts/cluster_eval_snapshot.py`. The layer contracts must still be production quality.
+There is no top-level `jmail cluster eval` command today. If this needs a CLI, add one deliberately or introduce a small checked-in script around `jmail_utils.repair.cluster.eval.snapshots`; the layer contracts must still be production quality.
 
 ## Implementation Sequence
 
@@ -944,7 +947,7 @@ When `emails.parquet` is available:
 uv run jmail parity maps \
   --file emails.parquet \
   --entity-tables maps \
-  --linked-document-clusters maps/linked_document_clusters.csv \
+  --linked-document-clusters maps/linked_document_clusters.jsonl \
   --out /private/tmp/jmail_parity_maps_after_cluster_runtime_refactor.json \
   --fail-on-diff
 ```
@@ -989,9 +992,9 @@ Reasoning: these gates force the implementation to deliver iteration speed, not 
 
 Before accepting the full refactor:
 
-- `cluster_assignments.csv` matches current baseline byte-for-byte for default config.
-- `linked_document_clusters.csv` matches current baseline byte-for-byte for default config.
-- `largest_clusters.csv` either matches current baseline or documents an intentional audit-only ordering/summary diff.
+- `cluster_assignments.jsonl` matches current baseline byte-for-byte for default config.
+- `linked_document_clusters.jsonl` matches current baseline byte-for-byte for default config.
+- `largest_clusters.jsonl` either matches current baseline or documents an intentional audit-only ordering/summary diff.
 - Membership-normalized comparator reports no cluster membership drift for default config.
 - Search parity still passes.
 - Cache disabled, cold cache, warm cache, and mixed stale cache runs produce the same membership.
@@ -1049,7 +1052,7 @@ Keep existing metric names where their meaning remains valid:
 - `scheduled_doc_count`;
 - `sanitized_doc_count`.
 
-Do not overload `related_evidence_count`; it remains rows actually written to evidence CSV.
+Do not overload `related_evidence_count`; it remains rows actually written to related-evidence artifacts.
 
 ## Explicit Do-Not-Do List
 
@@ -1058,7 +1061,7 @@ Do not overload `related_evidence_count`; it remains rows actually written to ev
 - Do not treat cached final clusters as the source of truth.
 - Do not include policy hashes in sanitized, prepared, candidate-pair, or pair-feature cache keys unless that policy actually changes the layer content.
 - Do not use worker completion order for row order.
-- Do not write final CSVs from workers.
+- Do not write final artifacts from workers.
 - Do not store Python object reprs or pickles in cache files.
 - Do not make Rust own artifact projection, policy, labels, or eval reports.
 - Do not hide membership drift behind a fallback.

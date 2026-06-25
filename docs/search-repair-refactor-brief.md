@@ -26,7 +26,7 @@ jmail_utils.search
   - parquet row search
   - contact/participant search expansion
   - document rendering and dumps
-  - linked-cluster CSV expansion for dumps
+  - linked-cluster runtime-map expansion for dumps
 
 jmail_utils.repair
   Offline corpus repair and audit behavior:
@@ -50,7 +50,7 @@ The priority is to remove misleading runtime/repair mixing around search while k
 - `alias/tables*.py` runtime contact lookup moved to `search/contacts/`.
 - `corpus/store.py` was removed; corpus access now uses focused `connection`, `search_rows`, `documents`, and `summaries` modules.
 - `search/corpus_access.py` was renamed to `search/query.py`.
-- `cluster/linked.py` runtime linked-cluster CSV lookup moved to `search/clusters.py`.
+- `cluster/linked.py` runtime linked-cluster lookup moved to `search/clusters.py`.
 - `models/search.py` moved to `search/models.py`.
 - repair-only cluster models moved to `repair/cluster/models.py`.
 - shared email/message dataclasses moved to `core/models.py`; `models/` was removed.

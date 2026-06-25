@@ -17,9 +17,9 @@ Command:
 ```bash
 uv run jmail build linked-document-clusters \
   --file emails.parquet \
-  --mapping-csv maps/entity_group_resolved_mapping.csv \
+  --mapping-table maps/entity_group_resolved_mapping.jsonl \
   --outdir /private/tmp/jmail_cluster_runtime_refactor_bench_5k_4b69b07 \
-  --out /private/tmp/jmail_cluster_runtime_refactor_bench_5k_4b69b07/linked_document_clusters.csv \
+  --out /private/tmp/jmail_cluster_runtime_refactor_bench_5k_4b69b07/linked_document_clusters.jsonl \
   --limit-docs 5000 \
   --batch-size 5000 \
   --no-evidence-export \
@@ -147,9 +147,9 @@ Fixed benchmark command:
 ```bash
 .venv/bin/python -m jmail_utils.cli.main build linked-document-clusters \
   --file emails.parquet \
-  --mapping-csv maps/entity_group_resolved_mapping.csv \
+  --mapping-table maps/entity_group_resolved_mapping.jsonl \
   --outdir /private/tmp/jmail_cluster_runtime_refactor_bench_5k_40791c9_fix \
-  --out /private/tmp/jmail_cluster_runtime_refactor_bench_5k_40791c9_fix/linked_document_clusters.csv \
+  --out /private/tmp/jmail_cluster_runtime_refactor_bench_5k_40791c9_fix/linked_document_clusters.jsonl \
   --limit-docs 5000 \
   --batch-size 5000 \
   --no-evidence-export \
@@ -501,8 +501,8 @@ Warm expanded stage timings:
 Artifact parity checks:
 
 ```text
-linked_document_clusters.csv cache-off vs warm: cmp exit 0
-cluster_assignments.csv cache-off vs warm: cmp exit 0
+linked_document_clusters.jsonl cache-off vs warm: cmp exit 0
+cluster_assignments.jsonl cache-off vs warm: cmp exit 0
 ```
 
 Interpretation:
@@ -576,8 +576,8 @@ Warm expanded stage timings:
 Artifact parity checks:
 
 ```text
-linked_document_clusters.csv cold vs warm: cmp exit 0
-cluster_assignments.csv cold vs warm: cmp exit 0
+linked_document_clusters.jsonl cold vs warm: cmp exit 0
+cluster_assignments.jsonl cold vs warm: cmp exit 0
 ```
 
 Interpretation:
@@ -595,7 +595,7 @@ Uncommitted change under test:
 Cache safe_alias_maps before MergeConfig construction
 ```
 
-This change caches conservative alias maps and the safe-alias report by mapping CSV content hash and `min_safe_alias_occurrences`. It is intentionally implemented in `pipeline/config.py`, not the runtime layer builder class, because it is needed before `MergeConfig` exists.
+This change caches conservative alias maps and the safe-alias report by mapping-table content hash and `min_safe_alias_occurrences`. It is intentionally implemented in `jmail_utils/repair/cluster/pipeline/config.py`, not the runtime layer builder class, because it is needed before `MergeConfig` exists.
 
 Tests:
 
@@ -659,8 +659,8 @@ Warm expanded stage timings after the report-order fix:
 Artifact parity checks after the report-order fix:
 
 ```text
-linked_document_clusters.csv cold vs warm: cmp exit 0
-cluster_assignments.csv cold vs warm: cmp exit 0
+linked_document_clusters.jsonl cold vs warm: cmp exit 0
+cluster_assignments.jsonl cold vs warm: cmp exit 0
 safe_alias_report.json cold vs warm: cmp exit 0
 ```
 
@@ -699,8 +699,8 @@ Cache-off worker comparison:
 Artifact parity checks:
 
 ```text
-linked_document_clusters.csv workers=1 vs workers=2: cmp exit 0
-cluster_assignments.csv workers=1 vs workers=2: cmp exit 0
+linked_document_clusters.jsonl workers=1 vs workers=2: cmp exit 0
+cluster_assignments.jsonl workers=1 vs workers=2: cmp exit 0
 ```
 
 Interpretation:
@@ -752,8 +752,8 @@ Stage timings:
 Artifact parity checks versus the previous current cache-off workers=1 run:
 
 ```text
-linked_document_clusters.csv: cmp exit 0
-cluster_assignments.csv: cmp exit 0
+linked_document_clusters.jsonl: cmp exit 0
+cluster_assignments.jsonl: cmp exit 0
 safe_alias_report.json: cmp exit 0
 ```
 
@@ -793,7 +793,7 @@ Map parity:
 uv run jmail parity maps \
   --file emails.parquet \
   --entity-tables maps \
-  --linked-document-clusters maps/linked_document_clusters.csv \
+  --linked-document-clusters maps/linked_document_clusters.jsonl \
   --out /private/tmp/jmail_parity_maps_after_cluster_runtime_refactor.json \
   --fail-on-diff
 ```
@@ -811,4 +811,4 @@ Key linked-cluster generated values from the report:
 | `sanitized_doc_count` | 184,989 |
 | `build_linked_document_clusters` time | 426.15s |
 
-The generated linked-cluster counts match the current runtime baseline recorded in the spec (`166,031` linked rows and `945,615` clusters), while the reference checked-in `maps/linked_document_clusters.csv` has `170,196` rows. This is the pre-existing map drift, not evidence that the cache refactor changed default generated membership.
+The generated linked-cluster counts match the current runtime baseline recorded in the spec (`166,031` linked rows and `945,615` clusters), while the reference checked-in `maps/linked_document_clusters.jsonl` has `170,196` rows. This is the pre-existing map drift, not evidence that the cache refactor changed default generated membership.

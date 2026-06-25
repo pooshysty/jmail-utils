@@ -1,7 +1,7 @@
 """Probe sorted-evidence membership against streaming membership.
 
 This is an implementation-time diagnostic for
-``issues/cluster_membership_fast_runtime_build_spec.md``. It intentionally
+``issues/strategy/cluster_runtime_iteration_refactor_spec.md``. It intentionally
 avoids ``merge_cluster`` so the comparison isolates document membership.
 """
 

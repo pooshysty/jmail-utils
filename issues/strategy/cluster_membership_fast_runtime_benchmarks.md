@@ -9,9 +9,9 @@ Corpus and options:
 ```bash
 .venv/bin/python -m jmail_utils.cli.main build linked-document-clusters \
   --file emails.parquet \
-  --mapping-csv maps/entity_group_resolved_mapping.csv \
+  --mapping-table maps/entity_group_resolved_mapping.jsonl \
   --outdir /private/tmp/jmail_cluster_bench_<label>_20k \
-  --out /private/tmp/jmail_cluster_bench_<label>_20k/linked_document_clusters.csv \
+  --out /private/tmp/jmail_cluster_bench_<label>_20k/linked_document_clusters.jsonl \
   --limit-docs 20000 \
   --batch-size 5000 \
   --no-evidence-export \
@@ -59,11 +59,11 @@ Artifact comparison against baseline:
 
 | Artifact | Result |
 |---|---|
-| `cluster_assignments.csv` | byte-identical |
-| `linked_document_clusters.csv` | byte-identical |
-| `largest_clusters.csv` | intentional diff |
+| `cluster_assignments.jsonl` | byte-identical |
+| `linked_document_clusters.jsonl` | byte-identical |
+| `largest_clusters.jsonl` | intentional diff |
 
-`largest_clusters.csv` differs because runtime rows now leave `canonical_message_count` blank instead of calling `merge_cluster`. Among the 250 top rows, 158 also have top-subject/top-sender tie-order differences because the runtime row builder sorts by `(-count, value)` instead of old insertion-order `Counter.most_common` ties.
+`largest_clusters.jsonl` differs because runtime rows now leave `canonical_message_count` blank instead of calling `merge_cluster`. Among the 250 top rows, 158 also have top-subject/top-sender tie-order differences because the runtime row builder sorts by `(-count, value)` instead of old insertion-order `Counter.most_common` ties.
 
 ## Interpretation
 
@@ -81,7 +81,7 @@ Added repeatable probe:
 ```bash
 .venv/bin/python scripts/probe_cluster_membership_ordering.py \
   --file emails.parquet \
-  --mapping-csv maps/entity_group_resolved_mapping.csv \
+  --mapping-table maps/entity_group_resolved_mapping.jsonl \
   --batch-size 5000
 ```
 
@@ -106,7 +106,7 @@ Initial runtime map parity was blocked before linked-cluster generation:
 uv run jmail parity maps \
   --file emails.parquet \
   --entity-tables maps \
-  --linked-document-clusters maps/linked_document_clusters.csv \
+  --linked-document-clusters maps/linked_document_clusters.jsonl \
   --out /private/tmp/jmail_parity_maps_after_membership.json \
   --fail-on-diff
 ```
@@ -137,9 +137,9 @@ Exact `c81b096` sanity run:
 ./.venv/bin/python -m jmail_utils.cli.main \
   build linked-document-clusters \
   --file ./emails.parquet \
-  --mapping-csv ./maps/entity_group_resolved_mapping.csv \
+  --mapping-table ./maps/entity_group_resolved_mapping.jsonl \
   --outdir /private/tmp/jmail_cluster_full_refmapping_maps_checkpoint \
-  --out /private/tmp/jmail_cluster_full_refmapping_maps_checkpoint/linked_document_clusters.csv \
+  --out /private/tmp/jmail_cluster_full_refmapping_maps_checkpoint/linked_document_clusters.jsonl \
   --batch-size 5000 \
   --no-evidence-export \
   --skip-sanitation-rows \
@@ -166,7 +166,7 @@ Same full direct build command at `3869387` completed:
 
 | Revision | Wall s | Linked rows | Cluster count | Scheduled docs | Sanitized docs | Compared against checked-in maps |
 |---|---:|---:|---:|---:|---:|---|
-| `3869387` | 548.23 | 170,196 | 942,139 | 184,756 | 184,989 | byte-identical for `linked_document_clusters.csv`, `cluster_assignments.csv`, and `largest_clusters.csv` |
+| `3869387` | 548.23 | 170,196 | 942,139 | 184,756 | 184,989 | byte-identical for `linked_document_clusters.jsonl`, `cluster_assignments.jsonl`, and `largest_clusters.jsonl` |
 
 Immediate pre-switch baseline:
 
@@ -184,7 +184,7 @@ Current implementation after membership optimization:
 
 | Revision | Wall s | Linked rows | Cluster count | Scheduled docs | Sanitized docs | Compared against `912de7f` |
 |---|---:|---:|---:|---:|---:|---|
-| current (`e5fcaa1` plus local null-recipient fix) | 473.95 | 166,031 | 945,615 | 184,756 | 184,989 | byte-identical for `linked_document_clusters.csv` and `cluster_assignments.csv`; `largest_clusters.csv` intentionally differs |
+| current (`e5fcaa1` plus local null-recipient fix) | 473.95 | 166,031 | 945,615 | 184,756 | 184,989 | byte-identical for `linked_document_clusters.jsonl` and `cluster_assignments.jsonl`; `largest_clusters.jsonl` intentionally differs |
 
 Conclusion:
 

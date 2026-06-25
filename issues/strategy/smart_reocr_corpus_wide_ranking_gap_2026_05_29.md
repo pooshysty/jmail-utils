@@ -115,7 +115,7 @@ Current written-slice source readiness by corpus tier:
 
 Expanded source-ready manifest:
 
-- The historical `issues/smart_reocr_source_ready_top20k_candidates_2026_05_29.csv` contains the 124 source-ready rows from the capped top-20k queue; regenerate future source-ready queues under `.workspace/reports/`.
+- The historical source-ready top-20k CSV is no longer checked in; regenerate future source-ready queues under `.workspace/reports/`.
 - Tier split: 107 A, 1 B, 11 C, and 5 D rows.
 - Main review-focus labels: 56 quoted-reply plus forwarded-header segmentation rows, 48 quoted-reply segmentation rows, 8 forwarded-header segmentation rows, 6 generated-summary residue rows, and 6 linked-cluster delta rows.
 
