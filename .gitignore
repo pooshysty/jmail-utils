@@ -1,0 +1,39 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.venv_*/
+
+# Local raw corpora, source evidence, rendered pages, and scratch outputs.
+# These can be large and may contain source material that should not be bundled
+# with the tracked handoff repo by accident.
+data/
+.workspace/
+out/
+reports/
+state/
+*.duckdb
+*.duckdb.wal
+*.parquet
+!tests/fixtures/search_parity_subset.parquet
+*.jsonl
+!review/labels/**/*.jsonl
+!review/overrides/**/*.jsonl
+!review/sources/**/*.jsonl
+!review/manifests/**/*.jsonl
+!tests/fixtures/**/*.jsonl
+review/queues/
+parity_*.json
+search_parity_report.json
+*_audit.json
+*_audit.csv
+/maps/*
+!/maps/README.md
+*.log
+.coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage.*
+*.egg-info/

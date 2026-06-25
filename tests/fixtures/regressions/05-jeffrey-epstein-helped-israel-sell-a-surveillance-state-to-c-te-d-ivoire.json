@@ -1,0 +1,983 @@
+{
+  "annotation_file": "05-jeffrey-epstein-helped-israel-sell-a-surveillance-state-to-c-te-d-ivoire.json",
+  "active_cases": [
+    {
+      "case_index": 0,
+      "label": "Nina Keita is confirmed",
+      "present_doc_ids": [
+        "EFTA02549096",
+        "EFTA02696245"
+      ],
+      "distractor_doc_ids": [
+        "55219a4b5158fc9c110b7b56c814f2a7",
+        "EFTA01770839",
+        "EFTA01841079"
+      ]
+    },
+    {
+      "case_index": 3,
+      "label": "Dramane Ouattara",
+      "present_doc_ids": [
+        "EFTA02355047",
+        "EFTA02699552"
+      ],
+      "distractor_doc_ids": [
+        "55219a4b5158fc9c110b7b56c814f2a7",
+        "EFTA01770839",
+        "EFTA01841079"
+      ]
+    },
+    {
+      "case_index": 5,
+      "label": "Nina Keita will come",
+      "present_doc_ids": [
+        "EFTA02551209",
+        "EFTA02697257"
+      ],
+      "distractor_doc_ids": [
+        "55219a4b5158fc9c110b7b56c814f2a7",
+        "EFTA01770839",
+        "EFTA01841079"
+      ]
+    },
+    {
+      "case_index": 7,
+      "label": "Ouattara and his wife Louise",
+      "present_doc_ids": [
+        "EFTA02309245",
+        "EFTA02556080"
+      ],
+      "distractor_doc_ids": [
+        "55219a4b5158fc9c110b7b56c814f2a7",
+        "EFTA01770839",
+        "EFTA01841079"
+      ]
+    },
+    {
+      "case_index": 8,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA02402442",
+        "EFTA02699021"
+      ],
+      "distractor_doc_ids": [
+        "55219a4b5158fc9c110b7b56c814f2a7",
+        "EFTA01770839",
+        "EFTA01841079"
+      ]
+    },
+    {
+      "case_index": 9,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA02350989",
+        "EFTA02556721"
+      ],
+      "distractor_doc_ids": [
+        "55219a4b5158fc9c110b7b56c814f2a7",
+        "EFTA01770839",
+        "EFTA01841079"
+      ]
+    },
+    {
+      "case_index": 10,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA01841079",
+        "EFTA02549338",
+        "EFTA02696427"
+      ],
+      "distractor_doc_ids": [
+        "55219a4b5158fc9c110b7b56c814f2a7",
+        "EFTA01770839",
+        "EFTA01845582"
+      ]
+    },
+    {
+      "case_index": 15,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA02544181",
+        "EFTA02693643"
+      ],
+      "distractor_doc_ids": [
+        "55219a4b5158fc9c110b7b56c814f2a7",
+        "EFTA01770839",
+        "EFTA01841079"
+      ]
+    },
+    {
+      "case_index": 18,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA01770839",
+        "EFTA02547464"
+      ],
+      "distractor_doc_ids": [
+        "55219a4b5158fc9c110b7b56c814f2a7",
+        "EFTA01841079",
+        "EFTA01845582"
+      ]
+    }
+  ],
+  "weak_cases": [
+    {
+      "case_index": 6,
+      "label": "chief of staff of outara",
+      "present_doc_ids": [
+        "55219a4b5158fc9c110b7b56c814f2a7",
+        "b06cfc4532695383b7fb74ed77baf90a"
+      ],
+      "distractor_doc_ids": [
+        "EFTA01770839",
+        "EFTA01841079",
+        "EFTA01845582"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "55219a4b5158fc9c110b7b56c814f2a7",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "18b387884f3721896216e69145a4356d",
+          "message_index": 0,
+          "sent_at": "2013-09-22T06:13:44+00:00",
+          "subject": "Re:",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "Let's talk it tomorrow. EB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epstein  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA01770839",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00010",
+        "release_batch": 10
+      },
+      "messages": [
+        {
+          "row_id": "EFTA01770839-0",
+          "message_index": 0,
+          "sent_at": "2011-12-20T11:27:00+00:00",
+          "subject": "Re: Fw:",
+          "sender": "███████████████████████████",
+          "body": "Hello Jeffrey.\n\nI understand what you are saying. If they didn't want the meeting to take place I doubt that they would have accepted the different changes. For the first 3 times I asked my uncle personally who told me to see with Sidi. When David told me that you didn't come I then ask my uncle if he was still planning to meet with you in NY ( in front of his wife and Sidi) that's when he told me that you were supposed to come with David but you didn't). I told him that I doubted that that's what happened.\n\nWhen you wanted to push back the 16th date, I couldn't ask him again that's the reason why I gave you Sidi's email.\n\nThey are so busy that I guess Sidi forgot to email you and I back to confirm.\n\nIn the mail concerning the last change ( 22nd) Sidi said that it was ok he just had to ask my uncle's for his. They apparently put it in the calendar but he didn't get back to you nor I and I also didn't want to ask him in case you couldn't make it again.\n\nSo far he hasn't email me back.\n\nWe'll see what will happen.\n\nEnvoy de mon smartphone BlackBerry d Orange",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": "███████████████████████████ [\"jeffrey epstein\"] [] []"
+          }
+        },
+        {
+          "row_id": "EFTA01770839-1",
+          "message_index": 1,
+          "sent_at": "2011-12-19T19:44:52+00:00",
+          "subject": "Re: Fw.",
+          "sender": "Jeffrey Epstein",
+          "body": "thanks, but you should be aware that something is odd„ first david gives your uncle a fake story about a meeting„ now another story ,maybe they do not want you and i to come together„ I deal with all gov't s. i get all my eamils , and they are confirmed,",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": "jeffrey epstein [] [] []"
+          }
+        },
+        {
+          "row_id": "EFTA01770839-2",
+          "message_index": 2,
+          "sent_at": "2011-12-19T18:49:00+00:00",
+          "subject": "Re: Fw.",
+          "sender": "███████████████████████████",
+          "body": "I think because you gave your dates and they always tried to accommodate and you cancelled 3 times they aren't happy about that.\n\nHe didn't write anything nor did I talk to him he just forwarded the email to me as I did to you.\n\nAlso he usually forwards everything to my uncle so I wanted to ask you if you could please be a little more\n\nformal if you're planning to email him again.\n\nThey are really really formal especially when they haven't met the person yet. I'll see what they are going to say but what I wrote in the email is what I was planning to tell my uncle when I see\n\nhim.\n\nEnvoy de mon smartphone BlackBerry d Orange",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": "███████████████████████████ [] [] []"
+          }
+        },
+        {
+          "row_id": "EFTA01770839-3",
+          "message_index": 3,
+          "sent_at": "2011-12-19T15:20:51+00:00",
+          "subject": "Re: Fw:",
+          "sender": "jeffrey epstein",
+          "body": "Ask him to show you the email to me ?? Never never received anything\n\nSorry for all the typos .Sent from my iPhone",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": "jeffrey epstein [] [] []"
+          }
+        },
+        {
+          "row_id": "EFTA01770839-4",
+          "message_index": 4,
+          "sent_at": "2011-12-19T14:26:00+00:00",
+          "subject": "Re:",
+          "sender": "███████████████████████████",
+          "body": "Bonjour Sidi\n\nJ'ai bien recu ton mail. J'ai transfere le mail d'origine ou tu disais que le 22 serait possible. Il m'a dit qu'il t'avait envoye un mail le lendemain auquel il n'aurait pas eu de reponses. Il semble qu'il a un contretemps du a une mauvaise coordination de son programme avec celui d'autres partenaires qui doivent l'accompagner a Abidjan.\n\nJe pense qu'il te contactera a nouveau directement pour se mettre d'accord avec toi pour de nouvelles dates.\n\nJe te remercie\n\nJe t'embrasse.\n\nEnvoy de mon smartphone BlackBerry d Orange",
+          "metadata": {
+            "to_recipients": "[\"Sidi Tiémoko TOURE\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": "███████████████████████████ [\"sidi tiémoko toure\"] [] []"
+          }
+        },
+        {
+          "row_id": "EFTA01770839-5",
+          "message_index": 5,
+          "sent_at": "2011-12-19T17:22:35+00:00",
+          "subject": "FW:",
+          "sender": "Sidi Ti moko TOURE",
+          "body": "",
+          "metadata": {
+            "to_recipients": "[\"Nina Keita\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": "sidi ti moko toure [\"nina keita\"] [] []"
+          }
+        },
+        {
+          "row_id": "EFTA01770839-6",
+          "message_index": 6,
+          "sent_at": "2011-12-15T17:42:13+00:00",
+          "subject": null,
+          "sender": "jeevacation@gmail.com",
+          "body": "I assume that as I have not heard back , that at this time it is inconvenient, I will) try to schedule the middle of January„ thank you for your effort.",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": "jeevacation@gmail.com [] [] []"
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA01841079",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00010",
+        "release_batch": 10
+      },
+      "messages": [
+        {
+          "row_id": "EFTA01841079-0",
+          "message_index": 0,
+          "sent_at": "2012-02-01T16:18:29+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "The number I have for Nina Keita says it is not a working number...might anyone have a new number for her?\n\nI have the below:\n\nEFTA_R1_00226538\nEFTA01841079",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[\"jeevacation@gmail.com\"]",
+            "bcc_recipients": "[]",
+            "all_participants": "lesley groff [\"jeffrey epstein\"] [\"jeevacation@gmail.com\"] []"
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA01845582",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00010",
+        "release_batch": 10
+      },
+      "messages": [
+        {
+          "row_id": "EFTA01845582-0",
+          "message_index": 0,
+          "sent_at": "2012-03-14T14:56:00+00:00",
+          "subject": "Nina Keita is here!",
+          "sender": "Lesley Groff <lesleyjee@gmail.com>",
+          "body": "Nina Keita is here!",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein CC\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": "lesley groff <lesleyjee@gmail.com> [\"jeffrey epstein cc\"] [] []"
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02294431",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02294431-0",
+          "message_index": 0,
+          "sent_at": "2016-04-22T11:03:08+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "Nina Keita is confirmed to come see you at 11am on Monday.",
+          "metadata": {
+            "to_recipients": "[\"Jefffrey Epstein\"]",
+            "cc_recipients": "[\"Lyn Fontanilla\",\"Jojo Fontanilla\",\"merwin dela cruz\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"jefffrey epstein\"] [\"lyn fontanilla\", \"jojo fontanilla\", \"merwin dela cruz\"] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02309245",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02309245-0",
+          "message_index": 0,
+          "sent_at": "2012-06-18T11:45:00+00:00",
+          "subject": "Schedule",
+          "sender": "Lesley Groff",
+          "body": "10:00 appt with\n\n3:00 appt with and her cousin Dramane Ouattara and his wife Louis=\n\n6:30 Cocktail Reception for Premier of The Newsroom\n\n7:30 Screening of The Newsroom\n\nTime Warner Screening Room\n\nOne Time Warner Center 10th Floor (entrance at 58th street)\n\nDinner to follow the screening at Porter House New York Time Warner Center, 1= Columbus Circle 4th Floor\n\nAND\n\n6:45 Judy Collins Live at the Metropolitan Museum of Art with Yoed Nir. Use t=e Museum's 83rd street and 5th ave entrance\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein <u>Jeffrey</u>\"]",
+            "cc_recipients": "[\"Lynn and Jojo\",\"Lynn and Jojo\",\"Richard Barnett\",\"Frances Derby\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"epstein <u>jeffrey</u>\"] [\"lynn and jojo\", \"lynn and jojo\", \"richard barnett\", \"frances derby\"] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02350989",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02350989-0",
+          "message_index": 0,
+          "sent_at": "2012-06-22T16:10:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff <██████████████████████>",
+          "body": "Nina Keita will send her uncle an email and ask if he is available to meet up! (she says she will send an email to ask \"them\")",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[\"███ ███████ ███████ ███\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff <██████████████████████> [\"jeffrey epstein\"] [\"███ ███████ ███████ ███\"] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02355047",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02355047-0",
+          "message_index": 0,
+          "sent_at": "2012-06-16T20:44:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff <██████████████████>",
+          "body": "Nina Keita has confirmed she along with her cousin Dramane Ouattara and his wife Louise will come see you at 3pm on Monday June 18\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey\"]",
+            "cc_recipients": "[\"████████████████████████████ Lynn and Jojo\",\"Lynn and Jojo\",\"Richard Kahn\",\"Frances Derby\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff <██████████████████> [\"epstein jeffrey\"] [\"████████████████████████████ lynn and jojo\", \"lynn and jojo\", \"richard kahn\", \"frances derby\"] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02356512",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02356512-0",
+          "message_index": 0,
+          "sent_at": "2017-02-26T01:59:00+00:00",
+          "subject": "Re:",
+          "sender": "Nina K.",
+          "body": "Hi Jeffrey,\n\nI would love to! I have class Wednesday and Thursday next week, other than that I am free most of the time.\n\nBest,\n\nNina\n\nNina Keita\n\nColumbia Business School I Class of 2017",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " nina k. [\"jeffrey e.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02356512-1",
+          "message_index": 1,
+          "sent_at": "2017-02-25T10:00:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Im intown week of 13 th come visit\n\nplease note\n\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE Unauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02385088",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02385088-0",
+          "message_index": 0,
+          "sent_at": "2017-03-02T00:29:00+00:00",
+          "subject": "Nina Keita",
+          "sender": null,
+          "body": "Nina Keita has confirmed she will come see you at 4:30pm on Tuesday March 14th\n\nTues. March 14, 2017 NY\n\n4:30pm Appt w/Nina Keita\n\n7:00pm Go See Hamilton on Broadway w/Karyna! 2 tickets from Amex",
+          "metadata": {
+            "to_recipients": "[\"Jefffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " [\"jefffrey epstein\"] [] []"
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02402442",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02402442-0",
+          "message_index": 0,
+          "sent_at": "2012-05-29T15:26:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "Nina Keita is on her way...she is at 34th and 3rd...says she could be 5 minutes late if traffic is bad.",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"jeffrey epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02544181",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02544181-0",
+          "message_index": 0,
+          "sent_at": "2011-09-08T13:46:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "I spoke with She will be arriving with her Uncle, President of Ivory Coast, the evening of Mon. Sept. 19th. She does not know their schedule as of yet with all the UN activities, but said she will be in touch.\n\nI have her email addresses as well and will put in the directory. For your information:\n\nhe likes this best but says sometimes things go to her 'junk' box)",
+          "metadata": {
+            "to_recipients": "[\"Jefffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"jefffrey epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02544292",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02544292-0",
+          "message_index": 0,
+          "sent_at": "2011-09-19T18:14:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "Would you like me to follow up with Nina Keita today re a meeting with her Uncle, the President of Ivory Coast?",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"jeffrey epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02547464",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02547464-0",
+          "message_index": 0,
+          "sent_at": "2011-12-19T23:45:00+00:00",
+          "subject": "Re: Fw:",
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "thanks, but you should be aware that something is odd„ first david gives y=ur uncle a fake story about a meeting„ now another story ,maybe they do n=t want you and i to come together„ I deal with all gov't s. = get all my eamils , and they are confirmed,",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02547464-1",
+          "message_index": 1,
+          "sent_at": "2011-12-19T18:49:00+00:00",
+          "subject": "Re: Fw:",
+          "sender": "███████████████████████████████████████████████",
+          "body": "I think because you gave your dates and they alway= tried to accommodate and you cancelled 3 times they aren't happy abou= that.\n\nHe didn't write anything nor did I talk to him he just forw=rded the email to me as I did to you. Also he usually forwards everything to my uncle so I wanted to ask you if y=u could please be a little more formal if you're planning to email him=again.\n\nThey are really really formal especially when they haven't =et the person yet.\n\nI'll see what they are going to say but what I wrote in the email is wh=t I was planning to tell my uncle when I see him.\n\nEnvoyé de mon sma=tphone BlackBerry® d’Orange",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ███████████████████████████████████████████████ [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02547464-2",
+          "message_index": 2,
+          "sent_at": "2011-12-19T19:20:51+00:00",
+          "subject": "Re: Fw:",
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "Ask him to show you t=e email to me ?? Never never received anything\n\nSorry for all the ty=os .Sent from my iPhone",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02547464-3",
+          "message_index": 3,
+          "sent_at": "2011-12-19T18:12:40+00:00",
+          "subject": "Re:",
+          "sender": "=>",
+          "body": "Bonjour Sidi\n\nJ'ai bien recu ton mail.\nJ'ai transfere le mail d'origine ou tu=disais que le 22 serait possible.\nIl m'a dit qu'il t'avait =nvoye un mail le lendemain auquel il n'aurait pas eu de reponses.\nIl semble qu'il a un contretemps du a une mauvaise coordination de son =rogramme avec celui d'autres partenaires qui doivent l'accompagner=a Abidjan.\nJe pense qu'il te contactera a nouveau directement pour =e mettre d'accord avec toi pour de nouvelles dates.\n\nle te remercie\n\nJe t'embrasse.\nEnvoyé de mon smartpho=e BlackBerry® d'Orange",
+          "metadata": {
+            "to_recipients": "[\"Sidi Tiémoko TOURE\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " => [\"sidi tiémoko toure\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02547464-4",
+          "message_index": 4,
+          "sent_at": "2011-12-19T17:22:35+00:00",
+          "subject": "FW:",
+          "sender": "Sidi Tiémoko TOUR= <█████████>",
+          "body": "I assume that as I have not heard back , that at this time it is inconv=nient, I willl try to schedule the middle of january„ thank you =or your effort.",
+          "metadata": {
+            "to_recipients": "[\"█████████\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " sidi tiémoko tour= <█████████> [\"█████████\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02549096",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02549096-0",
+          "message_index": 0,
+          "sent_at": "2012-01-29T18:12:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "Nina Keita is confirmed to come see you tomorrow, Monday jan 30 around 6pm\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffre\"]",
+            "cc_recipients": "[\"Lynn and Jojo\",\"Lynn and Jojo\",\"Richard Barnett\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"epstein jeffre\"] [\"lynn and jojo\", \"lynn and jojo\", \"richard barnett\"] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02549338",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02549338-0",
+          "message_index": 0,
+          "sent_at": "2012-02-01T16:18:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff <unknown>",
+          "body": "The number I have for Nina Keita says it is not a working number...might anyone have a new number for her?\n\nI have the below:",
+          "metadata": {
+            "to_recipients": "[\"Jeffre Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff <unknown> [\"jeffre epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02551209",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02551209-0",
+          "message_index": 0,
+          "sent_at": "2012-03-08T14:44:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "Nina Keita will come see you at 11am on WEd. March 14th",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"jeffrey epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02556080",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02556080-0",
+          "message_index": 0,
+          "sent_at": "2012-06-18T11:45:00+00:00",
+          "subject": "Schedule",
+          "sender": "Lesley Groff",
+          "body": "10:00 appt with\n\n3:00 appt with Nina Keita and her cousin Dramane Ouattara and his wife Louis=\n\n6:30 Cocktail Reception for Premier of The Newsroom\n\n7:30 Screening of The Newsroom\n\nTime Warner Screening Room\n\nOne Time Warner Center 10th Floor (entrance at 58th street)\n\nDinner to follow the screening at Porter House New York Time Warner Center, 1= Columbus Circle 4th Floor\n\nAND\n\n6:45 Judy Collins Live at the Metropolitan Museum of Art with Yoed Nir. Use t=e Museum's 83rd street and 5th ave entrance\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey\"]",
+            "cc_recipients": "[\"Frances Derby\",\"Lynn and Jojo\",\"Richard Barnett\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"epstein jeffrey\"] [\"frances derby\", \"lynn and jojo\", \"richard barnett\"] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02556721",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02556721-0",
+          "message_index": 0,
+          "sent_at": "2012-06-22T16:10:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "Nina Keita will send her uncle an email and ask if he is available to =eet up! (she says she will send an email to ask \"them\")",
+          "metadata": {
+            "to_recipients": "[\"Jeffre E stein CC\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"jeffre e stein cc\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02693643",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02693643-0",
+          "message_index": 0,
+          "sent_at": "2011-09-08T13:46:00+00:00",
+          "subject": null,
+          "sender": null,
+          "body": "I spoke with She will be arriving with her Uncle, President of Ivory Coast, the evening of Mon. Sept. 19th. She does not know their schedule as of yet with all the UN activities, but said she will be in touch.\n\nI have her email addresses as well and will put in the directory. For your information:\n\nshe likes this best but says sometimes things go to her 'junk' box)\n\n01122558052884 cell",
+          "metadata": {
+            "to_recipients": "[\"Jefffre Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " [\"jefffre epstein\"] [] []"
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02694103",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02694103-0",
+          "message_index": 0,
+          "sent_at": "2011-09-20T02:49:00+00:00",
+          "subject": "Re:",
+          "sender": "Nina K.",
+          "body": "Hello Jeffrey. We just landed. He didn't tell me yet when you could meet but I had lunch yesterday with him and he said that he'll be in NY until Thursday but will meet you before leaving for sure. I wasn't given the exact date yet.",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " nina k. [\"jeffrey epstein\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02694103-1",
+          "message_index": 1,
+          "sent_at": "2011-09-19T09:13:00+00:00",
+          "subject": null,
+          "sender": "Jeffrey Epstein",
+          "body": "schedule?",
+          "metadata": {
+            "to_recipients": "[\"Nina Keita\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein [\"nina keita\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02696245",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02696245-0",
+          "message_index": 0,
+          "sent_at": "2012-01-29T18:12:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "Nina Keita is confirmed to come see you tomorrow, Monday jan 30 around 6pm\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey\"]",
+            "cc_recipients": "[\"Lynn and Jojo\",\"Lynn and Jojo\",\"Richard Barnett\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"epstein jeffrey\"] [\"lynn and jojo\", \"lynn and jojo\", \"richard barnett\"] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02696427",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02696427-0",
+          "message_index": 0,
+          "sent_at": "2012-02-01T16:18:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "The number I have for Nina Keita says it is not a working number...might anyone have a new number for her?",
+          "metadata": {
+            "to_recipients": "[\"Jeffre Epstein CC\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"jeffre epstein cc\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02697257",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02697257-0",
+          "message_index": 0,
+          "sent_at": "2012-03-08T14:44:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "Nina Keita will come see you at 11am on Wed. March 14th",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"jeffrey epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02699021",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02699021-0",
+          "message_index": 0,
+          "sent_at": "2012-05-29T15:26:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff",
+          "body": "Nina Keita is on her way...she is at 34th and 3rd...says she could be 5 minutes late if traffic is bad.",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"jeffrey epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02699552",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02699552-0",
+          "message_index": 0,
+          "sent_at": "2012-06-16T20:44:00+00:00",
+          "subject": "Nina Keita",
+          "sender": "Lesley Groff <unknown>",
+          "body": "Nina Keita has confirmed she along with her cousin Dramane Ouattara and his wife Louise will come see you at 3pm on Monday June 18\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffre\"]",
+            "cc_recipients": "[\"Lynn and Jojo\",\"Lynn and Jojo\",\"Richard Kahn\",\"Frances Derby\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff <unknown> [\"epstein jeffre\"] [\"lynn and jojo\", \"lynn and jojo\", \"richard kahn\", \"frances derby\"] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "b06cfc4532695383b7fb74ed77baf90a",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "05db4253f25932e06a4de8a900e3ade6",
+          "message_index": 0,
+          "sent_at": "2013-09-21T20:14:51+00:00",
+          "subject": "",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "siditoure@hotmail.com or sidioaly@yahoo.com.   chief of staff of outara,    he arrives tomorw,  try to coordianate,  i am flexible.  if you decide you have time\r\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\n\r\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\n\r\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\n\r\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    }
+  ]
+}

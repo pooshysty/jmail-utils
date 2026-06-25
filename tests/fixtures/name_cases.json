@@ -1,0 +1,163 @@
+[
+  {
+    "raw_contact": "Jeff-key Epstein",
+    "occurrences": 32,
+    "expected_canonical_name": "Jeffrey Epstein",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Jefffrev E stem",
+    "occurrences": 2,
+    "expected_canonical_name": "Jeffrey Epstein",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Jeffrey I",
+    "occurrences": 1,
+    "expected_canonical_name": "Jeffrey Epstein",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "jeffrey I.",
+    "occurrences": 1,
+    "expected_canonical_name": "Jeffrey Epstein",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Rich Khan",
+    "occurrences": 46,
+    "expected_canonical_name": "Richard Kahn",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Lesley Groll",
+    "occurrences": 36,
+    "expected_canonical_name": "Lesley Groff",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Lesley Jee <lesley.jee@gmail.com>",
+    "occurrences": 17,
+    "expected_canonical_name": "Lesley Groff",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "direct_email_match"
+  },
+  {
+    "raw_contact": "Lesley Groff <II",
+    "occurrences": 2,
+    "expected_canonical_name": "Lesley Groff",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Lesley Groff <EIMI",
+    "occurrences": 3,
+    "expected_canonical_name": "Lesley Groff",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "=elanie Spinella",
+    "occurrences": 6,
+    "expected_canonical_name": "Melanie Spinella",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "AI seckel",
+    "occurrences": 9,
+    "expected_canonical_name": "Al Seckel",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Ka na Shuliak",
+    "occurrences": 47,
+    "expected_canonical_name": "Karyna Shuliak",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "izmo Epstein",
+    "occurrences": 2,
+    "expected_canonical_name": "Mark Epstein",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "=arnaby Marsh",
+    "occurrences": 2,
+    "expected_canonical_name": "Barnaby Marsh",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "La Visoski Larry",
+    "occurrences": 3,
+    "expected_canonical_name": "Larry Visoski",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Joi Ito",
+    "occurrences": 3042,
+    "expected_canonical_name": "Joichi Ito",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Joi It",
+    "occurrences": 13,
+    "expected_canonical_name": "Joichi Ito",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Jo' it",
+    "occurrences": 1,
+    "expected_canonical_name": "Joichi Ito",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Jonath=n Farkas",
+    "occurrences": 1,
+    "expected_canonical_name": "Jonathan Farkas",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "surname_prefix_first_prefix"
+  },
+  {
+    "raw_contact": "Johnathan farkas",
+    "occurrences": 1,
+    "expected_canonical_name": "Jonathan Farkas",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Sultan=Bin Sulayem",
+    "occurrences": 1,
+    "expected_canonical_name": "Sultan Bin Sulayem",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Sultan Sulayem",
+    "occurrences": 1,
+    "expected_canonical_name": "Sultan Bin Sulayem",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  },
+  {
+    "raw_contact": "Farkas, Jonathan I",
+    "occurrences": 1,
+    "expected_canonical_name": "Jonathan Farkas",
+    "expected_confidence_bucket": "high",
+    "expected_evidence": "manual_name_alias"
+  }
+]

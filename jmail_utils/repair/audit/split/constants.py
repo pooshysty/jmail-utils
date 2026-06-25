@@ -1,0 +1,68 @@
+"""Shared field and severity definitions for split-audit artifacts."""
+
+from __future__ import annotations
+
+from typing import Mapping
+
+SEVERITY_ORDER: Mapping[str, int] = {"low": 0, "medium": 1, "high": 2}
+
+AUDIT_CSV_FIELDS: tuple[str, ...] = (
+    "doc_id",
+    "jmail_url",
+    "source_key",
+    "source_family",
+    "source_label",
+    "account_email",
+    "folder_path",
+    "email_drop_id",
+    "release_batch",
+    "row_id",
+    "message_index",
+    "source_sent_at",
+    "source_sender",
+    "source_subject",
+    "source_body_len",
+    "doc_message_count",
+    "candidate_index",
+    "severity",
+    "evidence_score",
+    "reason_codes",
+    "marker_type",
+    "line_start",
+    "line_end",
+    "parsed_from",
+    "parsed_to",
+    "parsed_cc",
+    "parsed_date_raw",
+    "parsed_date",
+    "parsed_subject",
+    "parsed_message_ids",
+    "header_labels",
+    "same_doc_match_count",
+    "same_doc_match_row_ids",
+    "same_doc_match_reasons",
+    "same_doc_best_body_overlap",
+    "likely_already_split",
+    "possible_missing_split",
+    "source_lead_in_token_count",
+    "source_quoted_token_count",
+    "source_quoted_to_lead_ratio",
+    "candidate_payload_token_count",
+    "cluster_evidence_checked",
+    "cluster_id",
+    "cluster_doc_count",
+    "same_cluster_match_count",
+    "same_cluster_match_reasons",
+    "same_cluster_best_body_overlap",
+    "likely_split_elsewhere_in_cluster",
+    "possible_missing_cluster_split",
+    "cluster_match_doc_ids",
+    "cluster_match_jmail_urls",
+    "cluster_match_row_ids",
+    "cluster_match_summaries",
+    "body_fingerprint",
+    "snippet_before",
+    "snippet_after",
+)
+
+__all__ = ["AUDIT_CSV_FIELDS", "SEVERITY_ORDER"]

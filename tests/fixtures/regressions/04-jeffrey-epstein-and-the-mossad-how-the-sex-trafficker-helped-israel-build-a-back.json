@@ -1,0 +1,2355 @@
+{
+  "annotation_file": "04-jeffrey-epstein-and-the-mossad-how-the-sex-trafficker-helped-israel-build-a-back.json",
+  "active_cases": [
+    {
+      "case_index": 9,
+      "label": "NYT missing editorial",
+      "present_doc_ids": [
+        "EFTA02405163",
+        "c6b5ac15ad75be324155f6f6e2a4f183"
+      ],
+      "distractor_doc_ids": [
+        "0101feb6f1ff3907601a5554d6a77adf",
+        "0be2e4f3c0ed88bb4a006781ac96bbf2",
+        "15cf6ccf76f1d64f4ef92633d49d714a"
+      ]
+    },
+    {
+      "case_index": 12,
+      "label": "I am not political",
+      "present_doc_ids": [
+        "6e1923c55533a9a07ca40e25dadb55b9",
+        "EFTA02503723"
+      ],
+      "distractor_doc_ids": [
+        "0101feb6f1ff3907601a5554d6a77adf",
+        "0be2e4f3c0ed88bb4a006781ac96bbf2",
+        "15cf6ccf76f1d64f4ef92633d49d714a"
+      ]
+    },
+    {
+      "case_index": 17,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA02610179",
+        "EFTA02612116",
+        "EFTA02612203",
+        "EFTA02612254"
+      ],
+      "distractor_doc_ids": [
+        "0101feb6f1ff3907601a5554d6a77adf",
+        "0be2e4f3c0ed88bb4a006781ac96bbf2",
+        "15cf6ccf76f1d64f4ef92633d49d714a"
+      ]
+    }
+  ],
+  "weak_cases": [
+    {
+      "case_index": 1,
+      "label": "R U awake",
+      "present_doc_ids": [
+        "305e6b6758166971922d3766e5498797",
+        "EFTA02397221",
+        "EFTA02569306",
+        "EFTA02569342",
+        "b118fa012efffa84e65886cca407c4e3"
+      ],
+      "distractor_doc_ids": [
+        "0101feb6f1ff3907601a5554d6a77adf",
+        "0be2e4f3c0ed88bb4a006781ac96bbf2",
+        "15cf6ccf76f1d64f4ef92633d49d714a"
+      ]
+    },
+    {
+      "case_index": 3,
+      "label": "jagland is going to see putin",
+      "present_doc_ids": [
+        "8f1ae47c27cf5cf0631aec466d555b95",
+        "c72825331cd99040326b38108aff6083"
+      ],
+      "distractor_doc_ids": [
+        "0101feb6f1ff3907601a5554d6a77adf",
+        "0be2e4f3c0ed88bb4a006781ac96bbf2",
+        "15cf6ccf76f1d64f4ef92633d49d714a"
+      ]
+    },
+    {
+      "case_index": 11,
+      "label": "not before g20",
+      "present_doc_ids": [
+        "15cf6ccf76f1d64f4ef92633d49d714a",
+        "1f8db3c2a627714c58549f9089ac8521",
+        "27581de3a1ce76889798e4ff085d94f2",
+        "5170521b9c1176e2f9c8c0697f8dcb69",
+        "6e365e2a8430348ebf865d86bf2f5f1d",
+        "HOUSE_OVERSIGHT_031964",
+        "f74da467d6c06676b9f6349ed786d62b"
+      ],
+      "distractor_doc_ids": [
+        "0101feb6f1ff3907601a5554d6a77adf",
+        "0be2e4f3c0ed88bb4a006781ac96bbf2",
+        "26e4ca30a2660d739ca4ae02ddda6469"
+      ]
+    },
+    {
+      "case_index": 13,
+      "label": "Obama is highly vulnerable",
+      "present_doc_ids": [
+        "EFTA02397203",
+        "HOUSE_OVERSIGHT_026618",
+        "HOUSE_OVERSIGHT_028485",
+        "b4d2519e4b4c97c77a3f11717ba1dbb7"
+      ],
+      "distractor_doc_ids": [
+        "0101feb6f1ff3907601a5554d6a77adf",
+        "15cf6ccf76f1d64f4ef92633d49d714a",
+        "1f8db3c2a627714c58549f9089ac8521"
+      ]
+    },
+    {
+      "case_index": 14,
+      "label": "Iran Has Escaped a Noose",
+      "present_doc_ids": [
+        "8cc20cfa63c0d908615b6c3667ad907e",
+        "EFTA02370064"
+      ],
+      "distractor_doc_ids": [
+        "0101feb6f1ff3907601a5554d6a77adf",
+        "0be2e4f3c0ed88bb4a006781ac96bbf2",
+        "15cf6ccf76f1d64f4ef92633d49d714a"
+      ]
+    },
+    {
+      "case_index": 15,
+      "label": "Clinton 21yrs ago",
+      "present_doc_ids": [
+        "0be2e4f3c0ed88bb4a006781ac96bbf2",
+        "EFTA02502363",
+        "EFTA02502764",
+        "HOUSE_OVERSIGHT_025878",
+        "HOUSE_OVERSIGHT_026354",
+        "HOUSE_OVERSIGHT_026355",
+        "HOUSE_OVERSIGHT_028486"
+      ],
+      "distractor_doc_ids": [
+        "0101feb6f1ff3907601a5554d6a77adf",
+        "15cf6ccf76f1d64f4ef92633d49d714a",
+        "1f8db3c2a627714c58549f9089ac8521"
+      ]
+    },
+    {
+      "case_index": 16,
+      "label": "great meetings",
+      "present_doc_ids": [
+        "EFTA02496409",
+        "a492f22845077c444ae8c8513ee6f5d2"
+      ],
+      "distractor_doc_ids": [
+        "0101feb6f1ff3907601a5554d6a77adf",
+        "0be2e4f3c0ed88bb4a006781ac96bbf2",
+        "15cf6ccf76f1d64f4ef92633d49d714a"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "0101feb6f1ff3907601a5554d6a77adf",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "4f4c325bd5dcf37e2d4598f9cf8d5f7b",
+          "message_index": 0,
+          "sent_at": "2013-06-12T13:50:06+00:00",
+          "subject": "",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "putin will re do his staff in the summer.   bringing only very trusted people closer...   more info on phone or face to face.\n-- \n***********************************************************\n\r\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJeffrey Epstein \n\r\nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\n\r\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "0be2e4f3c0ed88bb4a006781ac96bbf2",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "856d3032e5fc7584ab1a4c492dd8e10b",
+          "message_index": 0,
+          "sent_at": "2015-04-23T18:04:41+00:00",
+          "subject": "Fwd: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+          "body": "Hi Jeff",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey  <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"epstein jeffrey  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "b872e04c795fc3cc94fe7382d6b91886",
+          "message_index": 0,
+          "sent_at": "2015-04-23T19:08:55+00:00",
+          "subject": "Re: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "jeffrey E.  <jeevacation@gmail.com>",
+          "body": "this is your interview  not his",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey e.  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "15cf6ccf76f1d64f4ef92633d49d714a",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "8156175ef60f0c1cf14f7997e3a6c6fb",
+          "message_index": 0,
+          "sent_at": "2013-09-01T14:54:47+00:00",
+          "subject": "",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "hopefully somone suggests getting authorization now for Iran.   the congress woudl do it",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "1f8db3c2a627714c58549f9089ac8521",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "efbc5ade078660a44afe113f5329aa31",
+          "message_index": 0,
+          "sent_at": "2013-08-31T14:36:40+00:00",
+          "subject": "",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "Time to write the wait \"until too late \"op Ed ??? \n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\n\r\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\n\r\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\n\r\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "26e4ca30a2660d739ca4ae02ddda6469",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "675c93e077475a40ccb44c11f29c7068",
+          "message_index": 0,
+          "sent_at": "2013-05-20T08:48:00+00:00",
+          "subject": "Op-Ed draft Last Version",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "Jeff\nSorry to disturb you. This is the right draft. It has certain slight but important modifications. Please delete the previous one to avoid confusion. Thx. \nBest \nEB\n>>> \n>>> The unfolding tragedy in Syria which already cost the lives of 75 thousands had culminated these days with evidence of the use of nerve agents by the Assad regime against his own citizens and the videotaped executions as well as canibalism  in the name of God on behalf of the rebels. Have we said: \"tough neighbourhood \" ? lives lost, red lines crossed but no coordinated plan, in sight, to end it had yet emerged.\n>>> Beyond the human suffering three main risks are embedded in this situation: first, the very continuation of the blood spill in a place where blood revenge is a cultural norm and the conflict already became a magnet for extremist groups complicates the ending of the bloodshed and increase the odds of post Assad Syria ending up  as a failing state, a new Lebanon at best or somalia at worst.\n>>> Secondly, the possibility of much wider use of chemical weapons grows with every round of actual use, as the psychological thresholds and impact of external deterrence are waning out. And with it the prospect of chemical weapons in terrorists hands and the internal civil war deteriorating into much wider regional conflict. A, deterioration can easily develop as a result of a Syrian attempts to transfer advanced weapon systems to Hezbollah in Lebanon, as Israel is committed to block it. physically if necessary\n>>> Thirdly,and probably more important, the intensive ,risky and resource demanding dealing with the Syrian crisis might detract leaders from tackling the Iranian military nuclear program which in the long term is much more dangerous.\n>>> Assad's armed forces are weak, and heavily attrited by the infighting . more than one player on the world stage or even in the region can destroy his airforce and air defence within a relatively short timeframe. but thats won't necessarily end the fighting or secure the CW arsenal. when one considers the alternatives which had been raised:no fly zone to be imposed by US, Nato orTurkish force separately or combined,\" cordon sanitaire'\" for refugees along the Turkish and Jordanian borders,US or Israeli attacks on the CW capabilities i feel that at this stage all options should remain on the table but worth a try at being avoided and the key to the shortest and life cost reducing path is not in any neighbour's hands ,but in Moscow. it could be argued that under different set of early decisions and actions we would already had won the case over Assad. but that doesn't matter. answers should be given now,immediately, based on PRESENT situation.\n>>> \n>>> The Kremlin has at its disposal the leverages that can convince Assad to leave and at least to stop fighting immediately as a first step towards it. The Russian leaders are as clever as we are and fully understand that Assad is doomed and lost legitimacy.It is not too hard to asses why they are reluctant to say it loudly at this stage.If we want to see an end of fighting and do not want to see Jabhat al Nosra or the likes running Syria added probably by years of bloody massacre of Alawites and others in a no man's land Syria we need Russia to be asked to lead the international effort to end it,with all other players supporting it. in a way a mirror image of what happened in Libya, where Russia was asked to support  an effort lead by the Europeans and backed by the US..\n>>> The Kremlin ,for more than forty years,invested a lot of political capital,financial resources and prestige in the Assads dynasty.They still do. their readiness to keep their commitment to give him SA300 AD and improved radars for the Yakhont shore to sea missiles systems is worrying . in the past they trained and equipped the Syrians.provided intelligence gathering capabilities, they know the CW units generals on first name basis . they perceived the naval outpost in Tartous and Latakia as strategically important for them. and they are making an effort that we don't like, to protect those assets.we should be realistic. the challenge is not to educate Russia. and even if would try it it would end up impractical. its true in the other direction as well/. they can't educate us/ the real challenge for both is to put an end to the massacre without loosing the capability of following cease fire to  remove Assad  from power. This can not be achieved  in a simple way now without the Russians at a leading role.  i don't think that a mutually agreed special role for Russia in post Assad Syria,including naval base rights in the above mentioned ports is a bad deal for all of us ,bearing in mind the alternatives. we can always turn back to the tougher choices if this one fails.\n>>> The Russians are short of perfect as all of us sometimes are. but they are an important world power with special relevance to Eastern Europe, the Middle East and the Caucasus.They have their own interests and perspectives that have to be taken into account parallel to those of all other players. so, there will be a price for their readiness to lead. this price is what has to be pre negotiated. Russia might push to the table other issues from MD, to other points of difference with the US or its allies. \n>>> but Putin behaved in a very responsible manner when it came to supply of  advanced air defence systems to Iran. and as of now Syria is still several months from potentially having SA300 operational.not to mention that however modern and effective those systems are they are not invincible or undestroyable.\n>>> it is my judgment that giving Russia the opportunity to lead and hopefully succeed in  such an effort can  help shaping not just Syria but Russian attitude towards cooperation on world stage regarding other sour issues. \n>>> news are that secretary Kerry's trip to Russia had not yet yielded this result. it was however an important visit that proves the sincerity of the Secretary and the administration in trying exhausting all alternatives before turning to tougher choices. I'm confident of the need to try again. thats not a zero-sum game. we have to retry,open minded, self confident, not out of weakness but out of sobriety regarding the huge toll of paralysis. no one can assure success. but it worth trying once again. even harder.\n>",
+          "metadata": {
+            "to_recipients": "[\"Epshtein Jeffrey  <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"epshtein jeffrey  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "27097013f7e818934168006467af0449",
+          "message_index": 0,
+          "sent_at": "2013-05-20T13:25:30+00:00",
+          "subject": "Re: Op-Ed draft Last Version",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "Need s editing .  I'll call in two hrs\n\nOn Monday, May 20, 2013, ehud barak  wrote:\nJeff\n\r\nSorry to disturb you. This is the right draft. It has certain slight but important modifications. Please delete the previous one to avoid confusion. Thx.\n\r\nBest\n\r\nEB\n\r\n>>>\n\r\n>>> The unfolding tragedy in Syria which already cost the lives of 75 thousands had culminated these days with evidence of the use of nerve agents by the Assad regime against his own citizens and the videotaped executions as well as canibalism  in the name of God on behalf of the rebels. Have we said: \"tough neighbourhood \" ? lives lost, red lines crossed but no coordinated plan, in sight, to end it had yet emerged.\n\r\n\r\n>>> Beyond the human suffering three main risks are embedded in this situation: first, the very continuation of the blood spill in a place where blood revenge is a cultural norm and the conflict already became a magnet for extremist groups complicates the ending of the bloodshed and increase the odds of post Assad Syria ending up  as a failing state, a new Lebanon at best or somalia at worst.\n\r\n\r\n>>> Secondly, the possibility of much wider use of chemical weapons grows with every round of actual use, as the psychological thresholds and impact of external deterrence are waning out. And with it the prospect of chemical weapons in terrorists hands and the internal civil war deteriorating into much wider regional conflict. A, deterioration can easily develop as a result of a Syrian attempts to transfer advanced weapon systems to Hezbollah in Lebanon, as Israel is committed to block it. physically if necessary\n\r\n\r\n>>> Thirdly,and probably more important, the intensive ,risky and resource demanding dealing with the Syrian crisis might detract leaders from tackling the Iranian military nuclear program which in the long term is much more dangerous.\n\r\n\r\n>>> Assad's armed forces are weak, and heavily attrited by the infighting . more than one player on the world stage or even in the region can destroy his airforce and air defence within a relatively short timeframe. but thats won't necessarily end the fighting or secure the CW arsenal. when one considers the alternatives which had been raised:no fly zone to be imposed by US, Nato orTurkish force separately or combined,\" cordon sanitaire'\" for refugees along the Turkish and Jordanian borders,US or Israeli attacks on the CW capabilities i feel that at this stage all options should remain on the table but worth a try at being avoided and the key to the shortest and life cost reducing path is not in any neighbour's hands ,but in Moscow. it could be argued that under different set of early decisions and actions we would already had won the case over Assad. but that doesn't matter. answers should be given now,immediately, based on PRESENT situation.\n\r\n\r\n>>>\n\r\n>>> The Kremlin has at its disposal the leverages that can convince Assad to leave and at least to stop fighting immediately as a first step towards it. The Russian leaders are as clever as we are and fully understand that Assad is doomed and lost legitimacy.It is not too hard to asses why they are reluctant to say it loudly at this stage.If we want to see an end of fighting and do not want to see Jabhat al Nosra or the likes running Syria added probably by years of bloody massacre of Alawites and others in a no man's land Syria we need Russia to be asked to lead the international effort to end it,with all other players supporting it. in a way a mirror image of what happened in Libya, where Russia was asked to support  an effort lead by the Europeans and backed by the US..\n\r\n\r\n>>> The Kremlin ,for more than forty years,invested a lot of political capital,financial resources and prestige in the Assads dynasty.They still do. their readiness to keep their commitment to give him SA300 AD and improved radars for the Yakhont shore to sea missiles systems is worrying . in the past they trained and equipped the Syrians.provided intelligence gathering capabilities, they know the CW units generals on first name basis . they perceived the naval outpost in Tartous and Latakia as strategically important for them. and they are making an effort that we don't like, to protect those assets.we should be realistic. the challenge is not to educate Russia. and even if would try it it would end up impractical. its true in the other direction as well/. they can't educate us/ the real challenge for both is to put an end to the massacre without loosing the capability of following cease fire to  remove Assad  from power. This can not be achieved  in a simple way now without the Russians at a leading role.  i don't think that a mutually agreed special role for Russia in post Assad Syria,including naval base rights in the above mentioned ports is a bad deal for all of us ,bearing in mind the alternatives. we can always turn back to the tougher choices if this one fails.\n\r\n\r\n>>> The Russians are short of perfect as all of us sometimes are. but they are an important world power with special relevance to Eastern Europe, the Middle East and the Caucasus.They have their own interests and perspectives that have to be taken into account parallel to those of all other players. so, there will be a price for their readiness to lead. this price is what has to be pre negotiated. Russia might push to the table other issues from MD, to other points of difference with the US or its allies.\n\r\n\r\n>>> but Putin behaved in a very responsible manner when it came to supply of  advanced air defence systems to Iran. and as of now Syria is still several months from potentially having SA300 operational.not to mention that however modern and effective those systems are they are not invincible or undestroyable.\n\r\n\r\n>>> it is my judgment that giving Russia the opportunity to lead and hopefully succeed in  such an effort can  help shaping not just Syria but Russian attitude towards cooperation on world stage regarding other sour issues.\n\r\n\r\n>>> news are that secretary Kerry's trip to Russia had not yet yielded this result. it was however an important visit that proves the sincerity of the Secretary and the administration in trying exhausting all alternatives before turning to tougher choices. I'm confident of the need to try again. thats not a zero-sum game. we have to retry,open minded, self confident, not out of weakness but out of sobriety regarding the huge toll of paralysis. no one can assure success. but it worth trying once again. even harder.\n\r\n\r\n>\n\r\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\n\r\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\n\r\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\n\r\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "43922c4a6f599b27240ee06fd1077820",
+          "message_index": 0,
+          "sent_at": "2013-05-20T18:51:36+00:00",
+          "subject": "Re: Op-Ed draft Last Version",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "Jeff",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epstein  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "27581de3a1ce76889798e4ff085d94f2",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "bf3f044157da066bfd41c20d8ced3773",
+          "message_index": 0,
+          "sent_at": "2013-08-31T20:33:21+00:00",
+          "subject": "Re:",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "it might be launched before the op ed will be accepted by any major paper\nOn Aug 31, 2013, at 1:06 PM, Jeffrey Epstein <jeevacation@gmail.com> wrote:",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epstein  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "305e6b6758166971922d3766e5498797",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "07737c2f3462d69dae2d10302ccadc02",
+          "message_index": 0,
+          "sent_at": "2013-05-09T09:37:41+00:00",
+          "subject": "R U awake?",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "if yes, pl call. EB. 972506286600",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epshtein  <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epshtein  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "b204b658094db677411e8ef5a3e3f477",
+          "message_index": 0,
+          "sent_at": "2013-05-09T09:54:36+00:00",
+          "subject": "Re: R U awake?",
+          "sender": "Jeffrey <jeevacation@gmail.com>",
+          "body": "3407758111 I cannot get through to your Israeli number \n\nSorry for all the typos .Sent from my iPhone\n\nOn May 9, 2013, at 1:07 AM, ehud barak  wrote:\n\n> if yes, pl call. EB. 972506286600",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "bd1dd06570cc49ee83e2ee7a08b90d5d",
+          "message_index": 0,
+          "sent_at": "2013-05-09T10:23:16+00:00",
+          "subject": "Re: R U awake?",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "jeff\npl don't share the info with any of our friends. best.EB\nOn May 9, 2013, at 8:24 AM, Jeffrey  wrote:\n\n> 3407758111 I cannot get through to your Israeli number \n> \n> Sorry for all the typos .Sent from my iPhone\n> \n> On May 9, 2013, at 1:07 AM, ehud barak  wrote:\n> \n>> if yes, pl call. EB. 972506286600",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "6848a679a39642e749ffbaff33ea1ddf",
+          "message_index": 0,
+          "sent_at": "2013-05-09T10:25:14+00:00",
+          "subject": "Re: R U awake?",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "Of course not .    I think you should let Putin know you will be in Moscow .    See if he wants private time \n\nOn Thursday, May 9, 2013, ehud barak  wrote:\n\r\njeff\n\r\npl don't share the info with any of our friends. best.EB\n\r\nOn May 9, 2013, at 8:24 AM, Jeffrey <jeevacation@gmail.com> wrote:\n\r\n\n\r\n> 3407758111 I cannot get through to your Israeli number\n\r\n>\n\r\n> Sorry for all the typos .Sent from my iPhone\n\r\n>\n\r\n> On May 9, 2013, at 1:07 AM, ehud barak <ehbarak1@gmail.com> wrote:\n\r\n>\n\r\n>> if yes, pl call. EB. 972506286600\n\r\n\n\r\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\n\r\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\n\r\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\n\r\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "5170521b9c1176e2f9c8c0697f8dcb69",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "b2230c7601c4aba3655a22df4c09aac1",
+          "message_index": 0,
+          "sent_at": "2013-08-31T23:51:40+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "I would use the opportunity to compare it with iran.   the solutions become more compelx  with time  not less.   i think many people would like your views on egypt. syria, etc.   russias role.? i think you might point out the gassing of \" women and children \"   is an expressions from the 20th centry .   women are no longer equiv to children, . civilians. vs combatants  . only.",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "685026b7a49ce70ea8c317c3b42af973",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "783722c053634311494c4f338ca715a3",
+          "message_index": 0,
+          "sent_at": "2014-02-21T17:40:49+00:00",
+          "subject": "",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "with civil unrest exploding in ukraine syria, somolia, libya,   and the desperation of those in power,  isn't this perfect for you\n-- \n***********************************************************\n\r\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJeffrey Epstein \n\r\nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\n\r\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "6e1923c55533a9a07ca40e25dadb55b9",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "5f594e982ba8c441ec489de4f611cfc2",
+          "message_index": 0,
+          "sent_at": "2015-04-23T15:50:30+00:00",
+          "subject": "",
+          "sender": "jeffrey E.  <jeevacation@gmail.com>",
+          "body": "I spoke to sergey afterwards.   he will help.    I suggest you send him a note that states   .  that you think Putin and his advisors   would benefit from spending some time with Jeffrey  to discuss   markets  . currency and the financial system in the new world of zero interest rates.   and that I am not political.   He has to answer certain questions.  speak today\n-- \n        please note\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJEE\nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey e.  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "6c368958df707ddaf9648d698d23cc2d",
+          "message_index": 0,
+          "sent_at": "2015-04-23T16:40:24+00:00",
+          "subject": "",
+          "sender": "jeffrey E.  <jeevacation@gmail.com>",
+          "body": "sorry , my jet lag was bad last night.  when you receive the list from sergey  he asked that we prioritze who we would find most interesting\n-- \n        please note\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJEE\nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey e.  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "6e365e2a8430348ebf865d86bf2f5f1d",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "57b9865bec36ad6fda3380cbf2eed9f6",
+          "message_index": 0,
+          "sent_at": "2013-08-31T23:25:55+00:00",
+          "subject": "Re:",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "After listening to POTUS speech, You're probably right. EB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epstein  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "7807c0050af6ccbec48502bf663ae603",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "cb2bdc4181640e19c00a61630c5faafb",
+          "message_index": 0,
+          "sent_at": "2013-05-22T02:43:54+00:00",
+          "subject": "",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "Putin asked that i meet him in st petersburg the same time as his economic conference   I told him no,  .  If he wants to meet he will need to set aside real time and privacy,   lets see what happens\r\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\n\r\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\n\r\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\n\r\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "7924f6926738907f5696b777cecb121d",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "6c9944d5f610d3140bc756dc23de3e90",
+          "message_index": 0,
+          "sent_at": "2013-05-26T20:38:55+00:00",
+          "subject": "Re: 3rd June in NY",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "Yes. I will. Till the 8th I believe. I'll attend Dr. K birthday.  Re Putin I'll talk to you later. EB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epstein  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "8cc20cfa63c0d908615b6c3667ad907e",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "099ef305c97f67acb5b5bbe959196764",
+          "message_index": 0,
+          "sent_at": "2015-04-08T23:08:50+00:00",
+          "subject": "Fwd: CNBC.com Video: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+          "body": "Fyi",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey  <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"epstein jeffrey  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "8f1ae47c27cf5cf0631aec466d555b95",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "7cee33389de27ced40ee674b6117d4ab",
+          "message_index": 0,
+          "sent_at": "2013-05-09T22:28:22+00:00",
+          "subject": "",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "on may 20  thorhbjorn jagland is going to see putin in sochi,   jagland asked that I make myself availble to meet with him sometine in june, to explain how russia can structure deals in order to encourage western investment,   I never met him,   wanted you to know.\r\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\n\r\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\n\r\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\n\r\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "5706b613ce40596dc62c70a1adcf417a",
+          "message_index": 0,
+          "sent_at": "2013-05-09T23:24:44+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "Ok, panetta??, Alexander, Clarke ?\n\nOn Thursday, May 9, 2013, ehud barak  wrote:\n\r\ni know Jagland for long time.probably we have to talk about it. EB\nOn May 9, 2013, at 8:58 PM, Jeffrey Epstein <jeevacation@gmail.com> wrote:",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "9dad8013ed5437252ce1cb50cf55f754",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "e1a48fd387ef8e9dacf25ffd9abab79c",
+          "message_index": 0,
+          "sent_at": "2013-05-20T16:26:17+00:00",
+          "subject": "first edit for your comments",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": ">>>   Wait Until Its Too Late,-  seems to be the  new fashionable  foreign policy .The unfolding tragedy in Syria has already cost 75  thousand precious lives and millions displaced. . The complex dilemmma recently illustrated in bright colors , by the recent juxtapostion of the evidence of  \r\nnerve agents  being  used by the Assad regime against its own,  alongside  the vivid \r\nvideos of executions and  canibalisms  carried out  in the name of the rebel  God .   Though it appears red lines have been  crossed , the world  still hungers for waits for a  coordinated plan of action.\n\r\n>>>The human suffering has been   staggering.  In a region where the pursuit of happiness often takes a back seat to the pursuit of revenge ,  the very continuation of the bloodletting will be a strong driving force for sectarian  killings for many years to come.   In addition,  the conflict already has  \r\nbecome a  powerful magnet for  various extremist groups  greatly increasing  the odds of  the  post Assad Syria ending up, at best ,  as  Lebanon , a failed state,  or  further down the failed line as a somolia\n\r\n>>> Another factor , often overlooked  is  the liklihood  of the  much wider use of chemical \r\nweapons  with every unpunished round of  its actual use. This is as a direct consequnece of   the  psychological \r\nthresholds being    more easily breeched as  impact of external deterrence wanes .  With it comes the undenialble increased prospect of chemical weapons in the hands of terrorist groups, as the internal \r\ncivil war sparks a much wider regional conflict. This  could be  as a direct  result of Syrian attempts to \r\ntransfer advanced weapon systems to Hezbollah . Israel cannot simply wait until its too late. \n\r\n>>>  Often overlooked but of  paramount concern should be the  strategic distraction caused by the intensive ,risky \r\nand resource demanding attention needed in  dealing  effectively with the Syrian crisis.  We cannot take our eyes off the ball.  That nuclear ball is moving toward goal in the hands of the iranian military.\n\r\n>>> Assad's armed forces are  weak, and heavily affected by the attrition and    \r\ninfighting . \nThough there are many players   on the world stage that  can destroy his airforce and air defence within a relatively \r\nshort timeframe. that will not  end the fighting or secure \r\nthe CW arsenal. When one considers the alternatives which have  been \r\nraised so far - the :no- fly zone  imposed by US, Nato orTurkish forces,  the \" cordon sanitaire'\" for refugees along the Turkish and \r\nJordanian borders or the US or Israeli attacks on the cw storage facilites. I beleive that the shortest and best plan currently  lies in the hands of  Moscow.  As a result of wait until its too late strategy ,the wests best winning tactics are no longer availble,  \n\r\n\r\n>>>\n\r\n>>>  I strongly beleive that the Kremlin has at its disposal the leverages that can \r\nconvince Assad to  eventually leave and to stop fighting immediately . The Russian leaders are  clever and \r\nfully understand that Assad has and lost legitimacy.It is nothard to asses why they are reluctant to say it out  loud at this juncture .If \r\nwe want to see an end to the near term  fighting and do not want to see Jabhat al Nosra\r\n or the likes running Syria .likely massacres \r\nof Alawites and a no man's land in Syria ,we need Russia. Russia leading and others  less accustomed to following , supporting her . In a  way ,the  mirror image of what happened in Libya, where \r\nRussia was asked to support  the effort lead by the Europeans and backed \r\nby the US..\n\r\n>>> The Kremlin ,for more than forty years,hs invested a lot of \r\npolitical capital,financial resources and prestige in the Assads \r\ndynasty.They still do. Their readiness to keep their commitment to give \r\nhim SA300 AD and improved radars for the Yakhont land  to sea missile \r\nsystems is  troubling  . In the past they have  trained and equipped the \r\nSyrians,provided intelligence gathering capabilities and   know the CW \r\nunit generals by thier  first names . \nThey perceive the naval outpost in\r\n Tartous and Latakia as strategically important  and t are \r\nmaking an effort ,against our wishes  to protect those assets.We need to  \r\nbe realistic. The challenge is not to educate Russia.  they can't seem to  educate us/ The real challenge for both of us  is to  \r\nend the massacrewhile maintaing the the capability to later help  remove Assad  from power. be achieved Russians  should take  a leading role. Howver  I beleive that a stiff  price will need to be paid  for their  involvment  ie  \r\nnaval rights etc. \n\r\n>>> The Russians  are an important  world power with special relevance to \r\nEastern Europe, the Middle East and the Caucasus.They like everone else  have their own \r\ninterests and perspectives .This will need to  be taken into account   Russia \r\nmight want on the negotiateing  other issues from MD, to other points of \r\ndifference with the US or its allies.\n\r\n>>>To be fairminded , Putin  has behaved in a very responsible way  when it came\r\n to the  supply of  advanced air defence systems to Iran. and  even as of now Syria\r\n is still several months from having  its SA300 systems  operational.Keeping in mind that these are in no way invincinblel \n\r\n>>> it is my judgment that giving Russia the opportunity to \r\nlead and hopefully succeed in  such an effort can  help shape, not just\r\n Syria but  a new Russian attitude towards cooperation on  the world stage .\n\r\n>>>  Secretary Kerry's recent  trip to Russia has not yet \r\nyielded this result.It was however an important visit that proves the \r\nsincerity of the Secretary and the Administration. I believe  strongly that  so far, Iran is the beneficiary of this crisis, but Russia holds a uniquely powerful  position that I sincerely hope  it will not squander , and the U.S waits. \n\r\n\r\n>\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\n\r\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\n\r\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\n\r\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02370064",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02370064-0",
+          "message_index": 0,
+          "sent_at": "2015-04-08T18:39:00+00:00",
+          "subject": "Fwd: CNBC.com Video: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "Ehud Barak",
+          "body": "Fyi\n\nEB\n\nSubject: CNBC.com Video: What Iran nuke deal means for Israel: Ehud Barak\n\nFyi. EB\n\nFormer Israeli Prime Minister Ehud Barak, discusses what the U.S.-Iran nuclear deal means for the Middle East and especially Israel. http://video.cnbc.com/gallery/?video=3000369298\n\nDownload CNBC Real-Time Apps for Free and get Streaming Real-Time quotes, breaking news and the latest videos from CNBC.\n\nhttp://www.cnbc.com/id/33077961\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"epstein jeffrey\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02386814",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02386814-0",
+          "message_index": 0,
+          "sent_at": "2013-05-15T20:50:00+00:00",
+          "subject": "Alert - prepare putin paper.",
+          "sender": "Jeffrey Epstein <jeevacation®gmail.com>",
+          "body": "May 16, 2013 12:00 AM : prepare putin paper.",
+          "metadata": {
+            "to_recipients": "[\"jeevacation@gmail.com\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation®gmail.com> [\"jeevacation@gmail.com\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02397203",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02397203-0",
+          "message_index": 0,
+          "sent_at": "2015-04-23T15:32:00+00:00",
+          "subject": "Fwd: Bill Clinton on Virtues of North Korean Nuclear Deal - History Repeats Itself",
+          "sender": "Ehud Barak",
+          "body": "Hi Jeff\n\nSubject: Bill Clinton on Virtues of North Korean Nuclear Deal - History Repeats Itself\n\nFyi\nBest\nEB\n\nCheck out this video on YouTube:\n\nhttp://youtu.be/6TcbU5jAavw\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"epstein jeffrey\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02397221",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02397221-0",
+          "message_index": 0,
+          "sent_at": "2013-05-09T05:25:00+00:00",
+          "subject": "Re: R U awake?",
+          "sender": "Jeffrey <jeevacation@gmail.com>",
+          "body": "I cannot get through to your Israeli number\n\nSorry for all the typos .Sent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"ehud barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02397221-1",
+          "message_index": 1,
+          "sent_at": "2013-05-09T01:07:00+00:00",
+          "subject": "R U awake?",
+          "sender": "ehud baraI",
+          "body": "if yes, pl call. EB.",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barai [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02405163",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02405163-0",
+          "message_index": 0,
+          "sent_at": "2013-06-07T07:41:00+00:00",
+          "subject": "NYT missing editorial",
+          "sender": "Ehud Barak",
+          "body": "Find and read it re our conversation about what could EH have done to help h=s boss. EB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epshtein Jeffrey\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"epshtein jeffrey\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02496409",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02496409-0",
+          "message_index": 0,
+          "sent_at": "2015-06-20T17:38:00+00:00",
+          "subject": "Re: SPEIF",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "of course, glad you found it useful",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02496409-1",
+          "message_index": 1,
+          "sent_at": "2015-06-20T17:36:00+00:00",
+          "subject": "Re: SPEIF",
+          "sender": "Ehud Barak",
+          "body": "Hi Jeff\nThx for set=ing the whole thing together.\nBest\nES\n\nSen= from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E. <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"jeffrey e. <jeevacation@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02496409-2",
+          "message_index": 2,
+          "sent_at": "2015-06-19T21:14:00+00:00",
+          "subject": null,
+          "sender": "Ehud Barak",
+          "body": "Hi Jeff =div>Great meetings. I've met Sergey and thanked him fo= everything. I've met SS. He expressed interest in fin=ing some area for actual cooperation. I proposed that we w=11 discuss it with you. Meetings with central bank governo= Ms. Nabiulina and foreign Min. Lavrov were both very good. I've also briefly met Kudrin, Kostin(VTB) and Gref (sberbank). <=div> And several former heads of state (sitting together through Putin= interview with Charlie Rose). As well as Lord Mandelson.\n\n='ve also met the man that accompanied the Baroness when we met at your=place. And several senior people from David's branch of the R family.=C2\n\nI still have to appear on one panel tomorrow. aiv>Let's stay in touch. Late next week we're in NY. Best EB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02496409-3",
+          "message_index": 3,
+          "sent_at": "2015-06-19T20:50:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "??\n\nplease note\n\n1\n\nconfidential, may be=attorney-client privileged, may constitute inside information, and is i=tended only for the use of the addressee. It is the property of JEE<=r>Unauthorized use, disclosure or copying of this communication or any =art thereof is strictly prohibited and may be unlawful. If you have rec=ived this communication in error, please notify us immediately by re=urn e-mail or by e-mail to jeevacation@gmail.com <mailto:jeevacation@gmail.com> , and destroy this communication an= all copies thereof, including all attachments. copyright -all rights r=served\n\n=C2 please note\n\nThe information contained in this communication is confidential, may be attorney-client pr=vileged, may constitute inside information, and is intended only for\n\nJEE\n\nUnauthorized use= disclosure or copying of this communication or any part thereof is str=ctly prohibited and may be unlawful. If you have received this commu=ication in error, please notify us immediately by return e-mail or by e=mail to jeevaca=ion@gmail.com <mailto:jeevacation@gmail.com> , and destroy this communication and all copies thereo=, including all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02502363",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02502363-0",
+          "message_index": 0,
+          "sent_at": "2015-04-23T13:35:00+00:00",
+          "subject": "Fwd: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "Ehud Barak",
+          "body": "Hi Jeff\nBill Clinton 1994.\nFood for thought.\nE8\n\nhttp://video.cnbc.com/gallery/?video=3000369298\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"epstein jeffrey\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02502764",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02502764-0",
+          "message_index": 0,
+          "sent_at": "2015-04-23T14:39:00+00:00",
+          "subject": "Re: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "this is your interview not his",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02503723",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02503723-0",
+          "message_index": 0,
+          "sent_at": "2015-04-23T11:21:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "I spoke to sergey afterwards. he will help. =AO I suggest you send him a note that states . =AO that you think Putin and his advisors would benefit from spendin= some time with Jeffrey to discuss markets . curre=cy and the financial system in the new world of zero interest rates. =C2 and that I am not political. He has to answer certain qu=stions. speak today\n\n=please note\n\nThe information contained in this communication is =onfidential, may be attorney-client privileged, may constitute inside i=formation, and is intended only for the use of the addressee. It is the=property of JEE Unauthorized use, disclosure or copying of this c=mmunication or any part thereof is strictly prohibited and may be unlaw=ul. If you have received this communication in error, please notify us =mmediately by return e-mail or by e-mail to jeevacation@gmail.com <mailto:jeevacati=n@gmail.com> , and destroy t=is communication and all copies thereof, including all attachments. cop=right -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02520415",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02520415-0",
+          "message_index": 0,
+          "sent_at": "2013-05-19T20:50:00+00:00",
+          "subject": "Alert - jagland putin sochi",
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "May 20, 2013 12:00 AM : jagland putin sochi",
+          "metadata": {
+            "to_recipients": "[\"jeevacation@gmail.com\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [\"jeevacation@gmail.com\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02569306",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02569306-0",
+          "message_index": 0,
+          "sent_at": "2013-05-09T05:08:00+00:00",
+          "subject": "R U awake?",
+          "sender": "ehud barak",
+          "body": "if yes, pl call. EB.",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epshtein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"jeffrey epshtein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02569342",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02569342-0",
+          "message_index": 0,
+          "sent_at": "2013-05-09T05:53:00+00:00",
+          "subject": "Re: R U awake?",
+          "sender": "ehud barak",
+          "body": "jeff\n\npl don't share the info with any of our friends. best.EB",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"jeffrey\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02569342-1",
+          "message_index": 1,
+          "sent_at": "2013-05-09T08:24:00+00:00",
+          "subject": "Re: R U awake?",
+          "sender": "Jeffrey <jeevacation@gmail.com>",
+          "body": "I cannot get through to your Israeli number\n\nSorry for all the typos .Sent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"ehud barak <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey <jeevacation@gmail.com> [\"ehud barak <ehbarak1@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02569342-2",
+          "message_index": 2,
+          "sent_at": "2013-05-09T01:07:00+00:00",
+          "subject": "R U awake?",
+          "sender": "ehud barak <ehbarak1@gmail.com>",
+          "body": "if yes, pl call. EB.",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak <ehbarak1@gmail.com> [\"jeffrey\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02569827",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02569827-0",
+          "message_index": 0,
+          "sent_at": "2013-05-15T21:06:00+00:00",
+          "subject": "Alert - prepare putin paper.",
+          "sender": "Story <jeevacation@gmail.com>",
+          "body": "May 16, 2013 12:00 AM : prepare putin paper.",
+          "metadata": {
+            "to_recipients": "[\"jeevacation@gmail.com\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " story <jeevacation@gmail.com> [\"jeevacation@gmail.com\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02572205",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02572205-0",
+          "message_index": 0,
+          "sent_at": "2013-07-11T20:25:00+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "great",
+          "metadata": {
+            "to_recipients": "[\"Klein, Joel\",\"Lesley Groff\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [\"klein, joel\", \"lesley groff\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02572205-1",
+          "message_index": 1,
+          "sent_at": "2013-07-11T16:23:00+00:00",
+          "subject": null,
+          "sender": "Klein, Joel",
+          "body": "Friday, 8 u'r place?\n\nSent from my iPad",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " klein, joel [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02572205-2",
+          "message_index": 2,
+          "sent_at": "2013-07-11T16:22:00+00:00",
+          "subject": null,
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "carib until wed, then ny thurs fri , brekfast?",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02572205-3",
+          "message_index": 3,
+          "sent_at": "2013-07-11T16:17:00+00:00",
+          "subject": null,
+          "sender": "Klein, Joel",
+          "body": "Haven't seen him, will try tomorrow. Where u?\n\nSent from my iPad",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " klein, joel [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02572205-4",
+          "message_index": 4,
+          "sent_at": "2013-07-11T15:59:00+00:00",
+          "subject": null,
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "set up a time with bill for the three of us in ny",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02572205-5",
+          "message_index": 5,
+          "sent_at": "2013-07-11T15:58:00+00:00",
+          "subject": null,
+          "sender": "Klein, Joel",
+          "body": "Am here, leaving tomorrow\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " klein, joel [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02572205-6",
+          "message_index": 6,
+          "sent_at": "2013-07-11T15:51:00+00:00",
+          "subject": null,
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "are you going to sun valley?",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02610179",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02610179-0",
+          "message_index": 0,
+          "sent_at": "2018-12-18T14:45:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "ehbarak",
+          "body": "ehbarak is traveling to Europe and London. ehbarak asks Jeff about the venue and hour for a meeting on Thursday. J (jeevacation@gmail.com) states \"unfortunately, not. you should make clear that i dont work for mossad.\" Jeff is asked if he will be in London on Thursday.",
+          "metadata": {
+            "to_recipients": "[\"J\",\"Jeff\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"j\", \"jeff\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02610179-1",
+          "message_index": 1,
+          "sent_at": "2018-12-17T14:00:44+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "Ehud Barak",
+          "body": "Dear Jabor\n\nI thought I've already confirmed. I'll be in London on Wednesday, Dec 19, around 7pm GMT. And stay all along Thursday, Dec 20. I'm looking forward to hear from you about the time and venue for the meeting.\n\nPlease try to inform me asap.\nThx. Best\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"labor Y.\"]",
+            "cc_recipients": "[\"J <jeevacation@gmail.com>\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"labor y.\"] [\"j <jeevacation@gmail.com>\"] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02610179-2",
+          "message_index": 2,
+          "sent_at": "2018-12-13T11:56:00+00:00",
+          "subject": null,
+          "sender": "Jabor Al Thani",
+          "body": "Good Morning Sir,\n\nWe confirm the date 20th of December for our meeting in London. A few days earlier to the meeting, we shall confirm the place and time.\n\nLook forward to receiving your confirmation on this.\n\nBest regards,\n\nJabor",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor al thani [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02610179-3",
+          "message_index": 3,
+          "sent_at": "2018-12-09T02:30:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "Ehud Barak",
+          "body": "Great. Looking forward to hear from you.\n\nBest\n\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jabor Y.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"jabor y.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02610179-4",
+          "message_index": 4,
+          "sent_at": "2018-12-06T22:01:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "Ehud Barak",
+          "body": "Dear labor\n\nCan we set Dec 19, or Dec 20 as a target date to be finally approved next week?. (I'm flying commercial and have to set things early)\n\nBest\n\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"labor Al Thani\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"labor al thani\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02610179-5",
+          "message_index": 5,
+          "sent_at": "2018-11-20T15:32:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "Ehud Barak <ehbarak>",
+          "body": "Dear Jabor,\n\nThx for your prompt response. I’m stuck in IL till Dec. 4, and then in NY and Miami. Around December 12 we are on our way back and can stop in NY, London or elsewhere in a main capital in Europe.\n\nPlease let me know.\n\nBest,\n\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jabor Al Thani\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak <ehbarak> [\"jabor al thani\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02610179-6",
+          "message_index": 6,
+          "sent_at": "2018-11-20T12:44:00+00:00",
+          "subject": null,
+          "sender": "Jabor Al Thani",
+          "body": "Dear Sir,\n\nGreat pleasure to hear from you and thanks to JE for introducing us.\n\nWe shall be in London from 22 till 30 November, and it will be a great opportunity for HID to meet you again, if you are around.\n\nLooking forward to hearing from you.\n\nBest regards,\n\nJabor",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor al thani [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02610179-7",
+          "message_index": 7,
+          "sent_at": "2018-11-10T18:42:00+00:00",
+          "subject": null,
+          "sender": "J <jeevacation@gmail.com>",
+          "body": "Ehud - jabor , Jabor ehud",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " j <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02612116",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02612116-0",
+          "message_index": 0,
+          "sent_at": "2018-12-17T21:39:00+00:00",
+          "subject": "Re: Touch Base 1.",
+          "sender": "ehbarak",
+          "body": "Sent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"J\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"j\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612116-1",
+          "message_index": 1,
+          "sent_at": "2018-12-17T16:31:00+00:00",
+          "subject": null,
+          "sender": "jeevacation@gmail.com",
+          "body": "Yo= or I?\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeevacation@gmail.com [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612116-2",
+          "message_index": 2,
+          "sent_at": "2018-12-17T23:30:00+00:00",
+          "subject": null,
+          "sender": "J <jeevacation@gmail.com>",
+          "body": "unfortunately, not. &nbs=; you should make clear that i dont work for mossad. :)",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " j <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612116-3",
+          "message_index": 3,
+          "sent_at": "2018-12-13T22:56:00+00:00",
+          "subject": null,
+          "sender": "ehbarak",
+          "body": "Hi Jeff\n\nAre you going to be in London on=Thursday?\nBest\nEB\n\nSent fro= my iPhone",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612116-4",
+          "message_index": 4,
+          "sent_at": "2018-12-13T11:56:00+00:00",
+          "subject": null,
+          "sender": "Jabor Al Thani",
+          "body": "Good Morning Sir,\n\nWe confirm the date 20th o= December for our meeting in London. A few days earlier to the meeting, we s=all confirm the place and time.\n\nBest regards,\n\nJabor",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor al thani [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612116-5",
+          "message_index": 5,
+          "sent_at": "2018-12-06T22:01:00+00:00",
+          "subject": null,
+          "sender": "ehbarak",
+          "body": "Dear Jabor\n\nCan we set Dec 19, or Dec 20 as a target date to=be finally approved next week?. ( I'm flying commercial and have to=set things early)\n\nBest\n\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612116-6",
+          "message_index": 6,
+          "sent_at": "2018-12-06T13:13:00+00:00",
+          "subject": null,
+          "sender": "Jabor Y.",
+          "body": "Dear Sir,\n\n=span style=\"font-size:11pt;font-family:\"Calibri\",\"sans-ser=r5We very well understand your busy schedule and your concerns on th= regional and global front.\n\nDecember, 18 / 19, looks quite good for the meeting. Allow us a c=uple of days and we shall get back with an appropriate time and place for t=e meeting.\n\n=/span>\n\nWith our very best=regards,\n\n&nbs=;\n\nJabor Al Thani",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor y. [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612116-7",
+          "message_index": 7,
+          "sent_at": "2018-11-23T03:04:00+00:00",
+          "subject": "Re: Touch Base 1.",
+          "sender": "ehbarak",
+          "body": "Hi labor\n\nThx again for your prompt response.\n\nI'm really enthusiast about the coming meet=ng with HH HBJ.\n\nSo=many fascinating and disturbing events following each other on the global a=d our regional arenas. And so much to discuss.\n\nI've tried my best to change my schedul=s and meet before Nov 30, but\n\nunfortunately failed.\n\n=/div>\n\nI'll be happy to come to London on=Dec 18 or 19 (or to Paris if that's much better for you) and have a=meeting. Hopefully a first one to be followed by many more. =/u>",
+          "metadata": {
+            "to_recipients": "[\"Jabor Al Thani\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"jabor al thani\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612116-8",
+          "message_index": 8,
+          "sent_at": "2018-11-22T14:22:00+00:00",
+          "subject": null,
+          "sender": "Jabor Al Thani",
+          "body": "Dear Sir,\n\nWe will be returning back to Qatar, by 30 November. However, wil= be back in Europe, again by 18 December. We can fix on a suitable pl=ce and time, convenient for all of us to meet during the period.\n\n=/u>\n\nFeel free to let us know your thoug=ts.\n\n=u>\n\nBest regards,\n\nJabor",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor al thani [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612116-9",
+          "message_index": 9,
+          "sent_at": "2018-11-20T21:52:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "ehbarak",
+          "body": "Dear Jabor, =/p>\n\nThx for your prompt response. l'= stuck in IL till Dec. 4, and then in NY and Miami. Around December 1= we are on our way back and can stop in NY, London or elsewhere in a main c=pital in Europe.\n\nP=ease let me know.\n\n=est\n\nEhud Barak=/u>",
+          "metadata": {
+            "to_recipients": "[\"Jabor Al Thani\"]",
+            "cc_recipients": "[\"J\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"jabor al thani\"] [\"j\"] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612116-10",
+          "message_index": 10,
+          "sent_at": "2018-11-10T18:42:00+00:00",
+          "subject": null,
+          "sender": "Jee Vacation <jeevacation@gmail.com>",
+          "body": "Ehud - jabor ,J=bor ehud\n\n-- \n\nplease note\n\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE\n\nUnauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jee vacation <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02612203",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02612203-0",
+          "message_index": 0,
+          "sent_at": "2018-12-17T21:32:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "ehbarak",
+          "body": "You or I?\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"J\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"j\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-1",
+          "message_index": 1,
+          "sent_at": "2018-12-17T23:30:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "J <jeevacation@gmail.com>",
+          "body": "unfortunately, not. you should make clear that i dont work for mossad. :)",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " j <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-2",
+          "message_index": 2,
+          "sent_at": "2018-12-17T16:27:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "ehbarak",
+          "body": "Hi Jeff\nAre you going to be in London on Thursday?\nBest\nEB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"J\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"j\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-3",
+          "message_index": 3,
+          "sent_at": "2018-12-17T14:07:44+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "ehbarak",
+          "body": "Dear Jabor\n\nI thought I've already confirmed. I'll be in London on Wednesday, Dec 19, around 7pm GMT. And stay all along Thursday, Dec 20. I'm looking forward to hear from you about the time and venue for the meeting. Please try to inform me asap. Thx.\n\nBest\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"labor Y.\"]",
+            "cc_recipients": "[\"J <jeevacation@gmail.com>\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"labor y.\"] [\"j <jeevacation@gmail.com>\"] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-4",
+          "message_index": 4,
+          "sent_at": "2018-12-17T13:13:00+00:00",
+          "subject": null,
+          "sender": "Jabor Y.",
+          "body": "Dear Sir,\n\nWe look forward to receiving your confirmation on the below.\n\nRegards,\n\nJabor",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor y. [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-5",
+          "message_index": 5,
+          "sent_at": "2018-12-13T11:56:00+00:00",
+          "subject": null,
+          "sender": "Jabor Al Thani",
+          "body": "Good Morning Sir,\n\nWe confirm the date 20th of December for our meeting in London. A few days earlier to the meeting, we shall confirm the place and time.\n\nLook forward to receiving your confirmation on this.\n\nBest regards,\n\nJabor",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor al thani [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-6",
+          "message_index": 6,
+          "sent_at": "2018-12-09T02:30:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "ehbarak",
+          "body": "Best",
+          "metadata": {
+            "to_recipients": "[\"labor Y.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"labor y.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-7",
+          "message_index": 7,
+          "sent_at": "2018-12-06T13:13:00+00:00",
+          "subject": null,
+          "sender": "Jabor Y.",
+          "body": "Dear Sir,\n\nApologies for the delay in responding back to you.\n\n18 Dec, is our National day and we plan to depart immediately after the ceremony. However, we do not know yet the closing time of the ceremony. We will have an idea towards next week and will schedule our trip accordingly.\n\nDear Sir,\n\nWe very well understand your busy schedule and your concerns on the regional and global front. December, 18 / 19, looks quite good for the meeting. Allow us a couple of days and we shall get back with an appropriate time and place for the meeting.\n\nWith our very best regards,\n\nJabor Al Thani",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor y. [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-8",
+          "message_index": 8,
+          "sent_at": "2018-11-22T14:22:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "Ehud Barak",
+          "body": "Hi Jabor,\n\nThx again for your prompt response.\n\nI'm really enthusiast about the coming meeting with HH HBJ.\n\nSo many fascinating and disturbing events following each other on the global and our regional arenas. And so much to discuss.\n\nI've tried my best to change my schedules and meet before Nov 30, but unfortunately failed.\n\nI'll be happy to come to London on Dec 18 or 19 (or to Paris if that's much better for you) and have a meeting. Hopefully a first one to be followed by many more.\n\nLooking forward for your response.\n\nBest regards to His Highness,\n\nBest,\n\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jabor Al Thani\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"jabor al thani\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-9",
+          "message_index": 9,
+          "sent_at": "2018-11-20T21:52:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "Jabor Al Thani",
+          "body": "Dear Sir,\n\nThx for your prompt response. I'm stuck in IL till Dec. 4, and then in NY and Miami. Around December 12 we are on our way back and can stop in NY, London or elsewhere in a main capital in Europe.\n\nPlease let me know.\n\nBest,\n\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor al thani [\"ehud barak\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-10",
+          "message_index": 10,
+          "sent_at": "2018-11-20T12:44:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "Jabor Al Thani",
+          "body": "Dear Sir,\n\nGreat pleasure to hear from you and thanks to JE for introducing us.\n\nWe shall be in London from 22 till 30 November, and it will be a great opportunity for HBJ to meet you again, if you are around.\n\nLooking forward to hearing from you.\n\nBest regards,\n\nJabor",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor al thani [\"ehud barak\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612203-11",
+          "message_index": 11,
+          "sent_at": "2018-11-10T18:42:00+00:00",
+          "subject": null,
+          "sender": "J <jeevacation@gmail.com>",
+          "body": "Ehud - jabor Jabor ehud\n\nPlease note\n\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JE.\n\nUnauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. Copyright - all rights reserved.",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\",\"Jabor Al Thani\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " j <jeevacation@gmail.com> [\"ehud barak\", \"jabor al thani\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02612254",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02612254-0",
+          "message_index": 0,
+          "sent_at": "2018-12-17T21:30:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "J <jeevacation@gmail.com>",
+          "body": "unfortunately, not. =C24t,you should make clear that i dont work for mossad. :)",
+          "metadata": {
+            "to_recipients": "[\"ehbarak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " j <jeevacation@gmail.com> [\"ehbarak\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612254-1",
+          "message_index": 1,
+          "sent_at": "2018-12-17T16:07:40+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "ehbarak",
+          "body": "Dear Jabor\n\nI thou=ht I've already confirmed. I'll be in London on Wednesday,=Dec 19, around 7pm GMT.\n\nAnd stay all along Thursday, Dec 20. I'm I=oking forward to hear from you about the time and venue for the meeting.=C2* Please try to inform me asap. Thx. Best Ehud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jabor Y.\"]",
+            "cc_recipients": "[\"J <jeevacation@gmail.com>\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"jabor y.\"] [\"j <jeevacation@gmail.com>\"] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612254-2",
+          "message_index": 2,
+          "sent_at": "2018-12-17T13:13:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "Jabor Y.",
+          "body": "Dear Sir,\n\nWe look forward to rece=ving your confirmation on the below.\n\nRegards,\n\nJabor",
+          "metadata": {
+            "to_recipients": "[\"ehbarak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor y. [\"ehbarak\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612254-3",
+          "message_index": 3,
+          "sent_at": "2018-12-09T02:30:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "ehbarak",
+          "body": "Hi labor\n\nGreat. Looking forward to hear from you.\n\nBest\n\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"labor Y.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"labor y.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612254-4",
+          "message_index": 4,
+          "sent_at": "2018-12-06T22:01:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "ehbarak",
+          "body": "Dear Ja=or\n\nCan we set Dec 19, o= Dec 20 as a target date to be finally approved next week?. ( I'm =lying commercial and have to set things early)\n\nBest\n\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jabor Y.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"jabor y.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612254-5",
+          "message_index": 5,
+          "sent_at": "2018-11-25T14:27:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "Jabor Y.",
+          "body": "Dear S=r,\n\nWe very well understand=your busy schedule and your concerns on the regional\n\nand global front.?=A0\n\nKey Information:\n\n* Email from Ehud Barak to Jabor Al Thani\n* Subject: Re: Touch Base\n* Sent: 23 November 2018 03:04 AM\n* Ehud Barak is suggesting December 18/19 for a meeting.",
+          "metadata": {
+            "to_recipients": "[\"ehbarak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor y. [\"ehbarak\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612254-6",
+          "message_index": 6,
+          "sent_at": "2018-11-20T21:52:00+00:00",
+          "subject": "Re: Touch Base J.",
+          "sender": "ehbarak",
+          "body": "Dear Jabor,\n\nThx=for your prompt response. I'm stuck in IL till Dec. 4, and then in=NY and Miami. Around December 12 we are on our way back and can stop=in NY, London or elsewhere in a main capital in Europe.\n\nPlease let me know.\n\nBest\n\nEhud Barak\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"labor Al Thani\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"labor al thani\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02612254-7",
+          "message_index": 7,
+          "sent_at": "2018-11-10T18:42:00+00:00",
+          "subject": null,
+          "sender": "J <jeevacation@gmail.com>",
+          "body": "Ehud - jabor , Jabor ehud\n\nplease note:\n\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE\n\nUnauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " j <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02720041",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02720041-0",
+          "message_index": 0,
+          "sent_at": "2013-05-15T20:53:01+00:00",
+          "subject": "Reminder: prepare putin paper. @ Thu May 16, 2013 (jeevacation@gmail.com)",
+          "sender": "Google Calendar",
+          "body": "more details »\nprepare putin paper.\nWhen: Thu May 16, 2013\nCalendar: jeevacation@gmail.com\nWho:\nJeffrey Epstein - organizer\n\nInvitation from Google Calendar\nYou are receiving this email at the account jeevacation@gmail.com because you are subscribed for reminders on calendar jeevacation@gmail.com.\nTo stop receiving these notifications, please log in to https://www.google.com/calendar/ and change your notification settings for this calendar.",
+          "metadata": {
+            "to_recipients": "[\"jeevacation@gmail.com\",\"Jeffrey Epstein <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " google calendar [\"jeevacation@gmail.com\", \"jeffrey epstein <jeevacation@gmail.com>\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "HOUSE_OVERSIGHT_025878",
+      "metadata": {
+        "account_email": "jeevacation@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "original",
+        "release_batch": 1
+      },
+      "messages": [
+        {
+          "row_id": "1134",
+          "message_index": 0,
+          "sent_at": "2015-04-23T13:34:00+00:00",
+          "subject": "Fwd: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "Ehud Barak <█████████████>",
+          "body": "Hi Jeff\n\nBill Clinton 1994.  \nFood for thought.  \nEB\n\n[http://video.cnbc.com/gallery/?video=3000369298](http://video.cnbc.com/gallery/?video=3000369298)\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak <█████████████> [\"epstein jeffrey <jeevacation@gmail.com>\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "HOUSE_OVERSIGHT_026354",
+      "metadata": {
+        "account_email": "jeevacation@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "original",
+        "release_batch": 1
+      },
+      "messages": [
+        {
+          "row_id": "2234",
+          "message_index": 0,
+          "sent_at": "2015-04-23T09:34:00+00:00",
+          "subject": "What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "Ehud Barak <██████████████>",
+          "body": "Hi Jeff\n\nBill Clinton 1994.\nFood for thought.\nEB\n\nhttp://video.cnbc.com/gallery/?video=3000369298\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E. <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak <██████████████> [\"jeffrey e. <jeevacation@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "2235",
+          "message_index": 1,
+          "sent_at": "2015-04-23T14:38:00+00:00",
+          "subject": "Re: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "this is your interview not his\n\n--\nplease note\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE\nUnauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak <██████████████>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak <██████████████>\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "HOUSE_OVERSIGHT_026355",
+      "metadata": {
+        "account_email": "jeevacation@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "original",
+        "release_batch": 1
+      },
+      "messages": [
+        {
+          "row_id": "2238",
+          "message_index": 0,
+          "sent_at": "2015-04-23T17:44:00+00:00",
+          "subject": "Fwd: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "\n\n--  \nplease note  \nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE  \nUnauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"Melanie Spinella <███████████████>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"melanie spinella <███████████████>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "2239",
+          "message_index": 1,
+          "sent_at": "2015-04-23T09:34:00+00:00",
+          "subject": "Fwd: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "Ehud Barak <█████████████████>",
+          "body": "Hi Jeff\n\nBill Clinton 1994.  \nFood for thought.  \nEB\n\nhttp://video.cnbc.com/gallery/?video=3000369298\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak <█████████████████> [\"epstein jeffrey <jeevacation@gmail.com>\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "HOUSE_OVERSIGHT_026618",
+      "metadata": {
+        "account_email": "jeevacation@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "original",
+        "release_batch": 1
+      },
+      "messages": [
+        {
+          "row_id": "2446",
+          "message_index": 0,
+          "sent_at": "2015-04-23T15:31:00+00:00",
+          "subject": "Fwd: Bill Clinton on Virtues of North Korean Nuclear Deal - History Repeats Itself",
+          "sender": "Ehud Barak <█████████████████████████>",
+          "body": "Hi Jeff\n\n**Subject: Bill Clinton on Virtues of North Korean Nuclear Deal - History Repeats Itself**\n\nFyi\nBest\nEB\n\nCheck out this video on YouTube:\n\n[http://youtu.be/6TcbU5jAavw](http://youtu.be/6TcbU5jAavw)\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak <█████████████████████████> [\"epstein jeffrey <jeevacation@gmail.com>\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "HOUSE_OVERSIGHT_028485",
+      "metadata": {
+        "account_email": "jeevacation@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "original",
+        "release_batch": 1
+      },
+      "messages": [
+        {
+          "row_id": "2636",
+          "message_index": 0,
+          "sent_at": "2015-04-23T15:31:00+00:00",
+          "subject": "Fwd: Bill Clinton on Virtues of North Korean Nuclear Deal - History Repeats Itself",
+          "sender": "Ehud Barak <███████████████████████>",
+          "body": "Hi Jeff\n\n**Subject: Bill Clinton on Virtues of North Korean Nuclear Deal - History Repeats Itself**\n\nFyi\n\nBest\n\nEB\n\nCheck out this video on YouTube:\n\n[http://youtu.be/6TcbU5jAavw](http://youtu.be/6TcbU5jAavw)\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak <███████████████████████> [\"epstein jeffrey <jeevacation@gmail.com>\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "HOUSE_OVERSIGHT_028486",
+      "metadata": {
+        "account_email": "jeevacation@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "original",
+        "release_batch": 1
+      },
+      "messages": [
+        {
+          "row_id": "2634",
+          "message_index": 0,
+          "sent_at": "2015-04-23T13:34:00+00:00",
+          "subject": "Fwd: What Iran nuke deal means for Israel: Ehud Barak",
+          "sender": "Ehud Barak <███████████████>",
+          "body": "Hi Jeff\n\nBill Clinton 1994.\nFood for thought.\nEB\n\nhttp://video.cnbc.com/gallery/?video=3000369298\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak <███████████████> [\"epstein jeffrey <jeevacation@gmail.com>\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "HOUSE_OVERSIGHT_031964",
+      "metadata": {
+        "account_email": "jeevacation@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "original",
+        "release_batch": 1
+      },
+      "messages": [
+        {
+          "row_id": "5778",
+          "message_index": 0,
+          "sent_at": "2013-08-31T19:21:00+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "I would use the opportunity to compare it with iran. the solutions become more compelx with time not less. i think many people would like your views on egypt. syria, etc. russias role.? i think you might point out the gassing of \" women and children \" is an expressions from the 20th centry. women are no longer equiv to children,. civilians. vs combatants . only.\n\n***\n\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of Jeffrey Epstein\nUnauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak <████████████>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [\"ehud barak <████████████>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "5779",
+          "message_index": 1,
+          "sent_at": "2013-08-31T14:55:00+00:00",
+          "subject": "Re:",
+          "sender": "ehud barak <████████████>",
+          "body": "After listening to POTUS speech, You're probably right. EB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak <████████████> [\"jeffrey epstein <jeevacation@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "5780",
+          "message_index": 2,
+          "sent_at": "2013-08-31T21:06:00+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "it will be at a minmumm a week or two not before g20",
+          "metadata": {
+            "to_recipients": "[\"ehud barak <████████████>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [\"ehud barak <████████████>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "5781",
+          "message_index": 3,
+          "sent_at": "2013-08-31T12:03:00+00:00",
+          "subject": "Re:",
+          "sender": "ehud barak <████████████>",
+          "body": "it might be launched before the op ed will be accepted by any major paper",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak <████████████> [\"jeffrey epstein <jeevacation@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "5782",
+          "message_index": 4,
+          "sent_at": "2013-08-31T13:06:00+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "Time to write the wait \"until too late \"op Ed ???",
+          "metadata": {
+            "to_recipients": "[\"ehud barak <████████████>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [\"ehud barak <████████████>\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "a492f22845077c444ae8c8513ee6f5d2",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "64ac3692191505584b419b831a1882ec",
+          "message_index": 0,
+          "sent_at": "2015-06-19T22:44:53+00:00",
+          "subject": "Re: SPEIF",
+          "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+          "body": "Hi Jeff",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey e.  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "9a9f0678039e7356b8415de8db76d773",
+          "message_index": 0,
+          "sent_at": "2015-06-20T22:06:18+00:00",
+          "subject": "Re: SPEIF",
+          "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+          "body": "Hi Jeff",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey e.  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "d560357f04162868efb9f75f726cd11e",
+          "message_index": 0,
+          "sent_at": "2015-06-20T22:08:13+00:00",
+          "subject": "Re: SPEIF",
+          "sender": "jeffrey E.  <jeevacation@gmail.com>",
+          "body": "of course,  glad you found it useful",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey e.  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "01462233aa5f36991a45501f39af15f2",
+          "message_index": 0,
+          "sent_at": "2015-06-20T22:20:41+00:00",
+          "subject": "Re: SPEIF",
+          "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+          "body": "Yes, I did. Very much so.",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey e.  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "b118fa012efffa84e65886cca407c4e3",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "3190178f565cd6934e5b9b363c1725de",
+          "message_index": 0,
+          "sent_at": "2013-05-02T17:16:07+00:00",
+          "subject": "Re:",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "R U awake? EB\nOn May 2, 2013, at 4:34 AM, Jeffrey Epstein <jeevacation@gmail.com> wrote:",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epstein  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "b1ccbf046631d5067e8c4ae17e0a03a1",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "5edada87232a854d7479a4afef55df03",
+          "message_index": 0,
+          "sent_at": "2013-05-21T20:47:44+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "I really like the  Wait until its too Late,     to be your critiqe of the communities foreign policy.    Years ago , things moved slowly,  stalin took weeks to defend.  months of prepartion.  strategies etc.   today these things force decision, for good and for bad   ..  The U. S  wait policy , the palestinain wait policy, iran wait policy,",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "b4d2519e4b4c97c77a3f11717ba1dbb7",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "1211e5a1b29e7d8c0b19cb84844c32d1",
+          "message_index": 0,
+          "sent_at": "2015-04-23T20:01:35+00:00",
+          "subject": "Fwd: Bill Clinton on Virtues of North Korean Nuclear Deal - History Repeats Itself",
+          "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+          "body": "Hi Jeff",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey  <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"epstein jeffrey  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "c6b5ac15ad75be324155f6f6e2a4f183",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "1896f2092ba0190ad9e30cc34dd06386",
+          "message_index": 0,
+          "sent_at": "2013-06-07T12:10:48+00:00",
+          "subject": "NYT missing editorial",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "Find and read it re our conversation about what could EH have done to help his boss. \nEB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epshtein Jeffrey  <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"epshtein jeffrey  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "f01da5cbb289debbf3860dc50ac9d2c4",
+          "message_index": 0,
+          "sent_at": "2013-06-07T13:31:10+00:00",
+          "subject": "Re: NYT missing editorial",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "Ok\n\nOn Friday, June 7, 2013, ehud barak  wrote:\nFind and read it re our conversation about what could EH have done to help his boss.\n\r\n\r\nEB\n\r\n\n\r\nSent from my iPhone\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\n\r\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\n\r\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\n\r\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "2c25a3229628013c979fc9509f18c1a3",
+          "message_index": 0,
+          "sent_at": "2013-06-07T15:09:42+00:00",
+          "subject": "Re: NYT missing editorial",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "any confirmation on st petersburg?",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "c72825331cd99040326b38108aff6083",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "622da2bd73c78e871192bbf3cc1e3da8",
+          "message_index": 0,
+          "sent_at": "2013-05-09T23:18:52+00:00",
+          "subject": "Re:",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "i know Jagland for long time.probably we have to talk about it. EB\nOn May 9, 2013, at 8:58 PM, Jeffrey Epstein <jeevacation@gmail.com> wrote:",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epstein  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "cf3604385f757d28ba912a0e3dc3b214",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "7b3c3a17c8775185e7b13d6d03006b5e",
+          "message_index": 0,
+          "sent_at": "2013-04-27T09:45:03+00:00",
+          "subject": "",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "I think you should propose all up front.   no need for a written agreement . until later.   do not go to number 1 too quickly,   I understnad more now so we should speak\n-- \n***********************************************************\n\r\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJeffrey Epstein \n\r\nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\n\r\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "d43a005e1b19018522564c6ed6215159",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "5f6591d42e2f00a2a44ad978c55b10a6",
+          "message_index": 0,
+          "sent_at": "2013-05-19T16:08:11+00:00",
+          "subject": "Re:",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "I've read it two days ago. thanks. EB\nOn May 19, 2013, at 1:30 PM, Jeffrey Epstein <jeevacation@gmail.com> wrote:",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epstein  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "f74da467d6c06676b9f6349ed786d62b",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "6407f1af1acab87ddcc0db44d22beb61",
+          "message_index": 0,
+          "sent_at": "2013-08-31T22:36:42+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "it will be at a minmumm a week or two not before g20",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    }
+  ]
+}

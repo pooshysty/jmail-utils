@@ -1,0 +1,2024 @@
+{
+  "annotation_file": "02-epstein-and-leviathan-how-the-financier-opened-doors-to-netanyahu-and-ehud-barak.json",
+  "active_cases": [
+    {
+      "case_index": 0,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA02451217",
+        "EFTA02451920"
+      ],
+      "distractor_doc_ids": [
+        "273cd72b60e402f991a63272e7cdcfd1",
+        "3ac340832f29c11538fbe2d6f75e8bcc",
+        "3fd4192f3cfe94f7f15579741df0197a"
+      ]
+    },
+    {
+      "case_index": 9,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA02389623",
+        "EFTA02642626"
+      ],
+      "distractor_doc_ids": [
+        "273cd72b60e402f991a63272e7cdcfd1",
+        "3ac340832f29c11538fbe2d6f75e8bcc",
+        "3fd4192f3cfe94f7f15579741df0197a"
+      ]
+    },
+    {
+      "case_index": 11,
+      "label": "",
+      "present_doc_ids": [
+        "6a7cc091392706e312e97ccd2b455d47",
+        "EFTA02496351"
+      ],
+      "distractor_doc_ids": [
+        "273cd72b60e402f991a63272e7cdcfd1",
+        "3ac340832f29c11538fbe2d6f75e8bcc",
+        "3fd4192f3cfe94f7f15579741df0197a"
+      ]
+    },
+    {
+      "case_index": 14,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA02584471",
+        "EFTA02705748"
+      ],
+      "distractor_doc_ids": [
+        "273cd72b60e402f991a63272e7cdcfd1",
+        "3ac340832f29c11538fbe2d6f75e8bcc",
+        "3fd4192f3cfe94f7f15579741df0197a"
+      ]
+    },
+    {
+      "case_index": 34,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA02593193",
+        "EFTA02593250",
+        "EFTA02594446",
+        "EFTA02595350"
+      ],
+      "distractor_doc_ids": [
+        "273cd72b60e402f991a63272e7cdcfd1",
+        "3ac340832f29c11538fbe2d6f75e8bcc",
+        "3fd4192f3cfe94f7f15579741df0197a"
+      ]
+    },
+    {
+      "case_index": 35,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA02482359",
+        "EFTA02482479"
+      ],
+      "distractor_doc_ids": [
+        "273cd72b60e402f991a63272e7cdcfd1",
+        "3ac340832f29c11538fbe2d6f75e8bcc",
+        "3fd4192f3cfe94f7f15579741df0197a"
+      ]
+    },
+    {
+      "case_index": 36,
+      "label": "",
+      "present_doc_ids": [
+        "273cd72b60e402f991a63272e7cdcfd1",
+        "EFTA02591760",
+        "EFTA02676647"
+      ],
+      "distractor_doc_ids": [
+        "3ac340832f29c11538fbe2d6f75e8bcc",
+        "3fd4192f3cfe94f7f15579741df0197a",
+        "6a7cc091392706e312e97ccd2b455d47"
+      ]
+    },
+    {
+      "case_index": 37,
+      "label": "Texas Pacific Group",
+      "present_doc_ids": [
+        "EFTA02364272",
+        "EFTA02365050",
+        "EFTA02561300",
+        "EFTA02701651",
+        "EFTA02701705"
+      ],
+      "distractor_doc_ids": [
+        "273cd72b60e402f991a63272e7cdcfd1",
+        "3ac340832f29c11538fbe2d6f75e8bcc",
+        "3fd4192f3cfe94f7f15579741df0197a"
+      ]
+    }
+  ],
+  "weak_cases": [
+    {
+      "case_index": 30,
+      "label": "",
+      "present_doc_ids": [
+        "EFTA02449247",
+        "EFTA02449374",
+        "EFTA02449426",
+        "EFTA02449701",
+        "EFTA02450511",
+        "EFTA02450946"
+      ],
+      "distractor_doc_ids": [
+        "273cd72b60e402f991a63272e7cdcfd1",
+        "3ac340832f29c11538fbe2d6f75e8bcc",
+        "3fd4192f3cfe94f7f15579741df0197a"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "273cd72b60e402f991a63272e7cdcfd1",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "2948dee236bb83631c2854af0a04a29d",
+          "message_index": 0,
+          "sent_at": "2014-10-23T21:39:28+00:00",
+          "subject": "letter to Renova.rtf",
+          "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+          "body": "Hi Jeff\nPl find attached the letter I've sent to Viktor's people. \nPl call me in three hrs to discuss further steps. \nBest\nEB",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey  <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"epstein jeffrey  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "3ac340832f29c11538fbe2d6f75e8bcc",
+      "metadata": {
+        "account_email": "jeeproject@yahoo.com",
+        "folder_path": "Inbox",
+        "email_drop_id": "yahoo_2",
+        "release_batch": 1
+      },
+      "messages": [
+        {
+          "row_id": "bc7f059c5510eb18491a0af1d2cc353a",
+          "message_index": 0,
+          "sent_at": "2008-01-12T10:55:16+00:00",
+          "subject": "update",
+          "sender": "Cecilia Steen <cecilia.steen@gmail.com>",
+          "body": "Hallo JE!\nMy Uzbekistani girlfriend told me about the Russians etc. who have to be\n\"professional girlfriends\". I thought it was sad, but I respect their\nsurvival instincts. She said everyone's not as lucky as me to have a\n$100,000 MBA. I just wanted to tell you how grateful I remain.\n\nAbout my survival: Eid, Christmas, normal new years and Islamic new\nyears really set me back in my job search.\n\nMy takeaway from last employer: Rent is paid until end of Feb, plus I will\nkeep the laptop since they didn't pay out my last salary.\nWish you well.\n\nAlways,\n-- \nCecilia Steen\nDubai Mobile +971 50 940 2062\n",
+          "metadata": {
+            "to_recipients": "[\"JE <jeeproject@yahoo.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " cecilia steen <cecilia.steen@gmail.com> [\"je <jeeproject@yahoo.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "2419a7cb54f449f68ff9fe94e5071ba5",
+          "message_index": 0,
+          "sent_at": "2013-04-20T03:01:40+00:00",
+          "subject": "Update",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "Jeff\nSorry for taking your time on this once and again. I'm free from Monday'sevening event. So Jes can set the meeting for the best timing from his point of view.\nBest\nEhud\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epshtein Jeffrey  <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"epshtein jeffrey  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "8b3b3568f268533623cee4433e1a93ed",
+          "message_index": 0,
+          "sent_at": "2013-04-20T03:38:37+00:00",
+          "subject": "Re: Update",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "Ok\n\nOn Friday, April 19, 2013, ehud barak  wrote:\nJeff\n\r\nSorry for taking your time on this once and again. I'm free from Monday'sevening event. So Jes can set the meeting for the best timing from his point of view.\n\r\nBest\n\r\nEhud\n\r\n\n\r\nSent from my iPhone\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\n\r\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\n\r\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\n\r\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "adca5d7c2ed6d0f01937aa03a8deec7e",
+          "message_index": 0,
+          "sent_at": "2013-04-20T04:01:01+00:00",
+          "subject": "Re: Update",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "Come see me at 2? Then Jes office at 430?\n\nOn Friday, April 19, 2013, Jeffrey Epstein  wrote:\nOk\n\r\n\nOn Friday, April 19, 2013, ehud barak  wrote:\nJeff\n\r\nSorry for taking your time on this once and again. I'm free from Monday'sevening event. So Jes can set the meeting for the best timing from his point of view.\n\r\nBest\n\r\nEhud\n\r\n\n\r\nSent from my iPhone\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\n\r\n\r\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\n\r\n\r\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\n\r\n\r\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved\n\n\r\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\n\r\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\n\r\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\n\r\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "4f20b565dd4a7bb8bef708c58e256685",
+          "message_index": 0,
+          "sent_at": "2013-04-20T12:01:49+00:00",
+          "subject": "Re: Update",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "Jeff",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epstein  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "c69f7655985d15cd86384df63fbb6b31",
+          "message_index": 0,
+          "sent_at": "2013-04-20T15:26:33+00:00",
+          "subject": "Re: Update",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "Come see me at 2? Then Jes office at 430?\n\nOn Friday, April 19, 2013, Jeffrey Epstein  wrote:\nOk\n\r\n\nOn Friday, April 19, 2013, ehud barak  wrote:\nJeff\n\r\nSorry for taking your time on this once and again. I'm free from Monday'sevening event. So Jes can set the meeting for the best timing from his point of view.\n\r\nBest\n\r\nEhud\n\r\n\n\r\nSent from my iPhone\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\n\r\n\r\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\n\r\n\r\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\n\r\n\r\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved\n\n\r\n\n-- \n***********************************************************\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\n\r\nthe use of the addressee. It is the property of\nJeffrey Epstein \nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\n\r\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\n\r\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "ab70ecd9b4655cf7d657c5273a0d447d",
+          "message_index": 0,
+          "sent_at": "2013-04-20T22:05:47+00:00",
+          "subject": "Re: Update",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "Ok. I will. Mon 22nd. 1400. EB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey epstein  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "a35b2648776882ad5395505d442cbfde",
+          "message_index": 0,
+          "sent_at": "2014-02-24T19:36:26+00:00",
+          "subject": "UpDate",
+          "sender": "ehud barak  <ehbarak1@gmail.com>",
+          "body": "Jeff Hi\nI've met Dershovitz& Wife at the MDA event. The event went quite well. \nWe are on our way to NY, than Vancouver. \nThx for the time and energy you invest in supporting my efforts to bring home more bread. \nThese exchanges ARE highly valuable for me. \nI will contact David R. and set a meeting with him. \nI'll  try to focus beyond CyberSec on Vik. AZ. Mon. and KAZ.  \nRe Mon. : should I send Terja my Transfer Info ? Or wait for him to approach me ?\nRe KAZ youngster. He is on Skype. His email appears on the top of the page I gave you and his \"name\" on Skype is:   Erden.n \nLet me know once you've talked to him. And your impression. \nIn the meantime enjoy the Island. \nBest\nEB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey  <Jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"epstein jeffrey  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "0fbbc30b19e2bf496eaabdb420b5e093",
+          "message_index": 0,
+          "sent_at": "2014-02-25T00:08:44+00:00",
+          "subject": "Re: UpDate",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "yes to terje,  im alwys there for you,  and i will look on skype",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "3fd4192f3cfe94f7f15579741df0197a",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "c9926ee79b0c56fec4640cc252eb3693",
+          "message_index": 0,
+          "sent_at": "2013-08-01T15:05:33+00:00",
+          "subject": "",
+          "sender": "Jeffrey Epstein  <jeevacation@gmail.com>",
+          "body": "Supreme Court President Asher Grunis said on Thursday that he is \r\ninclined to issue an injunction banning natural gas export until the court ruled on the matter.",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey epstein  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "6a7cc091392706e312e97ccd2b455d47",
+      "metadata": {
+        "account_email": "ehbarak1@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "ehud_ddos_dropsite_1",
+        "release_batch": 8
+      },
+      "messages": [
+        {
+          "row_id": "a9baee5ef3dd6e20c7396f349e078823",
+          "message_index": 0,
+          "sent_at": "2015-06-24T23:02:07+00:00",
+          "subject": "question from chomsky, private of course",
+          "sender": "jeffrey E.  <jeevacation@gmail.com>",
+          "body": "Forty\r\n years ago, Israel was one of the most admired countries in the world.  \r\nNow it is most disliked.  Forty years ago it was pretty clear, as I \r\nwrote at the\r\n time (and I was far from alone), that those who call themselves \r\n“supporters of Israel” are in fact supporters of its moral degeneration,\r\n international isolation, constant conflict and security problems, and \r\nmaybe worse.  So it has occurred.  Israel even now\r\n has an official whose task is to deal with international isolation.\n\n\r\n\n\r\nIsraelis like to attribute all this to anti-Semitism, which hasn’t \r\nchanged in the past 40 years.  Or to appeal to “we have no negotiating \r\npartner,” which won’t wash.  The problem is not Netanyahu.  The policies\r\n and problems are much deeper.  The crucial question\r\n is how long and how far will Israel proceed on the course to \r\nself-destruction.\n\n-- \n        please note\nThe information contained in this communication is\nconfidential, may be attorney-client privileged, may\nconstitute inside information, and is intended only for\nthe use of the addressee. It is the property of\nJEE\nUnauthorized use, disclosure or copying of this\ncommunication or any part thereof is strictly prohibited\nand may be unlawful. If you have received this\ncommunication in error, please notify us immediately by\nreturn e-mail or by e-mail to jeevacation@gmail.com, and\ndestroy this communication and all copies thereof,\nincluding all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey e.  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "c94f8c2322692a3fa28b6a23e9c0198d",
+          "message_index": 0,
+          "sent_at": "2015-06-25T02:34:52+00:00",
+          "subject": "Re: question from chomsky, private of course",
+          "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+          "body": "Which one?Noam Chomsky? When, where? Is he still alive?",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey e.  <jeevacation@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "0f48b15cebd22476f812b94d7d482dd7",
+          "message_index": 0,
+          "sent_at": "2015-06-25T02:37:09+00:00",
+          "subject": "Re: question from chomsky, private of course",
+          "sender": "jeffrey E.  <jeevacation@gmail.com>",
+          "body": "yes , hes 87 and funny,  what is a response ?  2.    will you be availbale in ny sunday?  afternoon?",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak  <ehbarak1@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " jeffrey e.  <jeevacation@gmail.com> [\"ehud barak  <ehbarak1@gmail.com>\"] []  "
+          }
+        },
+        {
+          "row_id": "9bb339fdfdadec9b67da18b6ced2c0ce",
+          "message_index": 0,
+          "sent_at": "2015-06-25T02:56:18+00:00",
+          "subject": "Re: question from chomsky, private of course",
+          "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+          "body": "Wow! Long live Chomsky.",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.  <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": null,
+            "all_participants": " ehud barak  <ehbarak1@gmail.com> [\"jeffrey e.  <jeevacation@gmail.com>\"] []  "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "8776db707f9faecdcba74eaeaaf1df4a",
+      "metadata": {
+        "account_email": "jeeproject@yahoo.com",
+        "folder_path": "Inbox",
+        "email_drop_id": "yahoo_2",
+        "release_batch": 1
+      },
+      "messages": [
+        {
+          "row_id": "f965750111e02e17d20c4f5a2d294b4e",
+          "message_index": 0,
+          "sent_at": "2015-05-22T06:15:34+00:00",
+          "subject": "Astans",
+          "sender": "Sultan Bin Sulayem <ssulayem@me.com>",
+          "body": "Dear Jeffery\nIt was nice speaking to you today I am attending the Astana economic forum \nOne of these speakers is Dr Jacob Frenkel\nChairman of  jp Morgan Chase international\nDo you know him\n\nSent from my iPhone\n",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein <jeeproject@yahoo.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " sultan bin sulayem <ssulayem@me.com> [\"jeffrey epstein <jeeproject@yahoo.com>\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02364272",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02364272-0",
+          "message_index": 0,
+          "sent_at": "2012-09-28T21:37:00+00:00",
+          "subject": null,
+          "sender": "Sultan Bin Sulayem",
+          "body": "Do you know David Bonderman\\ His company is TPG (texas pacific Group) He is in dubai on oct 2 ND",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " sultan bin sulayem [\"jeffrey epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02365050",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02365050-0",
+          "message_index": 0,
+          "sent_at": "2012-09-28T23:10:00+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey <jeevacation@gmail.com>",
+          "body": "Yes\n\nSorry for all the typos .Sent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Sultan Bin Sulayem\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey <jeevacation@gmail.com> [\"sultan bin sulayem\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02365050-1",
+          "message_index": 1,
+          "sent_at": "2012-09-28T17:36:00+00:00",
+          "subject": "Re:",
+          "sender": "Sultan Bin Sulayem",
+          "body": "Do you know David Bonderman\\ His company is TPG (texas pacific Group)\nHe is in dubai on oct 2 ND",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " sultan bin sulayem [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02389623",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02389623-0",
+          "message_index": 0,
+          "sent_at": "2017-07-24T11:59:00+00:00",
+          "subject": "Re:",
+          "sender": "Jabor Y.",
+          "body": "Yes, interesting.",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jabor y. [\"jeffrey e.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02389623-1",
+          "message_index": 1,
+          "sent_at": "2017-07-23T13:42:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "http://www.i24news.tv/en/news/israel/diplomacy-defense/150993-170721-netanyahu-held-top-secret-meeting-with-uae-foreign-minister-report. nothing remains secret --\n\nplease note\n\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for\n\nJEE\n\nUnauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by email to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright - all rights reserved",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02430536",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02430536-0",
+          "message_index": 0,
+          "sent_at": "2010-02-17T12:26:22+00:00",
+          "subject": "Share",
+          "sender": "Sultan Bin Sulayem",
+          "body": "Following alleged Dubai mess, the Mossad chief must go\n\nBy Amir Oren\n\nTags: Mossad, Dubai Assassination\n\nAn important figure with many followers goes overboard and gets exiled to a faraway village in the north. That creative solution comes courtesy of the rabbinical forum \"Takana.\" But the sanction meted out to Rabbi Mordechai Elon should also be applied to another gentleman, who anyway already resides in the north: Maj. Gen. (ret.) Meir Dagan, the belligerent, heavy-handed chief of the Mossad.\n\nThe State of Israel did not claim responsibility for the assassination of Mahmoud al-Mabhouh in Dubai. The entire matter is treated as AFMR - According to Foreign Media Reports. We can still argue both sides of the broader issue at hand: assassinating senior officials in hotels (see under Rehavam Ze'evi) and in public (Imad Mughniyeh, Fathi Shkaki, Abbas Mussawi, Ali Hassan Salameh, and the list goes on). But we could also narrow the question to the quality of the performance in Dubai. And what must have seemed to its perpetrators as a huge success is now being overshadowed by enormous question marks.\n\nIf the perpetrators were from the Mossad (AFMR, of course), Prime Minister Benjamin Netanyahu must be walking around with an acute sense of deja vu. Once again, an assassination of a senior Hamas leader in a friendly Arab country; once again, an operation designed to kill someone quietly and inconspicuously; once again, a diplomatic mess; and once again, it is all happening on Netanyahu's watch. In 1997, it was Khaled Meshal in Jordan. This time, it's Mabhouh in Dubai.\n\nThe anticipated diplomatic crisis is not, so far, with Dubai, but with the countries whose passports were used by the assassins. The United Kingdom and Ireland were used once again, and this time, a French connection topped it off. It is as if Israeli govemments had never apologized to London for using British documentation; as if they had not promised solemnly, when passports of Her Majesty's subjects were found in a certain phone booth, that this would never happen again.\n\nThis time, they didn't mess with feisty New Zealand. But other countries also do not tend to be forgiving of such insolent violations of their sovereignty. Italy, for instance, has engaged for the last few years in a merciless attack on the CIA, which abducted a suspected Egyptian terrorist on Italian soil (Mordechai Vanunu's abduction came decades too early), as well as on its own intelligence agencies, which assisted the American one. As soon as the abducted man's wife filed a complaint, the Italian judiciary ruled that it could not possibly avoid investigating and pressing charges. In Italy, like in Dubai, meticulous work was invested in collecting evidence against the suspects, mostly by going through cellular communications data and tracing credit card trails in hotels and other businesses.\n\nBut even if whoever carried out the assassination does reach some kind of arrangement with the infuriated Western nations, it still has an obligation to its own citizens.\n\nThis obligation was violated, thanks to the Mossad - AFMR - and the attorney general, whether through action or inaction.\n\nUsing the identities of real, living, innocent Israelis for operational documentation is against the law. This kind of abuse also causes innocent civilians to suffer the evil that already plagues ministers and officers: being prevented from traveling abroad for fear of being arrested by Interpol on suspicion of being the Dubai assassins.\n\nFormer Mossad chief Efraim Halevy pushed for a Mossad Law to be legislated that would enshrine the state's obligation to defend its agents caught breaking laws abroad. The initiative never got off the ground: A state can't legitimize illegality. But neither can it allow one of its institutions to arbitrarily harm civilians not the police, not the tax authority, not the Shin Bet security service and not the Mossad.\n\nAttorney General Yehuda Weinstein was asked yesterday whether an investigation will be opened following the public complaints of those whose identities were stolen from them, and whose lives and liberty are therefore now threatened. Weinstein has not yet had time to study the issue. He has some superficial knowledge of Dagan's character, but no prejudice.\n\nNetanyahu played deaf to the wamings and extended Dagan's tenure for an eighth year, a decision as hasty as it was unnecessary. But the Mossad, like the Jerusalem District Attorney's Office, cannot hinge upon one man, without whom everything would collapse.\n\nWhat is needed now is a swift decision to terminate Dagan's contract and to appoint a new Mossad chief - one of the current department heads, one of their predecessors, or a talented Israel Defense Forces general. There's no disease (AFMR) without a cure: An easel in Rosh Pina is yearning for pensioner Dagan to come home.\n\nDiscuss this article and Yossi Melman's opposing view on the Haaretz.com Facebook page",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epsteinfieeproject@yahoo.com\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " sultan bin sulayem [\"jeffrey epsteinfieeproject@yahoo.com\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02437631",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02437631-0",
+          "message_index": 0,
+          "sent_at": "2009-09-29T16:06:01+00:00",
+          "subject": "Fw: THANK YOU!!!",
+          "sender": "Terry Kafka",
+          "body": "Friends: Please take a minute to read the text of Netanyahu's UN address from last week. Thanks, Terry",
+          "metadata": {
+            "to_recipients": "[\"Brad Bowen\",\"John Zouzelka\",\"Stuart Herigodt\"]",
+            "cc_recipients": "[\"Meir Shargal\",\"Jeffery Edwards <jeevacation@gmail.com>\"]",
+            "bcc_recipients": "[]",
+            "all_participants": " terry kafka [\"brad bowen\", \"john zouzelka\", \"stuart herigodt\"] [\"meir shargal\", \"jeffery edwards <jeevacation@gmail.com>\"] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02437631-1",
+          "message_index": 1,
+          "sent_at": "2009-09-27T04:48:00+00:00",
+          "subject": "THANK YOU!!!",
+          "sender": "dona Levy",
+          "body": "Dear Janet and Terry,\n\nThank you so much for a very pleasant evening, it was great to finally meet you, and I hope it was the first of many meetings.. :)\n\nFind below, as promised, Netanyahu's great speech to the UN General Assembly.\n\nHATIMA TOVA,\nAll The Best,\n\nDona Levy",
+          "metadata": {
+            "to_recipients": "[\"Janet Kafka\",\"Philip Kafka\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " dona levy [\"janet kafka\", \"philip kafka\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02449247",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02449247-0",
+          "message_index": 0,
+          "sent_at": "2016-09-26T08:19:00+00:00",
+          "subject": "Re:",
+          "sender": "Afri zp <afrizp@gmail.com>",
+          "body": "Ok will call u",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey E.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp <afrizp@gmail.com> [\"jeffrey e.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449247-1",
+          "message_index": 1,
+          "sent_at": "2016-09-25T22:36:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Yes tomorrow good",
+          "metadata": {
+            "to_recipients": "[\"Afri zp\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"afri zp\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449247-2",
+          "message_index": 2,
+          "sent_at": "2016-09-25T00:00:00+00:00",
+          "subject": null,
+          "sender": "Afri zp",
+          "body": "Yes still in Doha. When are u free to talk. Are u still in contact with ur LNG friend",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp [\"jeffrey e.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449247-3",
+          "message_index": 3,
+          "sent_at": "2016-09-25T00:00:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "I'm in Paris, are you still in Qatar?",
+          "metadata": {
+            "to_recipients": "[\"Afri zp\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"afri zp\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02449374",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02449374-0",
+          "message_index": 0,
+          "sent_at": "2016-09-26T08:59:00+00:00",
+          "subject": "Re:",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "now?",
+          "metadata": {
+            "to_recipients": "[\"Afri zp\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"afri zp\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449374-1",
+          "message_index": 1,
+          "sent_at": "2016-09-26T10:19:00+00:00",
+          "subject": null,
+          "sender": "Afri",
+          "body": "Ok will call u",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449374-2",
+          "message_index": 2,
+          "sent_at": "2016-09-25T22:36:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Yes tomorrow good",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449374-3",
+          "message_index": 3,
+          "sent_at": "2016-09-25T00:00:00+00:00",
+          "subject": null,
+          "sender": "Afri zp",
+          "body": "Yes still in Doha. When are u free=to talk. Are u still in contact with ur LNG friend",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449374-4",
+          "message_index": 4,
+          "sent_at": "2016-09-05T21:51:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Im in paris , are you still in qatar",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02449426",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02449426-0",
+          "message_index": 0,
+          "sent_at": "2016-09-26T09:15:00+00:00",
+          "subject": "Re:",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "skype? my venezuela (rend th=t you met , is doing oil field with Pedevasa , you mean moritz=C2 the Ing norweagian. 2",
+          "metadata": {
+            "to_recipients": "[\"Afri zp\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"afri zp\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449426-1",
+          "message_index": 1,
+          "sent_at": "2016-09-26T10:19:00+00:00",
+          "subject": null,
+          "sender": "Afri",
+          "body": "Ok will call u",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449426-2",
+          "message_index": 2,
+          "sent_at": "2016-09-25T22:36:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Yes tomorrow good",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449426-3",
+          "message_index": 3,
+          "sent_at": "2016-09-25T00:00:00+00:00",
+          "subject": null,
+          "sender": "Afri zp",
+          "body": "Yes still in=Doha. When are u free to talk. Are u still in contact with ur LNG friend=C2",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449426-4",
+          "message_index": 4,
+          "sent_at": "2016-09-25T21:51:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Im in paris , are you still in qatar<=r clear=\"all\">",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02449701",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02449701-0",
+          "message_index": 0,
+          "sent_at": "2016-09-25T19:37:00+00:00",
+          "subject": "Re:",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Yes tomorrow good",
+          "metadata": {
+            "to_recipients": "[\"Afri zp\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"afri zp\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449701-1",
+          "message_index": 1,
+          "sent_at": "2016-09-25T00:00:00+00:00",
+          "subject": null,
+          "sender": "Afri zp",
+          "body": "Yes still in Doha. When are u free to talk. Are u still in contact wi=h ur LNG friend",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E. <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp [\"jeffrey e. <jeevacation@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02449701-2",
+          "message_index": 2,
+          "sent_at": "2016-09-25T21:51:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Im in =aris , are you still in qatar",
+          "metadata": {
+            "to_recipients": "[\"Afri zp\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"afri zp\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02450355",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02450355-0",
+          "message_index": 0,
+          "sent_at": "2018-04-30T17:51:00+00:00",
+          "subject": null,
+          "sender": "Richard Kahn <██████████████████████████████████████>",
+          "body": "great call on Iran..\n\n=https://www.jpost.com/Israel-News/Benjamin-Netanyahu/WATCH-LIVE-Netanyahu-=address-the-nation-discussing-dramatic-Iran-news-553124\n\nRichard Kahn\nHBRK Associates Inc.\n575 Lexington Avenue 4th Floor\nNew York, NY 10022",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " richard kahn <██████████████████████████████████████> [\"jeffrey e.\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02450511",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02450511-0",
+          "message_index": 0,
+          "sent_at": "2016-09-26T11:17:00+00:00",
+          "subject": "Re:",
+          "sender": "Afri zp <█████████>",
+          "body": "Yep the norwegian guy with the fleet of LNG ships",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp <█████████> [\"jeffrey e.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02450511-1",
+          "message_index": 1,
+          "sent_at": "2016-09-25T21:51:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Im in paris, are you still in qatar",
+          "metadata": {
+            "to_recipients": "[\"Afri zp <█████████>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"afri zp <█████████>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02450511-2",
+          "message_index": 2,
+          "sent_at": "2016-09-25T00:00:00+00:00",
+          "subject": null,
+          "sender": "Afri zp <█████████>",
+          "body": "Yes still in Doha. When are u free to t=lk. Are u still in contact with ur LNG friend",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E. <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp <█████████> [\"jeffrey e. <jeevacation@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02450511-3",
+          "message_index": 3,
+          "sent_at": "2016-09-25T22:36:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Yes tomorrow good",
+          "metadata": {
+            "to_recipients": "[\"Afri zp <█████████>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"afri zp <█████████>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02450511-4",
+          "message_index": 4,
+          "sent_at": "2016-09-26T10:19:00+00:00",
+          "subject": null,
+          "sender": "Afri zp <█████████>",
+          "body": "Ok will call u",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E. <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp <█████████> [\"jeffrey e. <jeevacation@gmail.com>\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02450946",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02450946-0",
+          "message_index": 0,
+          "sent_at": "2016-09-26T11:35:00+00:00",
+          "subject": "Re:",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "yes,",
+          "metadata": {
+            "to_recipients": "[\"Afri zp\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"afri zp\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02450946-1",
+          "message_index": 1,
+          "sent_at": "2016-09-26T13:17:00+00:00",
+          "subject": null,
+          "sender": "Afri zp",
+          "body": "Yep thé norvegian guy with the fleet of LNG chips",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02450946-2",
+          "message_index": 2,
+          "sent_at": "2016-09-26T11:58:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "now?",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02450946-3",
+          "message_index": 3,
+          "sent_at": "2016-09-26T10:19:00+00:00",
+          "subject": null,
+          "sender": "Afri zp",
+          "body": "Ok will tall u",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02450946-4",
+          "message_index": 4,
+          "sent_at": "2016-09-25T22:36:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Yes tomorrow good",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02450946-5",
+          "message_index": 5,
+          "sent_at": "2016-09-25T00:00:00+00:00",
+          "subject": null,
+          "sender": "Afri zp",
+          "body": "Yes still in Doha. When are u free to talk. Are u still in contact with ur LNG friend",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri zp [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02450946-6",
+          "message_index": 6,
+          "sent_at": "2016-09-25T21:51:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "lm in paris, are you still in qatar",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02451217",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02451217-0",
+          "message_index": 0,
+          "sent_at": "2018-04-30T23:30:00+00:00",
+          "subject": "Re:",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "if bibi calls elections all investigations mus= end . strange rule of country ,",
+          "metadata": {
+            "to_recipients": "[\"Jide Zeitlin\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"jide zeitlin\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451217-1",
+          "message_index": 1,
+          "sent_at": "2018-04-30T19:27:00+00:00",
+          "subject": null,
+          "sender": "Jide Zeitlin",
+          "body": "A full day of stockholder meetings. Not a good use of time.\n\nNetanyahu's comments with Pompeo about Iran? Bibi is a survivor, b=t short of war, he days are limited... More interesting re Iran was the ho=r Macron spent on the phone with Rouhani and the two hours MbS kept Pompeo=waiting.",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jide zeitlin [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451217-2",
+          "message_index": 2,
+          "sent_at": "2018-04-30T13:34:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Easy - Netanyahu speech a beginning",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451217-3",
+          "message_index": 3,
+          "sent_at": "2018-04-30T13:20:00+00:00",
+          "subject": null,
+          "sender": "Jide Zeitlin",
+          "body": "Friday in PB?\n\nI leave for Beijing on Sunday.",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jide zeitlin [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451217-4",
+          "message_index": 4,
+          "sent_at": "2018-04-30T11:53:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Pb till sat - you are welcome -then Harvard sun New=York mon-wed",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451217-5",
+          "message_index": 5,
+          "sent_at": "2018-04-30T11:49:00+00:00",
+          "subject": null,
+          "sender": "Jide Zeitlin",
+          "body": "Good Morning,\n\nI am in NYC this week, although potentially in PB later this week. You=\n\nI had dinner yesterday in your neck of the woods (see attached photo),=preparing over dinner for an earnings call this morning.\n\nI hope all's well,\n\nJide",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jide zeitlin [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451217-6",
+          "message_index": 6,
+          "sent_at": "2018-04-30T06:27:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Where are you this week / I'm in palm beach =/div>",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02451920",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02451920-0",
+          "message_index": 0,
+          "sent_at": "2018-04-30T23:27:00+00:00",
+          "subject": "Re:",
+          "sender": "Jide Zeitlin",
+          "body": "A full day of stockholder meetings. Not a good use of time.\n\nNetanyahu's comments with Pompeo about Iran? Bibi is a survivor, but short of war, he days are limited... More interesting re Iran was the hour Macron spent on the phone with Rouhani and the two hours MbS kept Pompeo waiting.",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jide zeitlin [\"jeffrey e.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451920-1",
+          "message_index": 1,
+          "sent_at": "2018-04-30T13:34:00+00:00",
+          "subject": "Re:",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Easy - Netanyahu speech a beginning",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451920-2",
+          "message_index": 2,
+          "sent_at": "2018-04-30T13:20:00+00:00",
+          "subject": null,
+          "sender": "Jide Zeitlin",
+          "body": "Friday in PB?\nI leave for Beijing on Sunday.",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jide zeitlin [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451920-3",
+          "message_index": 3,
+          "sent_at": "2018-04-30T11:53:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Pb till sat - you are welcome -then Harvard sun New York mon-wed",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451920-4",
+          "message_index": 4,
+          "sent_at": "2018-04-30T11:49:00+00:00",
+          "subject": null,
+          "sender": "Jide Zeitlin",
+          "body": "Good Morning,\n\nI am in NYC this week, although potentially in PB later this week. You?\n\nI had dinner yesterday in your neck of the woods (see attached photo), preparing over dinner for an earnings call this morning.\n\nI hope all's well,\n\nJide",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jide zeitlin [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02451920-5",
+          "message_index": 5,
+          "sent_at": "2018-04-30T06:27:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Where are you this week / I'm in palm beach please note",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02482359",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02482359-0",
+          "message_index": 0,
+          "sent_at": "2018-04-07T12:14:00+00:00",
+          "subject": "Re:",
+          "sender": "ehbarak",
+          "body": "Saw it in your previous email. Let's discuss it when we meet next time\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey E.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehbarak [\"jeffrey e.\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02482359-1",
+          "message_index": 1,
+          "sent_at": "2018-04-07T12:13:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Viktor Vekselberg is being designated for operating in the energy sector of the Russian Federation economy. Vekselberg is the founder and Chairman of the Board of Directors of the Renova Group. The Renova Group is comprised of asset management companies and investment funds that own and manage assets in several sectors of the Russian economy, including energy. In 2016, Russian prosecutors raided Renova's offices and arrested two associates of Vekselberg, including the company's chief managing director and another top executive, for bribing officials connected to a power generation project in Russia.\n\nPlease note\n\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE Unauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. Copyright - all rights reserved",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02482479",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02482479-0",
+          "message_index": 0,
+          "sent_at": "2018-04-07T09:14:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Viktor Vekselberg is being designated for operating in the energy sector of the Russian Federation economy. Vekselberg is the founder and Chairman of the Board of Directors of the Renova Group. The Renova Group is comprised of asset management companies and investment funds that own and manage assets in several sectors of the Russian economy, including energy. In 2016, Russian prosecutors raided Renova's offices and arrested two associates of Vekselberg, including the company's chief managing director and another top executive, for bribing officials connected to a power generation project in Russia.\n\nPlease note\n\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE Unauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02496351",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02496351-0",
+          "message_index": 0,
+          "sent_at": "2015-06-24T18:32:00+00:00",
+          "subject": "question from chomsky, private of course",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "Forty years ago, Israel was one of the most admired countries in the world. Now it is most disliked. Forty years ago it was pretty clear, as I wrote at the time (and I was far from alone), that those who call themselves \"supporters of Israel\" are in fact supporters of its moral degeneration, international isolation, constant conflict and security problems, and maybe worse. So it has occurred. Israel even now has an official whose task is to deal with international isolation.\n\nIsraelis like to attribute all this to anti-Semitism, which hasn't changed in the past 40 years. Or to appeal to \"we have no negotiating partner,\" which won't wash. The problem is not Netanyahu. The policies and problems are much deeper. The crucial question is how long and how far will Israel proceed on the course to self-destruction.\n\nPlease note\n\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE Unauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. Copyright - all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"ehud barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02517841",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02517841-0",
+          "message_index": 0,
+          "sent_at": "2018-02-28T23:47:00+00:00",
+          "subject": "Re:",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "bibi jared donald. all need a win.",
+          "metadata": {
+            "to_recipients": "[\"Steve Bannon\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"steve bannon\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02517841-1",
+          "message_index": 1,
+          "sent_at": "2018-02-28T18:42:00+00:00",
+          "subject": null,
+          "sender": "Steve Bannon",
+          "body": "To have breakfast with Jared",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " steve bannon [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02517841-2",
+          "message_index": 2,
+          "sent_at": "2018-02-28T18:37:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "MBS coming to wash 19th",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02556980",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02556980-0",
+          "message_index": 0,
+          "sent_at": "2012-07-09T06:43:00+00:00",
+          "subject": "Re:",
+          "sender": "afri xp",
+          "body": "With pleasure and would be delighted . Am in Paris all week then going to M=rocco.",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstain - Friend of Sultan\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " afri xp [\"jeffrey epstain - friend of sultan\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02556980-1",
+          "message_index": 1,
+          "sent_at": "2012-07-08T13:34:26+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "he is the owner of the largest lng fleet , from norway. . no i =m in ny what are your plans?",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02556980-2",
+          "message_index": 2,
+          "sent_at": "2012-07-08T11:30:46+00:00",
+          "subject": null,
+          "sender": "Jeffrey Epstein <jeevacation@gmail.com>",
+          "body": "karem, meet morits, morits karem„ I think you two should meet.",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey epstein <jeevacation@gmail.com> [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02561300",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02561300-0",
+          "message_index": 0,
+          "sent_at": "2012-09-28T23:10:00+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey <jeevacation@gmail.com>",
+          "body": "Yes\n\nSorry for all the typos .Sent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Sultan Bin Sulayem\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey <jeevacation@gmail.com> [\"sultan bin sulayem\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02561300-1",
+          "message_index": 1,
+          "sent_at": "2012-09-28T17:36:00+00:00",
+          "subject": null,
+          "sender": "Sultan Bin Sulayem",
+          "body": "Do you know David Bonderman\\ His company is TPG (texas pacific Group) > He is in dubai on oct 2 ND",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " sultan bin sulayem [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02584471",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02584471-0",
+          "message_index": 0,
+          "sent_at": "2014-05-28T22:13:00+00:00",
+          "subject": "Jes Staley",
+          "sender": "Lesley Groff <unknown>",
+          "body": "Re the dinner on Sunday:\n\nHi Lesley, Jes said to put him down as a possible yes. He will reach out to Jacob Frenkel only.\n\nThanks,\n\nRosa",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff <unknown> [\"jeffrey epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02591760",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02591760-0",
+          "message_index": 0,
+          "sent_at": "2014-10-23T17:09:00+00:00",
+          "subject": "letter to Renova.rtf",
+          "sender": "Ehud Barak",
+          "body": "Hi Jeff\nPI find attached the letter I've sent to Viktor's people.\nPI call me in three hrs to discuss further steps.\nBest\nEB",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"epstein jeffrey\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02593193",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02593193-0",
+          "message_index": 0,
+          "sent_at": "2014-11-02T15:46:00+00:00",
+          "subject": "Delivery Status Notification (Failure)",
+          "sender": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>",
+          "body": "Delivery to the following recipient failed permanently:\n\nTechnical details of permanent failure:\n\nThe recipient server did not accept our requests to connect. Learn more at http://support.google.com/mail/bin/answer.py?answer=7720\n[(0) mx1.dkipllc.com. [63.175.28.164]:25: socket error]",
+          "metadata": {
+            "to_recipients": "[\"jeevacation@gmail.com\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " mail delivery subsystem <mailer-daemon@googlemail.com> [\"jeevacation@gmail.com\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02593193-1",
+          "message_index": 1,
+          "sent_at": "2014-10-30T07:24:34+00:00",
+          "subject": "Re: OpEd",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "already doing both.",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\",\"Darren Indyke\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\", \"darren indyke\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02593193-2",
+          "message_index": 2,
+          "sent_at": "2014-10-30T06:56:00+00:00",
+          "subject": "Re: OpEd",
+          "sender": "Ehud Barak",
+          "body": "Hi Jeff\n\nThx. Still, if you can give it to someone who can translate it into\n\nEnglish and make it more concise it will help me a lot in the future.\n\nBTW re the Drone, can you provide me with the contact info of the Lawyer. Probably we can put them into touch with Viktor Tshuva ( not from the family of the Oil Tshuva) the lawyer of the Drone Guys.\nBest\nEB\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E. <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"jeffrey e. <jeevacation@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02593193-3",
+          "message_index": 3,
+          "sent_at": "2014-10-30T05:01:00+00:00",
+          "subject": "Re: OpEd",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "I m not sure the article is strong enough or says something new or different.\n\nplease note\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE Unauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02593250",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02593250-0",
+          "message_index": 0,
+          "sent_at": "2014-10-30T11:25:00+00:00",
+          "subject": "Re: OpEd",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "already doing both.",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\",\"Darren Indyke\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\", \"darren indyke\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02593250-1",
+          "message_index": 1,
+          "sent_at": "2014-10-30T06:56:00+00:00",
+          "subject": "Re: OpEd",
+          "sender": "Ehud Barak",
+          "body": "Hi Jeff Thx. Still, if you can give it to someone who can translate it into English and make it more concise it will help me a lot in the future. BTW re the Drone, can you provide me with the contact info of the Lawyer. Probably we can put them into touch with Viktor Tshuva (not from the family of the Oil Tshuva) the lawyer of the Drone Guys. Best\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E. <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"jeffrey e. <jeevacation@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02593250-2",
+          "message_index": 2,
+          "sent_at": "2014-10-30T05:01:00+00:00",
+          "subject": "Re: OpEd",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "I am not sure the article is strong enough or says something new or different.",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02594446",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02594446-0",
+          "message_index": 0,
+          "sent_at": "2014-10-31T11:45:00+00:00",
+          "subject": "Delivery Status Notification (Delay)",
+          "sender": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>",
+          "body": "This is an automatically generated Delivery Status Notification\n\nTHIS IS A WARNING MESSAGE ONLY.\n\nYOU DO NOT NEED TO RESEND YOUR MESSAGE.\n\nDelivery to the following recipient has been delayed:\n\nMessage will be retried for 2 more day(s)\n\nTechnical details of temporary failure: The recipient server did not accept our requests to connect. Learn more at http://support.google.com/mail/bin/answer.py?answer=7720 ((0) mxl.dkipllc.com. (63.175.28.164]:25: socket error]",
+          "metadata": {
+            "to_recipients": "[\"jeevacation@gmail.com\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " mail delivery subsystem <mailer-daemon@googlemail.com> [\"jeevacation@gmail.com\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02594446-1",
+          "message_index": 1,
+          "sent_at": "2014-10-30T11:24:34+00:00",
+          "subject": "Re: OpEd",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "already doing both.",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\",\"Darren Indyke\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\", \"darren indyke\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02594446-2",
+          "message_index": 2,
+          "sent_at": "2014-10-30T10:56:00+00:00",
+          "subject": null,
+          "sender": "Ehud Barak",
+          "body": "Hi Jeff\n\nThx. Still, if you can give it to someone who can translate it into\n\nEnglish and make it more concise it will help me a lot in the future.\n\nBTW re the Drone, can you provide me with the contact info of the Lawyer.\n\nProbably we can put them into touch with Viktor Tshuva ( not from the\n\nfamily of the Oil Tshuva) the lawyer of the Drone Guys.\n\nBest\n\nEB\n\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E. <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"jeffrey e. <jeevacation@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02594446-3",
+          "message_index": 3,
+          "sent_at": "2014-10-30T09:01:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "I m not sure the article is strong enough or says something new or\ndifferent.",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02595350",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02595350-0",
+          "message_index": 0,
+          "sent_at": "2014-11-01T12:31:00+00:00",
+          "subject": "Delivery Status Notification (Delay)",
+          "sender": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>",
+          "body": "This is an automatically generated Delivery Status Notification\n\nTHIS IS A WARNING MESSAGE ONLY.\n\nYOU DO NOT NEED TO RESEND YOUR MESSAGE.\n\nDelivery to the following recipient has been delayed:\n\nMessage will be retried for 1 more day(s)\n\nTechnical details of temporary failure: The recipient server did not accept our requests to connect. Learn more at http://support.google.com/mailibinianswer.py?answer=7720 ((0) mxl.dkipllc.com. (63.175.28.164]:25: socket error]",
+          "metadata": {
+            "to_recipients": "[\"jeevacation@gmail.com\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " mail delivery subsystem <mailer-daemon@googlemail.com> [\"jeevacation@gmail.com\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02595350-1",
+          "message_index": 1,
+          "sent_at": "2014-10-30T07:24:34+00:00",
+          "subject": "Re: OpEd",
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "already doing both.",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\",\"Darren Indyke\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\", \"darren indyke\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02595350-2",
+          "message_index": 2,
+          "sent_at": "2014-10-30T06:56:00+00:00",
+          "subject": null,
+          "sender": "Ehud Barak",
+          "body": "Hi Jeff\n\nThx. Still, if you can give it to someone who can translate it into English and make it more concise it will help me a lot in the future.\nBTW re the Drone, can you provide me with the contact info of the Lawyer. Probably we can put them into touch with Viktor Tshuva ( not from the family of the Oil Tshuva) the lawyer of the Drone Guys.\nBest\nEB\nSent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"jeffrey E. <jeevacation@gmail.com>\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"jeffrey e. <jeevacation@gmail.com>\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02595350-3",
+          "message_index": 3,
+          "sent_at": "2014-10-30T05:01:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "I m not sure the article is strong enough or says something new or different.\nplease note\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE Unauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"Ehud Barak\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"ehud barak\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02642626",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02642626-0",
+          "message_index": 0,
+          "sent_at": "2017-07-23T10:43:00+00:00",
+          "subject": null,
+          "sender": "jeffrey E. <jeevacation@gmail.com>",
+          "body": "http://www.i24news.tv/en/news/israel/diplomacy-defense/15099=-170721-netanyahu-held-top-secret-meeting-with-uae-foreign-minister-report=/a> . =A0 nothing remains secret\n\n<http://www.i24news.tv/en/news/israel/diplomacy-=efense/150993-170721-netanyahu-held-top-secret-meeting-with-uae-foreign-mi=ister-report>\n\nplea=e note\n\nThe information contained in this communication is confi=ential, may be attorney-client privileged, may constitute inside inform=tion, and is intended only for the use of the addressee. It is the prop=rty of JEE Unauthorized use, disclosure or copying of this commun=cation or any part thereof is strictly prohibited and may be unlawful. =f you have received this communication in error, please notify us immed=ately by return e-mail or by e-mail to jeevacation@gmail.com <mailto:jeevacation@gm=il.com> , and destroy this c=mmunication and all copies thereof, including all attachments. copyrigh= -all rights reserved",
+          "metadata": {
+            "to_recipients": "[\"Jabor Y.\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey e. <jeevacation@gmail.com> [\"jabor y.\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02676647",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02676647-0",
+          "message_index": 0,
+          "sent_at": "2014-10-23T17:09:00+00:00",
+          "subject": "letter to Renova.rtf",
+          "sender": "Ehud Barak",
+          "body": "Hi Jeff\nPI find attached the letter I've sent to Viktor's people.\nPI call me in three hrs to discuss further steps.\nBest\nEB",
+          "metadata": {
+            "to_recipients": "[\"Epstein Jeffrey\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " ehud barak [\"epstein jeffrey\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02694803",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02694803-0",
+          "message_index": 0,
+          "sent_at": "2011-11-07T15:51:00+00:00",
+          "subject": "Fwd: Invitation for Mr Epstein YIVO Nov 30",
+          "sender": null,
+          "body": "Begin forwarded message:\n\nFrom: Marty\n\nDate: November 7, 2011 10:47:11 AM EST\n\nSubject: Invitation for Mr Epstein YIVO Nov 30\n\nDear Jeffrey,\n\nI write from Israel about YIVO's 86th Annual Benefit Dinner, Wednesday, November 30. I will be here in Tel Aviv for the next three weeks, but I am coming to the event and hope to see you there.\n\nAs you may recall, last year YIVO honored Stanley Fischer, the near miraculous (I know there are no miracles in finance) Governor of the Bank of Israel. The event had an intellectual incandescence to it that made it memorable. As a result, we decided to honor Jacob Frenkel, the chairman of JPMorgan Chase International, who was Fischer's predecessor at the Bank of Israel. I hope you won't think it corny to restage the event, having asked two of the other speakers to appear again. They are Larry Summers and Fischer himself. Given the wisdom of these people, we can expect very shrewd analyses of the situation in the world economy and especially in the United States and in Israel. Moreover I would not be a bit surprised if the speakers were to address the precarious position of Israel in international affairs.\n\nSo there will be big brains appearing on the platform. Big brains also deserve big brain audiences. I am hoping that you will attend and bring colleagues. And, of course, if you would like to join me at my table, that would be great. The dinner is being held at VIVO Institute for Jewish Research, 15 West 16th Street, New York City. The reception is at 6:00 p.m. and the dinner at 7:00.\n\nMarty",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " [\"jeffrey epstein\"] [] []"
+          }
+        },
+        {
+          "row_id": "EFTA02694803-1",
+          "message_index": 1,
+          "sent_at": "2011-11-07T15:47:11+00:00",
+          "subject": "Invitation for Mr Epstein YIVO Nov 30",
+          "sender": "Marty",
+          "body": "Dear Jeffrey,\n\nI write from Israel about YIVO's 86th Annual Benefit Dinner, Wednesday, November 30. I will be here in Tel Aviv for the next three weeks, but I am coming to the event and hope to see you there.\n\nAs you may recall, last year YIVO honored Stanley Fischer, the near miraculous (I know there are no miracles in finance) Governor of the Bank of Israel. The event had an intellectual incandescence to it that made it memorable. As a result, we decided to honor Jacob Frenkel, the chairman of JPMorgan Chase International, who was Fischer's predecessor at the Bank of Israel. I hope you won't think it corny to restage the event, having asked two of the other speakers to appear again. They are Larry Summers and Fischer himself. Given the wisdom of these people, we can expect very shrewd analyses of the situation in the world economy and especially in the United States and in Israel. Moreover I would not be a bit surprised if the speakers were to address the precarious position of Israel in international affairs.\n\nSo there will be big brains appearing on the platform. Big brains also deserve big brain audiences. I am hoping that you will attend and bring colleagues. And, of course, if you would like to join me at my table, that would be great. The dinner is being held at VIVO Institute for Jewish Research, 15 West 16th Street, New York City. The reception is at 6:00 p.m. and the dinner at 7:00.\n\nMarty",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " marty [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02701651",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02701651-0",
+          "message_index": 0,
+          "sent_at": "2012-09-28T21:37:00+00:00",
+          "subject": null,
+          "sender": "Sultan Bin Sulayem",
+          "body": "Do you know David Bonderman\\ His company is TPG (texas pacific Group) He is in dubai on oct 2 ND",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " sultan bin sulayem [\"jeffrey epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02701705",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02701705-0",
+          "message_index": 0,
+          "sent_at": "2012-09-28T23:10:00+00:00",
+          "subject": "Re:",
+          "sender": "Jeffrey <jeevacation@gmail.com>",
+          "body": "Yes\n\nSorry for all the typos .Sent from my iPhone",
+          "metadata": {
+            "to_recipients": "[\"Sultan Bin Sulayem\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " jeffrey <jeevacation@gmail.com> [\"sultan bin sulayem\"] [] [] "
+          }
+        },
+        {
+          "row_id": "EFTA02701705-1",
+          "message_index": 1,
+          "sent_at": "2012-09-28T17:36:00+00:00",
+          "subject": null,
+          "sender": "Sultan Bin Sulayem",
+          "body": "Do you know David Bonderman\\ His company is TPG (texas pacific Group)\nHe is in dubai on oct 2 ND",
+          "metadata": {
+            "to_recipients": "[]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " sultan bin sulayem [] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "EFTA02705748",
+      "metadata": {
+        "account_email": null,
+        "folder_path": null,
+        "email_drop_id": "VOL00011",
+        "release_batch": 11
+      },
+      "messages": [
+        {
+          "row_id": "EFTA02705748-0",
+          "message_index": 0,
+          "sent_at": "2014-05-28T22:13:00+00:00",
+          "subject": "Jes Staley",
+          "sender": "Lesley Groff",
+          "body": "Re the dinner on Sunday:\n\nHi Lesley, Jes said to put him down as a possible yes. He will reach out to Jacob Frenkel only.\n\nThanks,\nRosa",
+          "metadata": {
+            "to_recipients": "[\"Jeffrey Epstein\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " lesley groff [\"jeffrey epstein\"] [] [] "
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "HOUSE_OVERSIGHT_031332",
+      "metadata": {
+        "account_email": "jeevacation@gmail.com",
+        "folder_path": null,
+        "email_drop_id": "original",
+        "release_batch": 1
+      },
+      "messages": [
+        {
+          "row_id": "5171",
+          "message_index": 0,
+          "sent_at": "2011-06-02T14:20:00+00:00",
+          "subject": "(no subject)",
+          "sender": "Gmax <gmax1@ellmax.com>",
+          "body": "Dear President Obama:\n\nI am writing today with a somewhat unusual request.\n\nFirst and foremost, I am asking that you return America to its August 20th, 1959 borders so that Hawaii is no longer a state and you are no longer a citizen.\n\nSincerely,\nPrime Minister\nBenjamin Netanyahu",
+          "metadata": {
+            "to_recipients": "[\"jeevacation@gmail.com\"]",
+            "cc_recipients": "[]",
+            "bcc_recipients": "[]",
+            "all_participants": " gmax <gmax1@ellmax.com> [\"jeevacation@gmail.com\"] [] [] "
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "case_count": 5,
+  "cases": [
+    {
+      "case": {
+        "all_terms": [],
+        "any_terms": [
+          "nigeria"
+        ],
+        "case_sensitive": false,
+        "contact_queries": [],
+        "dump": false,
+        "end": null,
+        "include_columns": [],
+        "include_linked_clusters": false,
+        "limit": 3,
+        "name": "raw_any_nigeria",
+        "order": "asc",
+        "participant_terms": [],
+        "search_in": [
+          "all"
+        ],
+        "start": null
+      },
+      "expanded_contact_terms": [],
+      "fingerprint": "da14c53efd55f4478f8c54d46e60a9292cc82a9e70ca4afb719f9e8abe91dbfb",
+      "name": "raw_any_nigeria",
+      "output": {
+        "doc_ids": [
+          "EFTA02333544",
+          "EFTA02441506"
+        ],
+        "row_ids": [
+          "EFTA02333544-0",
+          "EFTA02441506-0"
+        ],
+        "rows": [
+          {
+            "doc_id": "EFTA02333544",
+            "extra_columns": {},
+            "row_id": "EFTA02333544-0",
+            "sender": "G. Max",
+            "sent_at": "2002-09-12 21:04:02",
+            "snippet": " g. max [\"wic@imcingular.com\"] [] [] g. max [\"wic@imcingular.com\"] [] [] hi, hope all is well. i am coming to nigeria - abuja - mon 23rd sept in the evening - are you around that night? i leave the next da in the evening. i will tell you all when i speak to you - give me a call look forward to talking to you ghislaine",
+            "subject": ""
+          },
+          {
+            "doc_id": "EFTA02441506",
+            "extra_columns": {},
+            "row_id": "EFTA02441506-0",
+            "sender": "Sultan Bin Sulayem",
+            "sent_at": "2009-08-12 00:25:56",
+            "snippet": "market watch.com sultan bin sulayem [\"jeeproject@yahoo.com\"] [] [] sultan bin sulayem [\"jeeproject@yahoo.com\"] [] [] market watch.com tuesday, august 11.2009 commentary: a financial arms dealer will soon have to come clean by david weidner, market watch last update: 12:01 am et aug i i, 2009new york (market watch) — le",
+            "subject": "Market Watch.com"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "all_terms": [
+          "agreement",
+          "security"
+        ],
+        "any_terms": [],
+        "case_sensitive": false,
+        "contact_queries": [],
+        "dump": false,
+        "end": "2011-01-01",
+        "include_columns": [],
+        "include_linked_clusters": false,
+        "limit": 5,
+        "name": "bounded_all_agreement_security",
+        "order": "asc",
+        "participant_terms": [],
+        "search_in": [
+          "all"
+        ],
+        "start": "2009-01-01"
+      },
+      "expanded_contact_terms": [],
+      "fingerprint": "24c3acc9c5e2dba3d1bd7c1ae73ca79d5a1c32d2e0a9580853083f157231dd7b",
+      "name": "bounded_all_agreement_security",
+      "output": {
+        "doc_ids": [
+          "vol00009-efta00881821-pdf",
+          "EFTA02442481",
+          "EFTA02442516"
+        ],
+        "row_ids": [
+          "vol00009-efta00881821-pdf",
+          "EFTA02442481-7",
+          "EFTA02442516-5"
+        ],
+        "rows": [
+          {
+            "doc_id": "vol00009-efta00881821-pdf",
+            "extra_columns": {},
+            "row_id": "vol00009-efta00881821-pdf",
+            "sender": "jeevacation@gmail.com",
+            "sent_at": "2009-04-28 00:09:38",
+            "snippet": "re: jeevacation@gmail.com [] [] [] jeevacation@gmail.com [] [] [] send more detailss„what is the rent per year? on mon, apr 27, 2009 at 12:52 pm, < > wrote: dear jeffrey, i would be most grateful if you could help me with the following. i require an entity (not me) to purchase the remaining 13 yrs on a 20 yr lease of t",
+            "subject": "Re:"
+          },
+          {
+            "doc_id": "EFTA02442481",
+            "extra_columns": {},
+            "row_id": "EFTA02442481-7",
+            "sender": "Gerald Barton",
+            "sent_at": "2009-05-15 16:09:00",
+            "snippet": " gerald barton [\"jeffrey epstein\"] [] [] gerald barton [\"jeffrey epstein\"] [] [] jeffrey, this email is to put flesh on the bones of the voluminous material that i asked the office to send to you yesterday and you should receive it today. first, i would like for you to postulate the following: 1. from 2004 to 2007, the",
+            "subject": ""
+          },
+          {
+            "doc_id": "EFTA02442516",
+            "extra_columns": {},
+            "row_id": "EFTA02442516-5",
+            "sender": "Gerald Barton",
+            "sent_at": "2009-05-15 16:09:00",
+            "snippet": " gerald barton [\"jeffrey epstein\"] [] [] gerald barton [\"jeffrey epstein\"] [] [] this email is to put flesh on the bones of the voluminous material that i asked the office to send to you yesterday and you should receive it today. first, i would like for you to postulate the following: 1. from 2004 to 2007, there was ap",
+            "subject": ""
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "all_terms": [],
+        "any_terms": [],
+        "case_sensitive": false,
+        "contact_queries": [],
+        "dump": false,
+        "end": null,
+        "include_columns": [],
+        "include_linked_clusters": false,
+        "limit": 4,
+        "name": "participant_exact_gmax",
+        "order": "asc",
+        "participant_terms": [
+          "G. Max"
+        ],
+        "search_in": [
+          "participants"
+        ],
+        "start": null
+      },
+      "expanded_contact_terms": [],
+      "fingerprint": "a0577eccba8dbdde72b5423af3916eb2c8bd2af1a84fdd3c1d7e70b38f51dbc5",
+      "name": "participant_exact_gmax",
+      "output": {
+        "doc_ids": [
+          "EFTA02332376",
+          "EFTA02334748",
+          "EFTA02334748",
+          "EFTA02334748"
+        ],
+        "row_ids": [
+          "EFTA02332376-1",
+          "EFTA02334748-2",
+          "EFTA02334748-3",
+          "EFTA02334748-1"
+        ],
+        "rows": [
+          {
+            "doc_id": "EFTA02332376",
+            "extra_columns": {},
+            "row_id": "EFTA02332376-1",
+            "sender": "G Max",
+            "sent_at": "2000-12-20 23:44:00",
+            "snippet": " g max [] [] [] ",
+            "subject": ""
+          },
+          {
+            "doc_id": "EFTA02334748",
+            "extra_columns": {},
+            "row_id": "EFTA02334748-2",
+            "sender": "G. Max",
+            "sent_at": "2001-04-16 07:00:00",
+            "snippet": " g. max [\"tjp\"] [] [] ",
+            "subject": ""
+          },
+          {
+            "doc_id": "EFTA02334748",
+            "extra_columns": {},
+            "row_id": "EFTA02334748-3",
+            "sender": "tjp",
+            "sent_at": "2001-04-17 05:37:00",
+            "snippet": " tjp [\"g. max\"] [] [] ",
+            "subject": ""
+          },
+          {
+            "doc_id": "EFTA02334748",
+            "extra_columns": {},
+            "row_id": "EFTA02334748-1",
+            "sender": "tjp",
+            "sent_at": "2001-04-17 11:32:00",
+            "snippet": " tjp [\"g. max\"] [] [] ",
+            "subject": ""
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "all_terms": [],
+        "any_terms": [],
+        "case_sensitive": false,
+        "contact_queries": [
+          "Ehud Bara"
+        ],
+        "dump": false,
+        "end": null,
+        "include_columns": [
+          "to_recipients",
+          "all_participants"
+        ],
+        "include_linked_clusters": false,
+        "limit": 4,
+        "name": "contact_alias_ehud",
+        "order": "asc",
+        "participant_terms": [],
+        "search_in": [
+          "participants"
+        ],
+        "start": null
+      },
+      "expanded_contact_terms": [
+        "Ehud Bara",
+        "Ehud Barak",
+        "ehbarak1@gmail.com"
+      ],
+      "fingerprint": "193f043ee1f47e96908a66816de1b417cf7b0f38145a4d6c18d037dc1645d42f",
+      "name": "contact_alias_ehud",
+      "output": {
+        "doc_ids": [
+          "EFTA02427415",
+          "vol00009-efta00762043-pdf",
+          "vol00009-efta00760666-pdf"
+        ],
+        "row_ids": [
+          "EFTA02427415-2",
+          "vol00009-efta00762043-pdf-1",
+          "vol00009-efta00760666-pdf-3"
+        ],
+        "rows": [
+          {
+            "doc_id": "EFTA02427415",
+            "extra_columns": {
+              "all_participants": " sarah k [\"ehud barak\"] [] [] ",
+              "to_recipients": "[\"Ehud Barak\"]"
+            },
+            "row_id": "EFTA02427415-2",
+            "sender": "Sarah K",
+            "sent_at": "2010-04-22 22:32:00",
+            "snippet": " sarah k [\"ehud barak\"] [] [] ",
+            "subject": "Jeffrey Epstein"
+          },
+          {
+            "doc_id": "vol00009-efta00762043-pdf",
+            "extra_columns": {
+              "all_participants": " [redacted] [\"ehud barak\"] [] [] ",
+              "to_recipients": "[\"Ehud Barak\"]"
+            },
+            "row_id": "vol00009-efta00762043-pdf-1",
+            "sender": "[REDACTED]",
+            "sent_at": "2010-04-22 22:32:00",
+            "snippet": " [redacted] [\"ehud barak\"] [] [] ",
+            "subject": "Jeffrey Epstein"
+          },
+          {
+            "doc_id": "vol00009-efta00760666-pdf",
+            "extra_columns": {
+              "all_participants": " masked [\"ehud barak\"] [] [] ",
+              "to_recipients": "[\"Ehud Barak\"]"
+            },
+            "row_id": "vol00009-efta00760666-pdf-3",
+            "sender": "Masked",
+            "sent_at": "2010-04-26 20:44:00",
+            "snippet": " masked [\"ehud barak\"] [] [] ",
+            "subject": "Hello again.. :("
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "all_terms": [],
+        "any_terms": [
+          "rent per year"
+        ],
+        "case_sensitive": false,
+        "contact_queries": [],
+        "dump": true,
+        "end": null,
+        "include_columns": [
+          "to_recipients",
+          "cc_recipients",
+          "bcc_recipients",
+          "all_participants",
+          "account_email",
+          "folder_path",
+          "email_drop_id",
+          "release_batch"
+        ],
+        "include_linked_clusters": true,
+        "limit": 1,
+        "name": "linked_dump_rent",
+        "order": "asc",
+        "participant_terms": [],
+        "search_in": [
+          "body"
+        ],
+        "start": null
+      },
+      "expanded_contact_terms": [],
+      "fingerprint": "c69b158c0199e6ceaf684515b260779d6d157a4d8eda77591dd5ab2c4290707e",
+      "name": "linked_dump_rent",
+      "output": {
+        "doc_ids": [
+          "vol00009-efta00881821-pdf"
+        ],
+        "dump": {
+          "char_count": 16665,
+          "line_count": 164,
+          "sha256": "d69378776c24fd472a63c19b9dfdf73031a21fc62a895ae09c9546e45ad075a1"
+        },
+        "row_ids": [
+          "vol00009-efta00881821-pdf"
+        ],
+        "rows": [
+          {
+            "doc_id": "vol00009-efta00881821-pdf",
+            "extra_columns": {
+              "account_email": "",
+              "all_participants": " jeevacation@gmail.com [] [] [] ",
+              "bcc_recipients": "[]",
+              "cc_recipients": "[]",
+              "email_drop_id": "VOL00009",
+              "folder_path": "",
+              "release_batch": "9",
+              "to_recipients": "[]"
+            },
+            "row_id": "vol00009-efta00881821-pdf",
+            "sender": "jeevacation@gmail.com",
+            "sent_at": "2009-04-28 00:09:38",
+            "snippet": "send more detailss„what is the rent per year? on mon, apr 27, 2009 at 12:52 pm, < > wrote: dear jeffrey, i would be most grateful if you could help me with the following. i require an entity (not me) to purchase the remaining 13 yrs on a 20 yr lease of the ground and basement of 71 eaton square and then hold it for me ",
+            "subject": "Re:"
+          }
+        ]
+      }
+    }
+  ],
+  "fingerprint": "34260acb627fefc9cdf2abc5937775919a092c6e40f90d64b26d80acf8c8694e",
+  "schema_version": 1
+}

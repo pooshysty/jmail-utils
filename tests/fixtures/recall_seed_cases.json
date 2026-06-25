@@ -1,0 +1,571 @@
+[
+  {
+    "case_id": "short_forward_note_iran_noose",
+    "pattern": "low_information_forward_wrapper",
+    "expected_cluster_doc_ids": [
+      "8cc20cfa63c0d908615b6c3667ad907e",
+      "EFTA02370064"
+    ],
+    "notes": "One document body is only 'Fyi'. Exact same non-empty subject. Same day within a few hours. Should link via short-wrapper logic, not generic body overlap.",
+    "documents": [
+      {
+        "doc_id": "8cc20cfa63c0d908615b6c3667ad907e",
+        "messages": [
+          {
+            "row_id": "099ef305c97f67acb5b5bbe959196764",
+            "doc_id": "8cc20cfa63c0d908615b6c3667ad907e",
+            "message_index": 0,
+            "sent_at": "2015-04-08T23:08:50+00:00",
+            "subject": "Fwd: CNBC.com Video: What Iran nuke deal means for Israel: Ehud Barak",
+            "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+            "body": "Fyi",
+            "metadata": {
+              "release_batch": 8
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "EFTA02370064",
+        "messages": [
+          {
+            "row_id": "EFTA02370064-0",
+            "doc_id": "EFTA02370064",
+            "message_index": 0,
+            "sent_at": "2015-04-08T18:39:00+00:00",
+            "subject": "Fwd: CNBC.com Video: What Iran nuke deal means for Israel: Ehud Barak",
+            "sender": "Ehud Barak",
+            "body": "Fyi\n\nEB\n\nSubject: CNBC.com Video: What Iran nuke deal means for Israel: Ehud Barak\n\nFyi. EB\n\nFormer Israeli Prime Minister Ehud Barak, discusses what the U.S.-Iran nuclear deal means for the Middle East and especially Israel. http://video.cnbc.com/gallery/?video=3000369298\n\nDownload CNBC Real-Time Apps for Free and get Streaming Real-Time quotes, breaking news and the latest videos from CNBC.\n\nhttp://www.cnbc.com/id/33077961\n\nSent from my iPhone",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "case_id": "short_forward_note_fst",
+    "pattern": "low_information_forward_wrapper",
+    "expected_cluster_doc_ids": [
+      "dae41ed1fb977306612c5a4b41142f79",
+      "EFTA02347697"
+    ],
+    "notes": "One side is only 'Jeff'. Exact same subject and close timing. Should link via short-wrapper logic and subject/time support.",
+    "documents": [
+      {
+        "doc_id": "dae41ed1fb977306612c5a4b41142f79",
+        "messages": [
+          {
+            "row_id": "15a6c1cb401169485e393378472c32e2",
+            "doc_id": "dae41ed1fb977306612c5a4b41142f79",
+            "message_index": 0,
+            "sent_at": "2015-05-11T18:06:12+00:00",
+            "subject": "Fwd: FST Biometrics announcement / AP & Reuters",
+            "sender": "Ehud Barak  <ehbarak1@gmail.com>",
+            "body": "Jeff",
+            "metadata": {
+              "release_batch": 8
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "EFTA02347697",
+        "messages": [
+          {
+            "row_id": "EFTA02347697-0",
+            "doc_id": "EFTA02347697",
+            "message_index": 0,
+            "sent_at": "2015-05-11T13:36:00+00:00",
+            "subject": "Fwd: FST Biometrics announcement / AP & Reuters",
+            "sender": "Ehud Barak",
+            "body": "Jeff\nHave a look.\nGetting some traction.\nWill also meet with Reporty guy= early next week.\nBest\nEB\n\nSent from my iPh=ne",
+            "metadata": {
+              "release_batch": 11
+            }
+          },
+          {
+            "row_id": "EFTA02347697-1",
+            "doc_id": "EFTA02347697",
+            "message_index": 1,
+            "sent_at": "2015-05-11T13:35:00+00:00",
+            "subject": "Fwd: FST Biometrics announcement / AP & Reuters",
+            "sender": "Zamir Dahbash",
+            "body": "Pickup examples:\n\n* New York Times —\n\nhttp://www.nytimes.com/aponline/2015/05/11/world/middleeast/ap-ml-israel-bar=k.html?_r=0\n\n* Washington Post – http://www.washingtonpost.com/business/technology/former-israeli-premier-bar=k-joins-biometric-start-up/2015/05/11/70841eca-f7c1-11e4-a47c-e56f4db884ed_=tory.html\n\n* Daily Mail – http://www.dailymail.co.uk/wires/ap/article-3076514/Former-Israeli-premier-B=rak-joins-biometric-start-up.html\n\nReuters: Former Israeli premier Barak joins biometrics start-up <http://uk.reuters.com/article/2015/05/11/biometrics-investment-id=KL5N0Y226K20150511>",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "case_id": "short_subject_reply_did_u_teach_mongolia",
+    "pattern": "contextual_short_reply_attachment",
+    "expected_cluster_doc_ids": [
+      "EFTA02485029",
+      "EFTA02484854"
+    ],
+    "notes": "Very short reply with exact subject match and a six-minute message gap. This should be solved by second-pass contextual attachment, not by globally lowering body thresholds.",
+    "documents": [
+      {
+        "doc_id": "EFTA02485029",
+        "messages": [
+          {
+            "row_id": "EFTA02485029-0",
+            "doc_id": "EFTA02485029",
+            "message_index": 0,
+            "sent_at": "2015-10-04T22:19:00+00:00",
+            "subject": "Re: Did u teach Mongolia",
+            "sender": "jeffrey E. <jeevacation@gmail.com>",
+            "body": "time left message",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "EFTA02484854",
+        "messages": [
+          {
+            "row_id": "EFTA02484854-0",
+            "doc_id": "EFTA02484854",
+            "message_index": 0,
+            "sent_at": "2015-10-04T22:13:00+00:00",
+            "subject": "Did u teach Mongolia",
+            "sender": "Lawrence H. Summers",
+            "body": "Sent from my iPhone\n\nPlease direct all scheduling inquiries to my office at: lhsoffice@lawrencesummers.com\n\nFollow me on twitter: \n\nwww.larrysummers.com",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "case_id": "same_sender_ocr_duplicate_mongolia_scheduling",
+    "pattern": "same_sender_ocr_duplicate",
+    "expected_cluster_doc_ids": [
+      "EFTA02372916",
+      "EFTA02481835"
+    ],
+    "notes": "Underlying content is the same scheduling note, but OCR noise and footer leakage suppress shingle overlap. Should link via stronger normalization and OCR rescue evidence.",
+    "documents": [
+      {
+        "doc_id": "EFTA02372916",
+        "messages": [
+          {
+            "row_id": "EFTA02372916-0",
+            "doc_id": "EFTA02372916",
+            "message_index": 0,
+            "sent_at": "2015-10-28T01:53:00+00:00",
+            "subject": null,
+            "sender": "Lawrence H. Summers",
+            "body": "Mongolia??\n\nSent from my iPhone\n\nPlease direct all scheduling inquiries to my office at: <mailt\n\nFollow me on twitter @Ihsummers\n\nwww.larrysummers.com",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "EFTA02481835",
+        "messages": [
+          {
+            "row_id": "EFTA02481835-0",
+            "doc_id": "EFTA02481835",
+            "message_index": 0,
+            "sent_at": "2015-10-28T04:41:00+00:00",
+            "subject": "Re:",
+            "sender": "jeffrey E. <jeevacation@gmail.com>",
+            "body": "talk in morning, in principal yes for sat sun. =waiting on confirmation, notwithstanding your previous email",
+            "metadata": {
+              "release_batch": 11
+            }
+          },
+          {
+            "row_id": "EFTA02481835-1",
+            "doc_id": "EFTA02481835",
+            "message_index": 1,
+            "sent_at": "2015-10-27T21:52:00+00:00",
+            "subject": null,
+            "sender": "Lawrence H. Summers",
+            "body": "Mongolia??\n\nSent from my iPhone\n\nPlease direct all scheduling inquiries to my office at\n\nFollow me on twit=er\n\nwww.larrysummer=.com <http://www.larrysummers.com/>\n\nplease =ote\n\nThe information contained in this communication is confiden=ial, may be attorney-client privileged, may constitute inside informati=n, and is intended only for the use of the addressee. It is the propert= of JEE Unauthorized use, disclosure or copying of this communica=ion or any part thereof is strictly prohibited and may be unlawful. If =ou have received this communication in error, please notify us immediat=ly by return e-mail or by e-mail to jeevacation@gmail.com <mailto:jeevacation@gmail=com> , and destroy this comm=nication and all copies thereof, including all attachments. copyright -=11 rights reserved",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "case_id": "same_sender_ocr_duplicate_white_house",
+    "pattern": "same_sender_ocr_duplicate",
+    "expected_cluster_doc_ids": [
+      "EFTA02486827",
+      "EFTA02339646"
+    ],
+    "notes": "Same sender, same day, one doc contains the same message plus a short adjacent reply. Should link via OCR rescue and/or embedded-message evidence.",
+    "documents": [
+      {
+        "doc_id": "EFTA02486827",
+        "messages": [
+          {
+            "row_id": "EFTA02486827-0",
+            "doc_id": "EFTA02486827",
+            "message_index": 0,
+            "sent_at": "2015-09-28T14:07:00+00:00",
+            "subject": null,
+            "sender": "jeffrey E. <jeevacation@gmail.com>",
+            "body": "tonite you are always welcome white house people ehu= barak , president of mongolia ( nice guy)\n\n=--\n\n=C2 please note\n\nThe information contained in t=is communication is confidential, may be attorney-client privileged, ma= constitute inside information, and is intended only for the use of =he addressee. It is the property of JEE Unauthorized use, disclosure=or copying of this communication or any part thereof is strictly prohib=ted and may be unlawful. If you have received this communication in =rror, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.c=m, and destroy this communication and all copies thereof, incluthng all attachments. copyright -all rights reserved",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "EFTA02339646",
+        "messages": [
+          {
+            "row_id": "EFTA02339646-0",
+            "doc_id": "EFTA02339646",
+            "message_index": 0,
+            "sent_at": "2015-09-28T14:26:00+00:00",
+            "subject": "Re:",
+            "sender": "David Blaine",
+            "body": "Perfect\n\nSent from my iPhone",
+            "metadata": {
+              "release_batch": 11
+            }
+          },
+          {
+            "row_id": "EFTA02339646-1",
+            "doc_id": "EFTA02339646",
+            "message_index": 1,
+            "sent_at": "2015-09-28T10:07:00+00:00",
+            "subject": null,
+            "sender": "jeffrey E. <jeevacation@gmail.com>",
+            "body": "tonite you are always welco=e white house people ehud barak , president of mongolia ( nice guy)\n\nplease note\n\nThe inform=tion contained in this communication is confidential, may be attorney-cl=ent privileged, may constitute inside information, and is intended only f=r the use of the addressee. It is the property of JEE Unauthorized=use, disclosure or copying of this communication or any part thereof is s=rictly prohibited and may be unlawful. If you have received this comm=nication in error, please notify us immediately by return e-mail or by e=mail to jeevacat=on@gmail.com <mailto:jeevacation@gmail.com> , and destroy this communication and all copies thereof,=br>including all attachments. copyright -all rights reserved",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "case_id": "quote_tail_reply_always_be_careful",
+    "pattern": "quoted_tail_overlap",
+    "expected_cluster_doc_ids": [
+      "e559766ed828bb0e9576c200f10b60ed",
+      "016e3b8699f49d35b1d49a898f88d103"
+    ],
+    "notes": "Reply contains a short lead-in plus quoted original. Should link once Sent/From/To/Subject header leakage is removed and quoted-tail comparison exists.",
+    "documents": [
+      {
+        "doc_id": "e559766ed828bb0e9576c200f10b60ed",
+        "messages": [
+          {
+            "row_id": "c4ffa03b6852fd5e5f748aae90e0c456",
+            "doc_id": "e559766ed828bb0e9576c200f10b60ed",
+            "message_index": 0,
+            "sent_at": "2008-06-26T21:45:03+00:00",
+            "subject": "(no subject)",
+            "sender": "Wexner, Les <LesW@Limitedbrands.com>",
+            "body": "Abigail told me the result...all I can say is I feel sorry.  You violated\nyour own number 1 rule...\nAlways be careful.\n\n",
+            "metadata": {
+              "release_batch": 1
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "016e3b8699f49d35b1d49a898f88d103",
+        "messages": [
+          {
+            "row_id": "662fbd13f03bfc4d8214a9ade104f7d3",
+            "doc_id": "016e3b8699f49d35b1d49a898f88d103",
+            "message_index": 0,
+            "sent_at": "2008-06-27T00:14:06+00:00",
+            "subject": "Re:",
+            "sender": "J. Epstein <jeeproject@yahoo.com>",
+            "body": "no excuse\n\n----- Original Message ----\nFrom: \"Wexner, Les\" <LesW@Limitedbrands.com>\nTo: jeeproject@yahoo.com\nSent: Thursday, June 26, 2008 5:45:03 PM\nSubject: \n\nAbigail told me the result...all I can say is I feel sorry.  You violated\nyour own number 1 rule...\nAlways be careful.\n",
+            "metadata": {
+              "release_batch": 1
+            }
+          }
+        ],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "case_id": "same_sender_short_subject_cluster_bitcoin",
+    "pattern": "short_subject_same_sender_cluster",
+    "expected_cluster_doc_ids": [
+      "EFTA02712377",
+      "EFTA02394602",
+      "EFTA02582374"
+    ],
+    "notes": "Two docs are tiny low-information variants of a longer same-subject document, all sent in the same minute by the same sender. Should link via short-subset and contextual attachment.",
+    "documents": [
+      {
+        "doc_id": "EFTA02712377",
+        "messages": [
+          {
+            "row_id": "EFTA02712377-0",
+            "doc_id": "EFTA02712377",
+            "message_index": 0,
+            "sent_at": "2014-04-11T23:16:00+00:00",
+            "subject": "farkas, bitcoin",
+            "sender": "jeevacation@gmail.com",
+            "body": "farkas, bitcoin",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "EFTA02394602",
+        "messages": [
+          {
+            "row_id": "EFTA02394602-0",
+            "doc_id": "EFTA02394602",
+            "message_index": 0,
+            "sent_at": "2014-04-11T23:16:00+00:00",
+            "subject": "farkas, bitcoin",
+            "sender": "jeevacation@gmail.com",
+            "body": "farkas, bitcoin",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "EFTA02582374",
+        "messages": [
+          {
+            "row_id": "EFTA02582374-0",
+            "doc_id": "EFTA02582374",
+            "message_index": 0,
+            "sent_at": "2014-04-11T23:17:00+00:00",
+            "subject": "farkas, bitcoin",
+            "sender": "jeevacation@gmail.com",
+            "body": "farkas, bitcoin\n\nmodel gene bank,\n\nwyler sat ligt\n\nfarkas mortgage\n\nboris blll daf",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "case_id": "same_sender_embedded_duplicate_digital_currency",
+    "pattern": "same_sender_embedded_duplicate",
+    "expected_cluster_doc_ids": [
+      "EFTA02645007",
+      "EFTA02645069",
+      "EFTA02643951"
+    ],
+    "notes": "Same underlying 'digital currency' message appears across a longer thread and a standalone document with OCR differences. Should link via OCR rescue plus embedded-message support.",
+    "documents": [
+      {
+        "doc_id": "EFTA02645007",
+        "messages": [
+          {
+            "row_id": "EFTA02645007-0",
+            "doc_id": "EFTA02645007",
+            "message_index": 0,
+            "sent_at": "2017-07-08T18:25:00+00:00",
+            "subject": "Re:",
+            "sender": "Sultan Bin Sulayem",
+            "body": "I agree let's discuss I am very intere=ted in digital currency\n\nSent from my iPhone",
+            "metadata": {
+              "release_batch": 11
+            }
+          },
+          {
+            "row_id": "EFTA02645007-1",
+            "doc_id": "EFTA02645007",
+            "message_index": 1,
+            "sent_at": "2017-07-18T03:25:00+00:00",
+            "subject": null,
+            "sender": "jeffrey E. <jeevacation@gmail.com>",
+            "body": "the mongolians have asked me to create a dig=tal currency for their country, as bitcoin has no s=verign guarantee , nor do any of the others. &=bsp; it cant be a \" currency\" . i wondered whether d=bai should issue one, instead of mongolia.",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "EFTA02645069",
+        "messages": [
+          {
+            "row_id": "EFTA02645069-0",
+            "doc_id": "EFTA02645069",
+            "message_index": 0,
+            "sent_at": "2017-07-08T18:28:00+00:00",
+            "subject": "Re:",
+            "sender": "jeffrey E. <jeevacation@gmail.com>",
+            "body": "whenver you like",
+            "metadata": {
+              "release_batch": 11
+            }
+          },
+          {
+            "row_id": "EFTA02645069-1",
+            "doc_id": "EFTA02645069",
+            "message_index": 1,
+            "sent_at": "2017-07-08T20:25:00+00:00",
+            "subject": "Re:",
+            "sender": "Sultan Bin Sulayem",
+            "body": "I agree let's discuss I am very interested in digital currency\n\nSent from my iPhone",
+            "metadata": {
+              "release_batch": 11
+            }
+          },
+          {
+            "row_id": "EFTA02645069-2",
+            "doc_id": "EFTA02645069",
+            "message_index": 2,
+            "sent_at": "2017-07-08T03:25:00+00:00",
+            "subject": null,
+            "sender": "jeffrey E. <jeevacation@gmail.com>",
+            "body": "the mongolians have asked me to create a digital currency for their country, as bitcoin has no sovereign guarantee, nor do any of the others. so it can't be a \"currency\". i wondered whether dubai should issue one, instead of mongolia.",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "EFTA02643951",
+        "messages": [
+          {
+            "row_id": "EFTA02643951-0",
+            "doc_id": "EFTA02643951",
+            "message_index": 0,
+            "sent_at": "2017-07-08T13:25:00+00:00",
+            "subject": null,
+            "sender": "jeffrey E. <jeevacation@gmail.com>",
+            "body": "the mongolians have asked me to create a digital currency for their country, as bitcoin has no sovereign guarantee, nor do any of the others. it can't be a \"currency\". i wondered whether dubai should issue one, instead of mongolia.\n\nplease note\n\nThe information contained in this communication is confidential, may be attorney-client privileged, may constitute inside information, and is intended only for the use of the addressee. It is the property of JEE Unauthorized use, disclosure or copying of this communication or any part thereof is strictly prohibited and may be unlawful. If you have received this communication in error, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.com, and destroy this communication and all copies thereof, including all attachments. copyright - all rights reserved",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "case_id": "same_sender_embedded_duplicate_you_need_to_talk_to_boss",
+    "pattern": "same_sender_embedded_duplicate",
+    "expected_cluster_doc_ids": [
+      "EFTA02517921",
+      "EFTA02518386"
+    ],
+    "notes": "Standalone message also appears inside a multi-message thread with OCR-damaged footer. Should link without loosening the global medium-overlap thresholds.",
+    "documents": [
+      {
+        "doc_id": "EFTA02517921",
+        "messages": [
+          {
+            "row_id": "EFTA02517921-0",
+            "doc_id": "EFTA02517921",
+            "message_index": 0,
+            "sent_at": "2014-09-19T05:22:00+00:00",
+            "subject": null,
+            "sender": "jeffrey E. <jeevacation@gmail.com>",
+            "body": "You need to talk to boss\n\n=C2 please note\n\nThe information contained in t=is communication is confidential, may be attorney-client privileged, ma= constitute inside information, and is intended only for the use of =he addressee. It is the property of JEE Unauthorized use, disclosure=or copying of this communication or any part thereof is strictly prohib=ted and may be unlawful. If you have received this communication in =rror, please notify us immediately by return e-mail or by e-mail to jeevacation@gmail.c=m, and destroy this communication and all copies thereof, includ=ng all attachments. copyright -all rights reserved",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "doc_id": "EFTA02518386",
+        "messages": [
+          {
+            "row_id": "EFTA02518386-0",
+            "doc_id": "EFTA02518386",
+            "message_index": 0,
+            "sent_at": "2014-09-19T11:15:00+00:00",
+            "subject": "Re:",
+            "sender": "Kathy Ruemmler",
+            "body": "Most girls do not have to worry about this crap.",
+            "metadata": {
+              "release_batch": 11
+            }
+          },
+          {
+            "row_id": "EFTA02518386-1",
+            "doc_id": "EFTA02518386",
+            "message_index": 1,
+            "sent_at": "2014-09-19T07:09:00+00:00",
+            "subject": null,
+            "sender": "jeffrey E. <jeevacation@gmail.com>",
+            "body": "understood. it comes down to high risk / reward / ta-A0 low risk / reward. professional , emotional. and fiinancial=br>",
+            "metadata": {
+              "release_batch": 11
+            }
+          },
+          {
+            "row_id": "EFTA02518386-2",
+            "doc_id": "EFTA02518386",
+            "message_index": 2,
+            "sent_at": "2014-09-19T06:15:00+00:00",
+            "subject": null,
+            "sender": "Kathy Ruemmler",
+            "body": "Agreed, but I need to be prepared to say yes before I talk to him. =br> Sent from my iPad",
+            "metadata": {
+              "release_batch": 11
+            }
+          },
+          {
+            "row_id": "EFTA02518386-3",
+            "doc_id": "EFTA02518386",
+            "message_index": 3,
+            "sent_at": "2014-09-19T01:21:00+00:00",
+            "subject": null,
+            "sender": "=effrey E. <jeevacation@gmail.com>",
+            "body": "You need to talk to boss\n\n=C2\n\nplease note\n\nThe information co=tained in this communication is confidential, may be attorney-client pr=vileged, may constitute inside information, and is intended only for\n\nJEE\n\nUnauthorized use= disclosure or copying of this communication or any part thereof is str=ctly prohibited and may be unlawful. If you have received this commu=ication in error, please notify us immediately by return e-mail or by e=mail to jeevaca=ion@gmail.com <mailto:jeevacation@gmail.com> , and destroy this communication and all copies thereo=, including all attachments. copyright -all rights reserved",
+            "metadata": {
+              "release_batch": 11
+            }
+          }
+        ],
+        "metadata": {}
+      }
+    ]
+  }
+]
